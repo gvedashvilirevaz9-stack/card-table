@@ -1,0 +1,42 @@
+{
+  "slot": 10,
+  "name": "Карточный стол",
+  "games": [
+    {
+      "id": "tarot",
+      "cards": 78,
+      "data": "data/tarot.json",
+      "images": "cards/tarot"
+    },
+    {
+      "id": "history",
+      "cards": 160,
+      "data": "data/history.json",
+      "images": "cards/history",
+      "eras": {
+        "early": "1450–1788",
+        "age": "1789–1913",
+        "now": "1914–2025"
+      }
+    },
+    {
+      "id": "trade-figures",
+      "cards": 125,
+      "data": "data/figures.json",
+      "images": "cards/trade/deck",
+      "coverFrom": "71%",
+      "frame": "1008x1613 with 20% black above and below the 1008x1152 picture"
+    },
+    {
+      "id": "trade-levels",
+      "cards": 80,
+      "data": "data/levels.json",
+      "images": "cards/trade/levels",
+      "kinds": [
+        "otboy",
+        "break",
+        "false"
+      ]
+    }
+  ]
+}
