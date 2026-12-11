@@ -187,33 +187,26 @@ dialog.artFull{max-height:99dvh}.artFull img{max-height:98dvh!important}
  .complete .slot{width:min(28vw,33.75dvh)}
  .complete .readingHead{display:none}
  .complete .readBtn p{margin:8px 0 14px}
- #stage.quiz{max-width:min(95%,2080px);width:93%;gap:16px}
- .hud,.track{width:min(100%,1100px)}
- .hud{background:#0c1016a6;backdrop-filter:blur(12px);border-radius:15px;padding:14px 22px}
- .quizRow{grid-template-columns:minmax(0,1fr) min(37vw,60dvh,920px) minmax(0,1fr);gap:clamp(14px,2.2vw,52px)}
- .future .quizRow{grid-template-columns:minmax(0,1fr) min(37vw,44dvh,860px) minmax(0,1fr)}
- .future .illustration{max-width:none}
- .illustration{grid-column:2;grid-row:1}
- .questionText{grid-column:1;grid-row:1;justify-self:end}
- .qa,.questionText{padding:clamp(19px,2vw,42px);max-width:540px;width:100%;border-radius:23px}
- .qa{grid-column:3;grid-row:1}
- #stage .questionText h1{font-size:clamp(1.52rem,2.05vw,2.65rem)}
- #fact{font-size:clamp(1rem,1.35vw,1.65rem);margin-bottom:0}
- .qa h3{margin:0 0 18px}
- .answers button{font-size:clamp(1.05rem,1.47vw,1.8rem)}
-}
-@media(min-width:741px) and (max-width:1099px){
- .quizRow,.future .quizRow{grid-template-columns:48fr 52fr;gap:14px}
- .illustration{grid-column:1;grid-row:1/3;max-width:calc(68dvh * .875)}
- .future .illustration{max-width:42dvh}
- .questionText,.qa{grid-column:2}.qa{grid-row:2;align-self:start}.questionText{grid-row:1;align-self:end}
+
+ #stage.quiz{max-width:1530px;width:88%;gap:16px}
+ .hud{background:#0c1016b8;backdrop-filter:blur(12px);border-radius:15px;padding:14px 22px}
+ .hud,.track{width:min(100%,1270px)}
+ .quizRow{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(34px,5vw,98px);width:min(100%,1320px)}
+ .illustration{justify-self:end;width:min(100%,37vw,59dvh,680px)}
+ .future .illustration{width:min(100%,37vw,42dvh,630px);max-width:none}
+ .qa{padding:clamp(27px,3vw,52px);max-width:625px;width:100%}
+ #stage .qa h1{font-size:clamp(1.7rem,2.45vw,2.85rem)}
+ #fact{font-size:clamp(1.12rem,1.48vw,1.58rem);margin:18px 0 28px;line-height:1.48}
+ .answers button{font-size:clamp(1.1rem,1.42vw,1.7rem)}
+ .future .answers button{font-size:clamp(1.05rem,1.28vw,1.5rem)}
+ .future .quizRow{grid-template-columns:1fr 1fr;max-width:1180px}
 }
 @media(max-width:740px){
- .qa h3{display:none}
- .questionText{padding:15px 18px;width:100%;border-radius:19px}.qa{padding:14px 16px}
- #stage .questionText h1{font-size:1.32rem}.questionText #fact{margin:7px 0 0}
+
+ .qa{padding:18px 20px;width:100%}
+ #stage .qa h1{font-size:1.45rem}.qa #fact{margin:10px 0 16px}
  .quizRow{gap:10px}
- .future .questionText{padding:12px 17px}
+
  .future .illustration{width:min(76vw,34dvh)}
  .detail[open]{display:block;padding:16px;text-align:center}
  .detail section{margin:16px auto 0;text-align:left;width:min(100%,340px)}
@@ -232,8 +225,50 @@ dialog.artFull{max-height:99dvh}.artFull img{max-height:98dvh!important}
 }
 @media(min-width:741px) and (max-height:820px){
  #stage.quiz{padding:8px 0 18px;gap:10px}.track{margin-bottom:4px}.hud{padding:9px 17px}
- .future .quizRow{grid-template-columns:minmax(0,1fr) min(37vw,42dvh,860px) minmax(0,1fr)}
+
 }
-@media(min-width:741px) and (max-width:1099px) and (max-height:820px){
- .future .quizRow{grid-template-columns:48fr 52fr}
+/* Dust only glows inside the shaft from the window. */
+.sunray{position:absolute;left:-14vw;top:42%;width:85vw;height:11vh;transform:rotate(23deg);background:linear-gradient(90deg,#ffc9653b,transparent 93%);filter:blur(23px);pointer-events:none}
+.sunDust{position:absolute;left:50%;top:62%;height:1px;width:1px}
+.history:has(.entrance) .sunDust{left:calc(50% - 325px)}
+.sunDust i{position:absolute;display:block;background:#ffeda0;border-radius:100%;width:3px;height:3px;opacity:0;animation-name:drift,mote;animation-duration:9.8s;animation-delay:-4s;animation-timing-function:linear;animation-iteration-count:infinite}
+.sunDust i:nth-child(2){left:-17px;top:13px;animation-duration:12s;animation-delay:-8s}
+.sunDust i:nth-child(3){left:13px;top:-14px;animation-duration:10.5s;animation-delay:-1s}
+.sunDust i:before,.sunDust i:after{content:"";position:absolute;inset:1px -7px;background:linear-gradient(90deg,transparent,#ffeb90,transparent)}
+.sunDust i:after{transform:rotate(90deg) scale(.7)}
+/* Translation is linear throughout. The glow only affects the surface. */
+@keyframes drift{
+ from{translate:-19px 104px}
+ to{translate:19px -104px}
 }
+@keyframes mote{
+ 0%{transform:scale(.24);opacity:0}
+ 29%{transform:scale(.33);opacity:.32}
+ 40%{transform:scale(.7);opacity:.89;box-shadow:0 0 4px 2px #ffb522aa}
+ 50%{transform:scale(1.2);opacity:1;background:#fffddd;box-shadow:0 0 4px 2px #ffef9d,0 0 12px 6px #ffa400ac,0 0 24px 9px #ff74004f}
+ 59%{transform:scale(.86);opacity:.94;box-shadow:0 0 6px 2px #ffcc50}
+ 69%{transform:scale(.42);opacity:.46}
+ 100%{transform:scale(.25);opacity:0}
+}
+@media(max-width:740px){
+ .sunDust,.history:has(.entrance) .sunDust{left:9%;top:31%}
+}
+@media(prefers-reduced-motion:reduce){.sunDust i{animation:none}}
+/* Both highlights inherit the same animated opacity, including after resizing. */
+.history #backdrop,.destiny #backdrop{container-type:size;background:var(--ambient)}
+.lightPlane{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max(100cqw,150cqh);height:max(100cqh,66.66667cqw);background:linear-gradient(#03050a88,transparent 29%,#0001 72%,#05051469),var(--scene) center/cover;pointer-events:none}
+.history .lightPlane{left:88%;transform:translate(-88%,-50%)}
+.candle{position:absolute;inset:0;pointer-events:none;animation:flicker var(--pulse) ease-in-out var(--offset) infinite}
+.candle i,.candle b{position:absolute;display:block;transform:translate(-50%,-50%);border-radius:50%}
+.candle i{left:var(--x);top:var(--y);width:10%;height:16%;background:radial-gradient(ellipse,#fffecb 0%,#ffe682a8 8%,#ff99003b 32%,transparent 68%)}
+.candle i:before{content:"";display:block;position:absolute;left:48%;bottom:44%;width:5%;height:18%;border-radius:70% 30% 50% 45%;background:#fffde0;box-shadow:0 0 6px #ffbb35,0 0 15px 5px #ff8100;transform-origin:bottom;animation:sway 1.93s ease-in-out var(--offset) infinite}
+.candle b{left:var(--rx);top:var(--ry);width:15%;height:8%;background:radial-gradient(ellipse,#ffc43d70,transparent 68%)}
+.history .candle b{width:12%;height:12%;background:radial-gradient(ellipse 15% 42%,#ffda6bba,#ff9e164d 42%,transparent),radial-gradient(ellipse 54% 18%,#ffdc8290,#ff962a55 33%,transparent),radial-gradient(ellipse,#ff9d1d5c,transparent 70%)}
+@keyframes flicker{
+ 0%,100%{opacity:.21}7%{opacity:.55}10%{opacity:.38}13%{opacity:.7}21%{opacity:.26}
+ 27%{opacity:.36}30%{opacity:.2}43%{opacity:.88}46%{opacity:.54}50%{opacity:.73}59%{opacity:.25}
+ 68%{opacity:.53}73%{opacity:.39}77%{opacity:.76}80%{opacity:.41}86%{opacity:.57}96%{opacity:.3}
+}
+@keyframes sway{0%,100%{transform:scaleY(.87) rotate(-5deg)}32%{transform:scaleY(1.14) rotate(5deg)}57%{transform:scaleY(.91) rotate(-3deg)}72%{transform:scaleY(1.04) rotate(3deg)}}
+@media(max-aspect-ratio:7/5){.history .lightPlane{left:99%;transform:translate(-99%,-50%)}}
+@media(prefers-reduced-motion:reduce){.candle,.candle i:before{animation:none;opacity:.38}}

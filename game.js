@@ -12,6 +12,19 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.title=d.title+' · Sunspace Cards';
 document.documentElement.style.setProperty('--accent',d.color);
 document.body.className='room '+d.id;
+if(historyGame)$('#backdrop').innerHTML='<div class="sunray"></div><div class="sunDust"><i></i><i></i><i></i></div>';
+if(historyGame||destiny){
+ // Flame positions and table highlights are normalized to the uncropped 3:2 paintings.
+ const lights=historyGame?[[98.55,61.7,97.6,87.7]]:
+ [[7.16,4.4,9.7,30],[13.46,16.3,16.7,36],[2.33,38,5.5,53],[98.3,16.3,95,43],[94.1,24.3,90,40]];
+ const layer=document.createElement('div');
+ layer.className='lightPlane';
+ layer.setAttribute('aria-hidden','true');
+ layer.innerHTML=lights.map(([x,y,x2,y2],i)=>
+  `<div class="candle" style="--x:${x}%;--y:${y}%;--rx:${x2}%;--ry:${y2}%;--offset:-${i*1.23}s;--pulse:${4.17+i*.31}s"><i></i><b></b></div>`
+ ).join('');
+ $('#backdrop').prepend(layer);
+}
 $('#bar').innerHTML=`<button class="exit" id="exit">${icon('back')}Колоды</button><strong>${icon(d.icon,23)}${d.title}</strong><div class="utils">${soundButton()}${avatar()}</div>`;
 function leave(){
  hush();if(parent===window)location.assign('./');
@@ -168,7 +181,7 @@ function startQuiz(){
  round={list:q.slice(0,lengthChoice),at:0,answers:[],xp:0,streak:0,best:0,locked:false};
  ambience(d.id);sfx('open');question();
 }
-const conceal=s=>s.replace(/\b(?:1[4-9]\d{2}|20\d{2})(?:\s*[–—-]\s*(?:1[4-9]\d{2}|20\d{2}))?\b/g,'…');
+const conceal=s=>s.replace(/\b(?:1[4-9]\d{2}|20\d{2})(?:\s*[–—-]\s*(?:1[4-9]\d{2}|20\d{2}))?\b/g,'____');
 function years(c){
  const bounds=era==='all'?[1450,2025]:eras[c.era].split('–').map(Number);
  const set=new Set([c.year]);
@@ -194,7 +207,7 @@ function question(){
  <span class="combo">${icon('bolt',17)}<b id="chain">${q.streak}</b></span><b id="points">${fmt(q.xp)} XP</b></div>
  <div class="track">${q.list.map((_,i)=>`<i class="${i<q.at?q.answers[i]?'good':'bad':i===q.at?'current':''}"></i>`).join('')}</div>
  <div class="quizRow"><button class="illustration" id="zoom" aria-label="Увеличить изображение">${art}<span>${icon('zoom')}</span></button>
- <section class="questionText panel"><h1>${heading}</h1><p id="fact">${prompt}</p></section><div class="qa panel"><h3>Ваш ответ</h3>
+ <div class="qa panel"><h1>${heading}</h1><p id="fact">${prompt}</p>
  <div class="answers">${opts.map(([key,label])=>`<button data-answer="${key}">${label}</button>`).join('')}</div>
  <div id="feedback" role="status"></div></div></div>`);
  $('#zoom').onclick=()=>show(historyGame?art:chart(c,q.locked),'zoom');
