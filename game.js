@@ -1,0 +1,322 @@
+"use strict";
+const d=decks.find(x=>x.id===new URLSearchParams(location.search).get('deck'))||decks[0];
+const destiny=d.id==='destiny',historyGame=d.id==='history';
+const data={},stage=$('#stage');
+const eras={all:'Все эпохи',early:'1450–1788',age:'1789–1913',now:'1914–2025'};
+const groups={all:'Все фигуры',candle:'Свечи',turn:'Развороты',tri:'Треугольники',chan:'Каналы',flag:'Флаги',wedge:'Клинья'};
+const sides={long:'Вверх',short:'Вниз',flat:'Вбок'}, kinds={otboy:'Отбой',break:'Пробой',false:'Ложный пробой'};
+const places=['Прошлое','Настоящее','Будущее'];
+let mode=historyGame?'history':'figures',era='all',order='random',group='all',lengthChoice=10;
+let round=null,bag=[],drawn=[],drawPage=0,screen='',active=false,run=0;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.title=d.title+' · Sunspace Cards';
+document.documentElement.style.setProperty('--accent',d.color);
+document.body.className='room '+d.id;
+$('#bar').innerHTML=`<button class="exit" id="exit">${icon('back')}Колоды</button><strong>${icon(d.icon,23)}${d.title}</strong><div class="utils">${soundButton()}${avatar()}</div>`;
+function leave(){
+ hush();if(parent===window)location.assign('./');
+ else parent.postMessage({type:'sunspace.cards.exit'},location.origin);
+}
+$('#exit').onclick=()=>{
+ if(!active)return leave();
+ show('<h2>Выйти из колоды?</h2><p>Незавершённая партия не попадёт в результаты.</p><button class="primary" data-act="close">Продолжить</button><button class="ghost" id="quit">Выйти в каталог</button>');
+ $('#quit').onclick=leave;
+};
+function change(name,html){
+ screen=name;stage.className=name;stage.innerHTML=html;
+ window.scrollTo(0,0);
+}
+function random(n){
+ const x=new Uint32Array(1),limit=Math.floor(4294967296/n)*n;
+ do{crypto.getRandomValues(x)}while(x[0]>=limit);
+ return x[0]%n;
+}
+function mix(arr){
+ const out=arr.slice();
+ for(let i=out.length-1;i>0;i--){const j=random(i+1);[out[i],out[j]]=[out[j],out[i]]}
+ return out;
+}
+function confetti(big=false){
+ if(reduced)return;
+ const root=document.createElement('div');root.className='burst';document.body.append(root);
+ for(let i=0;i<(big?95:34);i++){
+ const el=document.createElement('i');root.append(el);
+ el.style.background=[d.color,'#fff','#ffdd79','#87ffdf','#cd9aff'][i%5];
+ const x=(Math.random()-.5)*(big?110:58),y=10+Math.random()*38;
+ el.animate([{transform:'translate(0,0) rotate(0)'},{transform:`translate(${x*.6}vw,-${y}vh) rotate(${x*8}deg)`,offset:.36},{transform:`translate(${x}vw,58vh) rotate(${x*18}deg)`,opacity:0}],{duration:1050+Math.random()*750,easing:'ease-out',fill:'both'});
+ }
+ setTimeout(()=>root.remove(),1900);
+}
+function choices(field,values,selected,cls='toggle'){
+ return `<div class="${cls}">${Object.entries(values).map(([val,label])=>`<button data-field="${field}" data-value="${val}" aria-pressed="${String(selected)===val}">${label}</button>`).join('')}</div>`;
+}
+function pool(){
+ return data[mode].filter(c=>historyGame?era==='all'||c.era===era:mode==='levels'||group==='all'||c.group===group);
+}
+function menu(){
+ run++;active=false;round=null;window.speechSynthesis?.cancel();
+ if(parent!==window)parent.postMessage({type:'sunspace.cards.clean'},location.origin);
+ if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+ if(destiny){
+ const last=bestToday(d.id);
+ change('entrance',`<div class="oracle"><button class="orb" aria-label="Спросить шар" id="ask"><img src="assets/orb.webp" alt="Хрустальный шар"></button>
+ <div class="genre">${icon('moon')} ${dateText(day())}</div><h1>Три карты дня</h1>
+ <p id="whisper" aria-live="polite">Задумайте вопрос. Выберите три карты, чтобы увидеть прошлое, настоящее и возможное будущее.</p>
+ <button class="primary" id="start">${icon('shine')}Перемешать 78 карт</button>
+ ${last?'<button class="textbtn" id="last">Вернуться к раскладу дня</button>':''}
+ ${window.speechSynthesis?`<label class="voice"><input type="checkbox" id="voice" ${read('voice',false)?'checked':''}> Голос оракула</label>`:''}
+ <small>Игра для размышления</small></div>`);
+ if(last)$('#last').onclick=()=>displayResult(last,true);
+ if($('#voice'))$('#voice').onchange=e=>{save('voice',e.target.checked);if(e.target.checked){if(!sound)$('[data-act=sound]').click();say('Задайте свой вопрос.')}else speechSynthesis.cancel()};
+ let thought=0;
+ $('#ask').onclick=()=>{sfx('turn');const msg=['Что из прошлого стоит взять с собой?','Какой выбор перед вами сегодня?','Каким вы видите следующий шаг?'][thought++%3];$('#whisper').textContent=msg;say(msg)};
+ $('#start').onclick=startDraw;return;
+ }
+ const count=pool().length;
+ if(![Math.min(count,10),Math.min(count,20)].includes(lengthChoice))lengthChoice=Math.min(count,10);
+ const opts=historyGame?
+ `<div class="field"><h3>Эпоха</h3>${choices('era',eras,era,'chips')}</div>
+ <div class="field"><h3>Порядок событий</h3>${choices('order',{random:'Случайно',sorted:'По годам'},order)}</div>`:
+ `<div class="field">${choices('mode',{figures:'Фигуры',levels:'Уровни'},mode)}</div>
+ ${mode==='figures'?`<div class="field"><h3>Тип фигуры</h3>${choices('group',groups,group,'chips')}</div>`:''}`;
+ const sizes=count<=10?{[count]:count+' карт'}:{10:'Спринт · 10',[Math.min(20,count)]:'Марафон · '+Math.min(count,20)};
+ change('entrance',`<section class="setup panel">
+ <div class="genre">${icon(d.icon)} ${d.kind} · ${count} ${count===1?'карта':'карт'}</div>
+ <h1>${historyGame?'В каком году?':mode==='figures'?'Куда пойдёт цена?':'Что за уровень?'}</h1>
+ <p>${historyGame?'Прочитайте описание события и выберите год из четырёх вариантов.':mode==='figures'?'Последние шесть свечей скрыты. Предскажите движение цены по первым шестнадцати.':'Рассмотрите весь график. Определите, отскочила ли цена от линии или пробила её.'}</p>
+ ${opts}<div class="field"><h3>Длина партии</h3>${choices('length',sizes,lengthChoice)}</div>
+ <button class="primary" id="start">${icon('play',16)}Начать игру</button><button class="textbtn" id="rules">${icon('info',17)}Как начисляются очки</button></section>`);
+ stage.querySelectorAll('[data-field]').forEach(b=>b.onclick=()=>{
+ const v=b.dataset.value;
+ switch(b.dataset.field){
+ case 'era':era=v;break;case 'order':order=v;break;case 'mode':mode=v;break;case 'group':group=v;break;case 'length':lengthChoice=+v;
+ }
+ sfx('pick');menu();
+ });
+ $('#rules').onclick=()=>show(`<h2>Правила игры</h2><p>Раунд состоит из 5 карт. Первый верный ответ приносит 100 XP. За серию вы получаете 125, 150, 175 и затем 200 XP за каждый следующий верный ответ. Ошибка прерывает серию. Уже набранные очки сохраняются.</p><br><p>Ступень зависит от доли верных ответов. Пороги пяти ступеней — 0%, 40%, 60%, 80% и 100%. Для прохождения нужно 60%.</p><br><p>${historyGame?'Звание специалиста даётся за три верных ответа об одной эпохе.':'Фигуры и уровни взяты из исторических графиков. Игра не даёт торговых рекомендаций.'}</p>`);
+ $('#start').onclick=startQuiz;
+}
+function startDraw(){
+ if(parent!==window)parent.postMessage({type:'sunspace.cards.clean'},location.origin);
+ if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+ run++;active=true;drawn=[];drawPage=0;bag=mix(data.tarot);
+ ambience(d.id);sfx('turn');say('Выберите карту прошлого.');
+ change('reading',`<div class="readingHead"><div class="crystal"><img src="assets/orb.webp" alt=""><b>✧</b></div>
+ <div><div class="genre">Три карты дня</div><h1 id="prompt" aria-live="polite">Выберите карту прошлого</h1></div></div>
+ <div class="spread">${places.map((p,i)=>`<div class="slot"><div class="space">${icon(['moon','shine','hour'][i],29)}</div><span>${p}</span><b></b></div>`).join('')}</div>
+ <div id="drawzone"></div>`);
+ wireOrb();fan();
+}
+function wireOrb(){
+ const el=$('.crystal');
+ el.onpointerdown=e=>{
+ el.setPointerCapture(e.pointerId);const r=el.getBoundingClientRect();
+ const x=e.clientX-r.left,y=e.clientY-r.top;
+ el.onpointermove=p=>{
+ const a=el.getBoundingClientRect();
+ el.style.left=(parseFloat(el.style.left||0)+Math.min(innerWidth-a.width,Math.max(0,p.clientX-x))-a.left)+'px';
+ el.style.top=(parseFloat(el.style.top||0)+Math.min(innerHeight-a.height,Math.max(0,p.clientY-y))-a.top)+'px';
+ };
+ el.onlostpointercapture=()=>{el.onpointermove=null;el.style.left='0px';el.style.top='0px';sfx('pick')};
+ };
+}
+function fan(){
+ const total=bag.length,size=innerWidth<610?9:17,pages=Math.ceil(total/size);
+ drawPage%=pages;
+ const start=drawPage*size,len=Math.min(total-start,size);
+ $('#drawzone').innerHTML=`<div class="fan" style="--len:${len}">${bag.slice(start,start+len).map((_,i)=>{
+ const v=(i-(len-1)/2)/Math.max(1,(size-1)/2);
+ return `<button class="backcard" aria-label="Выбрать карту ${i+start+1}" data-pick="${i+start}" style="--v:${v};--at:${50+v*42}%;--r:${v*18}deg;--h:${v*v*29}%;--j:${i}"><span></span></button>`;
+ }).join('')}</div><div class="fanTools"><span>${start+1}–${start+len} из ${total} карт</span><button id="more" class="ghost">Другие карты</button></div>`;
+ $('#more').onclick=()=>{drawPage++;sfx('pick');fan()};
+ document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>draw(+b.dataset.pick,b));
+}
+function draw(i,btn){
+ if(drawn.length>=3||!btn.isConnected)return;
+ const n=drawn.length,c=bag.splice(i,1)[0];drawn.push(c);
+ const slot=stage.querySelectorAll('.slot')[n],r=btn.getBoundingClientRect();
+ const place=slot.querySelector('.space');
+ place.innerHTML=`<button class="revealed" aria-label="Рассмотреть · ${c.ru}"><img src="${c.src}" alt="${c.ru}"></button>`;
+ const target=place.querySelector('button'),to=target.getBoundingClientRect();
+ target.onclick=()=>detail(c,n);
+ if(!reduced)target.animate([{transform:`translate(${r.x-to.x}px,${r.y-to.y}px) rotateY(160deg) scale(.54)`,opacity:0},{transform:'translate(0) rotateY(0) scale(1)',opacity:1}],{duration:680,easing:'cubic-bezier(.22,.7,.2,1)'});
+ slot.querySelector('b').textContent=c.ru;
+ $('.crystal b').textContent=['☾','✦','☀'][n];$('.crystal').animate([{filter:'brightness(2.4)'},{filter:'brightness(1)'}],{duration:1300});
+ sfx('turn');say(c.ru+'. '+c.light);
+ $('#prompt').textContent=['Выберите карту настоящего','Выберите карту будущего','Ваши карты открыты'][n];
+ if(n<2)fan();
+ else{
+ stage.classList.add('complete');
+ const r=makeRecord(drawn.map(c=>data.tarot.indexOf(c)),[],0);
+ logResult(r);active=false;
+ $('#drawzone').innerHTML=`<div class="readBtn"><p>Нажмите на карту, чтобы прочесть её значение.</p><button class="primary" id="destinyResult">${icon('shine')}Узнать ступень дня</button></div>`;
+ $('#destinyResult').onclick=()=>displayResult(r,false);
+ }
+}
+function detail(c,n){
+
+ show(`<button id="artZoom" aria-label="На весь экран"><img class="enlarge" src="${c.src}" alt="${c.ru}"></button><section><div class="genre">${places[n]}</div><h2>${c.ru}</h2><p>Светлая сторона — ${c.light}.</p><p>Теневая сторона — ${c.shadow}.</p><button class="ghost" id="artFull">${icon('full')}Только карта</button></section>`,'detail');
+ $('#artZoom').onclick=$('#artFull').onclick=()=>show(`<img src="${c.src}" alt="${c.ru}">`,'zoom artFull');
+
+}
+function startQuiz(){
+ run++;active=true;
+ let q=pool();
+ if(historyGame&&order==='sorted'){
+ q.sort((a,b)=>a.year-b.year||a.n-b.n);q=q.slice(random(q.length-lengthChoice+1));
+ }else q=mix(q);
+ round={list:q.slice(0,lengthChoice),at:0,answers:[],xp:0,streak:0,best:0,locked:false};
+ ambience(d.id);sfx('open');question();
+}
+const conceal=s=>s.replace(/\b(?:1[4-9]\d{2}|20\d{2})(?:\s*[–—-]\s*(?:1[4-9]\d{2}|20\d{2}))?\b/g,'…');
+function years(c){
+ const bounds=era==='all'?[1450,2025]:eras[c.era].split('–').map(Number);
+ const set=new Set([c.year]);
+ for(const delta of mix(Array.from({length:48},(_,i)=>i-24))){
+  const year=c.year+delta;
+  if(year>=bounds[0]&&year<=bounds[1])set.add(year);
+  if(set.size===4)break;
+ }
+ return mix([...set]);
+}
+function chart(c,open){
+ return `<div class="blackframe ${open?'open':''}"><img draggable="false" src="${c.src}" alt="График ${esc(c.asset)}">${mode==='figures'?'<div class="mask"><b>?</b></div>':''}</div>`;
+}
+function question(){
+ const q=round,c=q.list[q.at],number=q.at+1;
+ q.locked=false;
+ const opts=historyGame?years(c).map(y=>[String(y),y]):Object.entries(mode==='figures'?sides:kinds);
+ const answer=String(historyGame?c.year:mode==='figures'?c.side:c.kind);
+ const heading=historyGame?'В каком году?':mode==='figures'?'Куда пойдёт цена?':'Что за уровень?';
+ const prompt=historyGame?esc(conceal(c.fact)):esc(c.asset)+' · '+(mode==='figures'?'16 свечей открыто':'Определите тип движения');
+ const art=historyGame?`<img class="eventPic" src="${c.src}" alt="Иллюстрация события">`:chart(c,false);
+ change('quiz',`<div class="hud"><div>Раунд ${Math.floor(q.at/5)+1} из ${Math.ceil(q.list.length/5)}</div><span>Карта ${number} / ${q.list.length}</span>
+ <span class="combo">${icon('bolt',17)}<b id="chain">${q.streak}</b></span><b id="points">${fmt(q.xp)} XP</b></div>
+ <div class="track">${q.list.map((_,i)=>`<i class="${i<q.at?q.answers[i]?'good':'bad':i===q.at?'current':''}"></i>`).join('')}</div>
+ <div class="quizRow"><button class="illustration" id="zoom" aria-label="Увеличить изображение">${art}<span>${icon('zoom')}</span></button>
+ <section class="questionText panel"><h1>${heading}</h1><p id="fact">${prompt}</p></section><div class="qa panel"><h3>Ваш ответ</h3>
+ <div class="answers">${opts.map(([key,label])=>`<button data-answer="${key}">${label}</button>`).join('')}</div>
+ <div id="feedback" role="status"></div></div></div>`);
+ $('#zoom').onclick=()=>show(historyGame?art:chart(c,q.locked),'zoom');
+ const img=$('#zoom img');
+ const buttons=Array.from(stage.querySelectorAll('[data-answer]'));
+ buttons.forEach(b=>{b.disabled=true;b.onclick=()=>answerNow(b,answer,buttons,c)});
+ const enable=()=>buttons.forEach(b=>b.disabled=false);
+ const fail=()=>{$('#feedback').innerHTML='<button class="ghost" id="retry">Загрузить картинку ещё раз</button>';$('#retry').onclick=()=>{$('#feedback').replaceChildren();img.src=c.src}};
+ img.onload=enable;if(img.complete)img.naturalWidth?enable():fail();
+ img.onerror=fail;
+ if(q.list[number])new Image().src=q.list[number].src;
+}
+function answerNow(b,answer,buttons,c){
+ const q=round;if(q.locked||!b.isConnected)return;
+ q.locked=true;
+ const ok=b.dataset.answer===answer,gain=ok?points(q.streak):0;
+ q.answers.push(Number(ok));q.xp+=gain;q.streak=ok?q.streak+1:0;q.best=Math.max(q.streak,q.best);
+ buttons.forEach(el=>{el.disabled=true;el.className=el.dataset.answer===answer?'correct':el===b?'incorrect':'fade'});
+ $('#points').textContent=fmt(q.xp)+' XP';$('#chain').textContent=q.streak;
+ $('.current').className=ok?'good':'bad';
+ if(historyGame)$('#fact').textContent=c.fact;
+ else{$('.blackframe').classList.add('open');$('#fact').textContent=c.asset+' · '+c.date;}
+ const right=historyGame?c.year+' · '+c.title:c.title+' · '+(mode==='figures'?sides[c.side]+' · ':'')+c.date;
+ const end=q.at+1===q.list.length,boundary=(q.at+1)%5===0;
+ if(end){
+ q.record=makeRecord(q.list.map(card=>data[mode].indexOf(card)),q.answers,mode==='levels'?2:1);
+ logResult(q.record);active=false;
+ }
+ $('#feedback').innerHTML=`<p><b class="${ok?'positive':'negative'}">${ok?'Верно! +'+gain+' XP':'Ошибка'}</b> · ${esc(right)}</p>
+ <button class="primary" id="next">${end?'Посмотреть результат':boundary?'Завершить раунд':'Следующая карта'}</button>`;
+ sfx(ok?'yes':'no');if(ok)confetti();
+ $('#next').onclick=()=>{
+ if(end)return displayResult(q.record,false);
+ q.at++;
+ if(boundary){
+ const won=q.answers.slice(-5).reduce((s,a)=>s+a,0);
+ change('interval',`<section class="panel"><div class="genre">Раунд ${q.at/5} завершён</div><h1>${won} из 5</h1><p>${fmt(q.xp)} XP за игру · Серия ${q.streak}</p><button class="primary" id="continue">Начать раунд ${q.at/5+1}</button></section>`);
+ $('#continue').onclick=question;
+ }else question();
+ };
+ if($('#next').getBoundingClientRect().bottom>innerHeight)$('#next').scrollIntoView({block:'nearest',behavior:reduced?'instant':'smooth'});
+}
+async function boot(){
+ try{
+ change('loading','Открываем колоду…');
+ await Promise.all(d.files.map(async f=>{const res=await fetch('data/'+f+'.json');if(!res.ok)throw Error(f);data[f]=await res.json()}));
+ if(destiny)for(const card of data.tarot){
+ const pair=meanings[card.kind]?.[data.tarot.filter(c=>c.kind===card.kind).indexOf(card)];
+ if(pair)[card.light,card.shadow]=pair.split('|');
+ }
+ if(location.hash.startsWith('#r=')){
+  try{return displayResult(decodeRecord(location.hash.slice(3)),true)}
+  catch{toast('Не удалось открыть результат. Начните новую игру.')}
+ }
+ menu();
+ }catch{change('loading','<button class="ghost" id="again">Повторить загрузку</button>');$('#again').onclick=boot}
+}
+// Editorial readings for the four minor suits. Keep the original source data intact.
+const meanings={
+ wands:[
+ 'идея, от которой хочется встать и действовать|первую искру легко погасить чужим сомнением',
+ 'перед вами два пути, и оба заслуживают внимания|можно долго смотреть вдаль и так и не выйти из дома',
+ 'первые плоды работы уже видны|не торопите то, чему ещё нужно время',
+ 'есть с кем отпраздновать маленькую победу|за праздником можно забыть о следующем шаге',
+ 'спор помогает увидеть сильную идею|желание победить мешает слышать других',
+ 'ваши усилия наконец заметили|легко попасть в зависимость от аплодисментов',
+ 'у вас достаточно сил защитить своё решение|не каждое возражение требует боя',
+ 'новости ускоряют дело|скорость обгоняет смысл',
+ 'после долгого пути вы знаете, на что способны|усталость заставляет ждать подвоха',
+ 'большое дело подходит к концу|пора разделить нагрузку с другими',
+ 'любопытство открывает новое занятие|восторг от старта быстро проходит',
+ 'смелый шаг меняет обстановку|можно рвануть с места, не спросив дороги',
+ 'ваш азарт передаётся окружающим|желание всё контролировать утомляет',
+ 'вы видите цель и умеете увлечь других|чужие идеи тоже заслуживают места'
+ ],
+ cups:[
+ 'появляется место для нового чувства|сердцу трудно открыться после обиды',
+ 'два человека готовы услышать друг друга|ожидания мешают увидеть человека рядом',
+ 'друзья разделят вашу радость|за шумом компании можно забыть о себе',
+ 'пауза помогает понять, чего хочется|привычка мешает заметить приглашение',
+ 'даже после потери часть дорогого остаётся с вами|взгляд задержался на том, чего уже нет',
+ 'тёплое воспоминание возвращает силы|прошлое кажется красивее настоящего',
+ 'воображение показывает сразу несколько путей|красивая мечта может заслонить реальный выбор',
+ 'вы готовы оставить то, что перестало радовать|уйти иногда проще, чем поговорить',
+ 'можно порадоваться тому, что уже есть|за новым желанием не видно исполненного',
+ 'близкие дают чувство дома|идеальная картинка мешает честному разговору',
+ 'неожиданное признание согревает|чувство ещё трудно выразить словами',
+ 'искренний жест сближает|обещание прозвучало раньше решения',
+ 'вы тонко чувствуете настроение близких|чужие переживания вытесняют свои',
+ 'вы сохраняете спокойствие даже в сильных чувствах|за внешним спокойствием трудно разглядеть вас'
+ ],
+ swords:[
+ 'нужные слова наконец нашлись|точное слово может больно задеть',
+ 'есть время взвесить обе стороны|молчание откладывает трудный выбор',
+ 'честность помогает пережить боль|старая обида окрашивает новый разговор',
+ 'отдых возвращает ясность|пауза затянулась',
+ 'можно выйти из спора и сберечь силы|цена победы выше, чем казалось',
+ 'расстояние помогает увидеть выход|не всё удастся оставить позади',
+ 'находчивость открывает обходной путь|недомолвки подрывают доверие',
+ 'можно проверить, какие ограничения реальны|привычный страх сужает выбор',
+ 'тревогу можно назвать и обсудить|мысли ходят по кругу и мешают уснуть',
+ 'тяжёлая глава наконец заканчивается|сложно поверить, что впереди есть другой путь',
+ 'один точный вопрос меняет разговор|подозрение легко принять за наблюдательность',
+ 'решительность помогает быстро разобраться|поспешный вывод ведёт к спору',
+ 'вы ясно видите границу между своим и чужим|прямота звучит резче, чем хотелось',
+ 'доводы складываются в ясное решение|у чувств тоже есть право голоса'
+ ],
+ pents:[
+ 'перед вами осязаемая возможность|ресурс останется бесполезным без первого шага',
+ 'вы находите ритм между двумя делами|переключения забирают слишком много сил',
+ 'разные умения складываются в общее дело|неясные роли мешают сотрудничеству',
+ 'созданный запас даёт опору|страх потери мешает пользоваться накопленным',
+ 'помощь ближе, чем кажется|просить о поддержке сейчас непросто',
+ 'сегодня можно и делиться, и принимать помощь|подарок может обернуться обязательством',
+ 'появились первые признаки роста|результат не всегда виден сразу',
+ 'мастерство растёт с каждым повторением|за оттачиванием мелочей теряется цель',
+ 'самостоятельность приносит удовольствие|привычка справляться в одиночку отдаляет людей',
+ 'результат вашей работы пригодится и другим|чужие ожидания могут стать грузом',
+ 'новый навык стоит попробовать на практике|одних планов пока недостаточно',
+ 'ровный темп помогает завершить начатое|порядок превращается в рутину',
+ 'забота проявляется в простых делах|на себя снова не осталось времени',
+ 'опыт даёт уверенность в завтрашнем дне|стремление всё удержать мешает переменам'
+ ]
+};
+boot();
