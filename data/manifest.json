@@ -37,6 +37,13 @@
         "break",
         "false"
       ]
+    },
+    {
+      "id": "numbers",
+      "cards": 100,
+      "data": "data/numbers.json",
+      "levels": 5,
+      "subjects": ["units", "math", "geometry", "physics"]
     }
   ]
 }

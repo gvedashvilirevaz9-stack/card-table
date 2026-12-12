@@ -1,0 +1,160 @@
+/* Numbers: teal drawing board, brass instruments and cream graph paper. */
+body.numbers{--ambient:#062629;--scene:url(assets/study.svg)}
+.numbers #backdrop{
+ background:linear-gradient(90deg,#020e1755,#07161822 25%,#030f1355 90%),var(--scene) center/cover no-repeat,radial-gradient(ellipse at 22% 32%,#22585a,#0d383a 40%,#061922 85%)
+}
+.numbers #backdrop:before,.paper:before,.bookCover:before{
+ content:"";position:absolute;inset:0;background:url(assets/grain.svg);opacity:.3;mix-blend-mode:soft-light;pointer-events:none;border-radius:inherit
+}
+.numbers #backdrop:after{opacity:.45}
+.numbers #stage>section,.numbers #stage>div:not(.fan){animation:pageIn .36s ease-out}
+@keyframes pageIn{from{translate:0 12px}}
+.numbers .panel,.numbers .hud,.numbers #stage.quiz .qa{
+ border:1px solid #d3e8db4a;backdrop-filter:blur(22px);background:linear-gradient(132deg,#112e31e6,#04131ce0);
+ box-shadow:inset 0 1px #fff1,0 24px 72px #02080666
+}
+.numbers #stage.numberMenu{display:grid;grid-template-columns:4fr 5fr;gap:clamp(35px,6vw,110px);width:min(91%,1160px);padding:7px 0 32px}
+.numbers .setup{width:100%;padding:clamp(21px,3.2dvh,34px) clamp(24px,2.8vw,42px)}
+.numbers #stage .setup h1{font-size:clamp(2rem,3vw,2.85rem);margin:8px 0 10px}
+.numbers .setup p{line-height:1.45;color:#d6e3df}
+.numbers .setup .field{margin:clamp(12px,1.95dvh,22px) 0}
+.numbers .setup .field h3{font-size:.93rem;color:#e8f6ef;margin-bottom:8px}
+.numbers .setup .textbtn{margin-top:13px}
+.numbers .setup .toggle{padding:3px;border-radius:14px;background:#07101570}
+.numbers .setup .toggle button{padding:9px 5px;font-size:.94rem;white-space:nowrap}
+.numbers .chips{gap:6px}
+.numbers .topics button,.grades button{border-radius:11px;font-size:.91rem;min-height:39px;padding:7px 10px;color:#e2e5e8;border:1px solid #c9edea3b;flex:auto}
+.numbers .topics [aria-pressed=true],.numbers .grades [aria-pressed=true],.numbers .setup .toggle [aria-pressed=true]{color:#122428;background:#ffe0a7;border-color:#ffe5b5;box-shadow:inset 0 1px #fff7}
+.grades{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.grades button:hover,.numbers .topics button:hover{border-color:var(--accent)}
+.numbers .historyViews{display:flex;padding:4px}
+.numbers .setup .historyViews{margin:14px 0;padding:3px;border-radius:13px}
+.numbers .setup .historyViews button{padding:9px}
+.numbers .numberRules p{margin-top:14px}
+.volume{
+ width:min(34vw,51dvh,432px);aspect-ratio: .69;justify-self:center;position:relative;
+ border-radius:13px 26px 26px 14px;transform:rotate(-5deg);background:#a98646;
+ box-shadow:-9px 15px 0 #162523,-16px 20px 25px #020711c2,0 30px 65px #020815a1
+}
+.volume:before{content:"";position:absolute;inset:5px 1px -10px 5px;background:repeating-linear-gradient(#e7cf9b 0 2px,#a58055 2px 3px);border-radius:inherit}
+.bookCover{
+ position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 2px #b38c55,inset 0 0 0 7px #0f403d,inset 0 0 0 8px #ddbd77,inset 0 0 0 12px #133b37,inset 0 0 0 13px #d9af65;
+ background:linear-gradient(90deg,#011714,#ffffff10 3%,#021314aa 5%,transparent 8%),linear-gradient(0deg,#082824 2%,transparent 50%),url(assets/numbers.svg) center/cover;
+ color:#ffdfa2;text-shadow:0 2px 4px #041912;display:flex;align-items:center;flex-direction:column;justify-content:space-between;padding:7% 5% 9%;container-type:inline-size
+}
+.bookCover strong{margin-top:auto;text-align:center;line-height:1.05;letter-spacing:-.035em;font:700 clamp(1.9rem,12cqw,3.5rem)/1.02 Lora,Georgia,serif;color:#ffe0a3}
+.bookCover small{margin-top:7%;font-size:clamp(.65rem,3.6cqw,1.03rem);letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.numbers #stage.quiz{width:min(92%,1240px);gap:13px;padding:10px 0 30px}
+.numbers .hud{padding:8px 11px 8px 20px;border-radius:16px;gap:18px}
+.numbers .hud .historyViews{order:2;margin:0}
+.numbers .quizRow{max-width:1170px;grid-template-columns:minmax(0,45fr) minmax(0,55fr);gap:clamp(28px,5vw,84px)}
+.numbers .track{margin:0 0 10px}
+.paper{
+ --ink:#183a41;--accentInk:#9b3f23;color:var(--ink);width:min(100%,48dvh,505px);aspect-ratio:.8;
+ position:relative;isolation:isolate;justify-self:end;container-type:inline-size;
+ border-radius:15px 19px 19px 14px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;
+ background:radial-gradient(ellipse at 47% 38%,#fff5d3,#f1dda7 79%,#d9b980);
+ box-shadow:inset 0 0 45px #b56d1933,inset 0 0 1px 1px #fff7d9,0 2px #957344,0 4px #f4d694,0 6px #a98351,0 8px #e6ce94,0 28px 35px #010b0eb0;
+ transform:rotate(-2deg);padding:7% 8%;overflow:hidden
+}
+.paper:before{opacity:.49;mix-blend-mode:multiply;z-index:-1}
+.paper:after{content:"";position:absolute;inset:3%;border:1px solid #7756248c;border-radius:8px;outline:1px solid #92733c55;outline-offset:4px;pointer-events:none}
+.paper header,.paper footer{display:flex;align-items:center;gap:4%;width:100%;font-weight:700;font-size:clamp(.85rem,4.2cqw,1.22rem);line-height:1.4}
+.paper header{justify-content:space-between;border-bottom:3px double #7d654f80;padding-bottom:4%;font-family:Lora,Georgia,serif}
+.paper header span{display:flex;align-items:center;gap:7px}
+.paper header span:last-child{font-size:.9em;font-variant-numeric:tabular-nums;color:var(--accentInk)}
+.paper footer{font-size:clamp(.8rem,3.65cqw,1rem);letter-spacing:.13em;text-transform:uppercase;justify-content:center;color:var(--accentInk)}
+.paper footer i{height:1px;flex:1;background:#9b3f2380;position:relative}
+.paper footer i:before{content:"";display:block;height:7px;width:7px;background:currentColor;transform:translateY(-3px) rotate(45deg)}
+.paper footer i:first-child:before{margin-left:auto}
+.engraving{position:relative;width:100%;flex:1;display:grid;place-items:center;margin:6% 0 1%;min-height:0;
+ background-image:linear-gradient(#43767d25 1px,transparent 1px),linear-gradient(90deg,#43767d25 1px,transparent 1px);
+ background-size:5cqw 5cqw;mask-image:radial-gradient(ellipse at center,#000 66%,transparent 93%)}
+.mathFigure{position:absolute;inset:0;width:100%;height:100%;stroke:var(--ink);stroke-width:2}
+.mathFigure .ink{fill:var(--ink)}
+.mathFigure .wash{fill:#39646724}
+.mathFigure .water{fill:#40767a55}
+.mathFigure .guide{stroke-dasharray:4 4;stroke-width:1.3;opacity:.78}
+.mathFigure .accent{stroke:var(--accentInk);stroke-width:2.6}
+.mathFigure .mercury{stroke:var(--accentInk);stroke-width:8}
+.mathFigure text{stroke:none;fill:var(--ink);font:italic 17px Georgia,serif;text-anchor:middle}
+.formula{font:700 clamp(1.25rem,min(11cqw,calc(147cqw / var(--letters))),3.7rem)/1.23 Lora,Georgia,serif;text-align:center;overflow-wrap:anywhere;margin:4% 0 10%;letter-spacing:-.04em}
+.numbers .qa{padding:clamp(25px,3.2vw,47px)}
+.grade{display:flex;align-items:center;gap:12px;font-size:.94rem;color:var(--accent);font-weight:700}
+.steps{display:flex;align-items:flex-end;gap:3px}
+.steps i{width:6px;background:#ffffff29;border-radius:2px;height:9px}
+.steps i:nth-child(2){height:12px}.steps i:nth-child(3){height:15px}.steps i:nth-child(4){height:18px}.steps i:nth-child(5){height:21px}.steps .lit{background:var(--accent)}
+.numbers #stage .qa h1{font:700 clamp(1.43rem,2.04vw,2.2rem)/1.28 Manrope,Arial,sans-serif;letter-spacing:-.024em;margin:18px 0 27px;text-wrap:pretty}
+.numbers .answers button{padding:9px 15px;font-size:clamp(1rem,1.37vw,1.32rem);overflow-wrap:anywhere}
+.numbers .answers button.correct:before{display:none}
+.numbers #feedback .reason{color:#f8f8eb;font-size:1.06rem;margin-top:9px;line-height:1.48}
+.numbers #next{scroll-margin-bottom:18px}
+.numbers .subjectScores{display:grid;gap:7px;grid-template-columns:repeat(2,1fr);margin-bottom:16px}
+.numbers .subjectScores div{background:#ffffff0c;border:1px solid #ffffff21;padding:9px 11px;border-radius:12px;font-size:.89rem;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.numbers .subjectScores b{color:var(--accent)}
+.numbers .studyNotes{max-height:40dvh;overflow:auto;scrollbar-width:thin;padding-right:9px}
+.numbers .studyNotes strong{display:block;color:var(--accent);margin:5px 0}
+#practice,#newNumbers{width:100%;margin:10px 0 14px}
+[data-numbers-view=card] .numbers #stage.quiz{max-width:910px;justify-content:flex-start}
+[data-numbers-view=card] .numbers .quizRow{
+ width:min(100%,clamp(370px,48dvh,550px));display:flex;flex-direction:column;gap:0;border-radius:20px;overflow:hidden;box-shadow:0 20px 54px #03081980
+}
+[data-numbers-view=card] .numbers .paper{width:100%;aspect-ratio:1.12;transform:none;border-radius:0;padding:7% 8%;box-shadow:none}
+[data-numbers-view=card] .paper .formula{margin:1.5% 0 4%;font-size:clamp(1.25rem,min(9cqw,calc(147cqw / var(--letters))),2.9rem)}
+[data-numbers-view=card] .paper .engraving{margin:1% 0}
+[data-numbers-view=card] .paper header{padding-bottom:2%}
+[data-numbers-view=card] .numbers #stage.quiz .qa{max-width:none;width:100%;border-top:none;border-radius:0;padding:clamp(16px,2.35dvh,26px)}
+[data-numbers-view=card] .numbers #stage .qa h1{font-size:clamp(1.15rem,2.3dvh,1.45rem);margin:11px 0 17px}
+[data-numbers-view=card] .numbers .answers button{min-height:48px;font-size:1.04rem;padding:7px}
+[data-numbers-view=card] .numbers .answers{gap:7px}
+@media(max-width:980px){
+ .numbers #stage.numberMenu{grid-template-columns:34fr 66fr;gap:30px}
+ .numbers .setup{padding:22px}
+ .numbers .hud{gap:10px}
+ .numbers .topics button{padding:7px 9px}
+ .numbers .answers button{padding:7px 9px}
+}
+@media(max-width:740px){
+ .numbers #stage.numberMenu{display:flex;width:93%;padding-top:10px}
+ .volume{display:none}
+ .numbers .setup{max-width:525px;padding:18px}
+ .numbers .setup .field{margin:14px 0}
+ .numbers .setup:before{content:"";float:right;width:clamp(40px,12vw,54px);aspect-ratio:.72;margin:0 2px 0 7px;transform:rotate(7deg);background:#174f4b url(assets/numbers.svg) center top/cover;border:1px solid #e7bf7e;border-radius:3px 6px 6px 3px;box-shadow:-1px 2px #b89c67,-2px 3px #174d48,0 5px 9px #010c13}
+ .numbers #stage .setup h1{font-size:clamp(1.3rem,6.35vw,1.77rem)}
+ .numbers .setup p{clear:both}
+ .numbers .setup p{font-size:.97rem}
+ .numbers .topics button{font-size:.86rem}
+ .grades button{padding:7px 4px;font-size:.84rem}
+ .numbers #stage.quiz{width:94%;gap:9px;padding:6px 0 18px;max-width:520px}
+ .numbers .hud{display:grid;grid-template-columns:1fr 1fr auto auto;gap:7px;font-size:.84rem;padding:8px 12px}
+ .numbers .hud .historyViews{grid-column:1/-1;grid-row:1;justify-self:center;margin:0}
+ .numbers .hud .historyViews button{min-height:28px;padding:5px 13px}
+ .numbers .track{margin:0 0 4px;gap:3px}
+ .numbers .quizRow{grid-template-columns:1fr;gap:14px}
+ .numbers .paper{transform:none;width:min(73vw,34dvh);justify-self:center;aspect-ratio:1;padding:5%}
+ .paper .formula{margin:2% 0 4%}
+ .numbers #stage .qa h1{font-size:1.18rem;margin:10px 0 16px}
+ .numbers .qa{padding:17px}
+ .numbers .answers{gap:7px}.numbers .answers button{min-height:48px}
+ .numbers .subjectScores div{padding:8px;font-size:.82rem}
+ .numbers #feedback .reason{font-size:1rem}
+}
+@media(max-height:800px) and (min-width:741px){
+ .numbers .setup .field{margin:11px 0}
+ .numbers #stage .setup h1{font-size:2rem}
+ .numbers .setup{padding:18px 25px}
+ .numbers .setup p{font-size:.94rem}
+ .numbers .setup .historyViews{margin:11px 0}
+ .numbers #stage.quiz{gap:8px}
+ .numbers .track{margin-bottom:5px}
+ .numbers #stage .qa h1{font-size:1.4rem;margin:12px 0 18px}
+ [data-numbers-view=card] .numbers .paper{aspect-ratio:1.28}
+ .numbers .qa{padding:22px}
+}
+@media(max-width:370px){
+ .numbers .hud{font-size:.76rem;padding:7px}
+ .numbers .setup{padding:14px}
+ .grades button{font-size:.79rem}
+ .numbers #stage .answers button{font-size:.95rem}
+ .numbers #bar strong{font-size:.95rem}
+}

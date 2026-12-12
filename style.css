@@ -132,3 +132,22 @@ dialog .primary{width:100%;margin-top:22px}
 }
 @media(max-width:385px){nav svg,.toggle svg{display:none}.daily{font-size:.79rem}.tileText{padding:0 17px 17px}.metrics>div{padding:7px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+/* Four covers share a shelf on large screens. */
+.tile.numbers{--base:#062327}
+.numbers .poster{object-position:50% 7%}
+@media(min-width:1150px){
+ .lobby .wrap{width:min(94%,1540px)}
+ .grid:has(>article:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.45vw,26px)}
+ .grid:has(>article:nth-child(4)) .tile{min-height:clamp(552px,min(70dvh,44vw),680px)}
+ .grid:has(>article:nth-child(4)) .tileText{padding:0 clamp(15px,1.4vw,25px) 23px}
+ .grid:has(>article:nth-child(4)) .tile p{font-size:1rem;min-height:4.41em}
+ .grid:has(>article:nth-child(4)) .daily{font-size:clamp(.8rem,1.03vw,.92rem)}
+ .grid:has(>article:nth-child(4)) .daily span{gap:4px}
+ .grid:has(>article:nth-child(4)) .daily b{font-size:.94rem}
+ .grid:has(>article:nth-child(4)) .tile h2{font-size:clamp(2.1rem,2.9vw,3.25rem)}
+}
+@media(min-width:941px) and (max-width:1149px){
+ .grid:has(>article:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px;margin:auto}
+}
+@media(max-width:580px){.board>.toggle{display:grid;grid-template-columns:1fr 1fr}}

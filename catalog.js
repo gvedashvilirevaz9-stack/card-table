@@ -25,7 +25,7 @@ function render(){
  else{$('.search input').oninput=e=>{search=e.target.value;catalog()};catalog()}
 }
 function catalog(){
- const fav=favorites(),list=decks.filter(d=>(view==='all'||fav.includes(d.id))&&[d.title,d.about,d.kind,d.score,d.id==='history'?'история':d.id==='future'?'рынок трейд':'судьба'].join(' ').toLowerCase().includes(search.trim().toLowerCase()));
+ const fav=favorites(),list=decks.filter(d=>(view==='all'||fav.includes(d.id))&&[d.title,d.about,d.kind,d.score,d.id==='history'?'история':d.id==='future'?'рынок трейд':d.id==='numbers'?'числа математика величины единицы измерения физика геометрия алгебра π пи обучение':'судьба'].join(' ').toLowerCase().includes(search.trim().toLowerCase()));
  $('#list').className='grid';
  $('#list').innerHTML=list.map((d,i)=>{
  const liked=fav.includes(d.id),value=bestToday(d.id);

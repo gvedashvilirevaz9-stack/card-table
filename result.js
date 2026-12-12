@@ -2,7 +2,7 @@
 // A shared card contains only public game data. Never import it into local rankings.
 const points=streak=>100+Math.min(streak,4)*25;
 function summarize(ids,answers,type,person,date){
- const list=type===0?data.tarot:type===1?(historyGame?data.history:data.figures):data.levels;
+ const list=numbersGame?data.numbers:type===0?data.tarot:type===1?(historyGame?data.history:data.figures):data.levels;
  const cards=ids.map(i=>list[i]);
  if(cards.some(c=>!c))throw Error('Unknown card');
  let xp=0,level=1,hits=0,best=0,streak=0,award='',period='';
@@ -17,6 +17,8 @@ function summarize(ids,answers,type,person,date){
    cards.forEach((c,i)=>{if(answers[i])tally[c.era]++});
    const era=Object.keys(tally).sort((a,b)=>tally[b]-tally[a])[0];
    if(tally[era]>=3){award='Специалист эпохи';period=eras[era]}
+  }else if(numbersGame){
+   ({award,period}=Numbers.award(cards,answers));
   }else if(pct>=.6){award=type===2?'Эксперт по уровням':'Эксперт по фигурам';period=best+' подряд'}
  }
  return {id:d.id,day:date,pic:person.pic,name:person.name,level,xp,n:cards.length,hits,best,award,period,ids,answers,type};
@@ -34,11 +36,11 @@ function decodeRecord(code){
  if(version!==1||id!==d.id||typeof date!=='string'||!/^\d{4}-\d\d-\d\d$/.test(date)||!Number.isFinite(Date.parse(date))||
  typeof name!=='string'||name.length>22||!Number.isInteger(pic)||pic<0||pic>7||!Array.isArray(ids)||
  ids.some(i=>!Number.isInteger(i)||i<0)||new Set(ids).size!==ids.length||typeof bits!=='string'||!/^[01]*$/.test(bits)||
- (destiny?(ids.length!==3||bits||type!==0):(![5,10,15,20].includes(ids.length)||bits.length!==ids.length||!(historyGame?[1]:[1,2]).includes(type))))throw Error('Invalid score');
+ (numbersGame?(type!==3||![5,10,20,25,100].includes(ids.length)||bits.length!==ids.length):destiny?(ids.length!==3||bits||type!==0):(![5,10,15,20].includes(ids.length)||bits.length!==ids.length||!(historyGame?[1]:[1,2]).includes(type))))throw Error('Invalid score');
  return {...summarize(ids,[...bits].map(Number),type,{name,pic},date),code};
 }
 function cardsFor(r){
- return r.ids.map(i=>(destiny?data.tarot:historyGame?data.history:r.type===2?data.levels:data.figures)[i]);
+ return r.ids.map(i=>(numbersGame?data.numbers:destiny?data.tarot:historyGame?data.history:r.type===2?data.levels:data.figures)[i]);
 }
 function readingText(cards){
  const major=cards.filter(c=>c.kind==='major').length;
@@ -60,7 +62,7 @@ function displayResult(r,review){
  <p>${100*r.hits} XP за ответы + ${r.xp-100*r.hits} XP за серии. ${review?'':'Всего в колоде '+fmt(total(d.id))+' XP.'}</p>
  ${r.award?`<div class="special">${icon('trophy')} ${r.award} · ${r.period}</div>`:''}
  ${yrs.length?`<p>Угаданные годы<br><strong>${yrs.join(' · ')}</strong></p>`:''}
- <details><summary>Разбор партии</summary>${cards.map((c,i)=>`<p>${icon(r.answers[i]?'check':'close',16)} ${historyGame?c.year+' · '+esc(c.fact):esc(c.asset+' · '+c.date+' · '+c.title+(r.type===2?'':' · '+sides[c.side]))}</p>`).join('')}</details>`;
+ ${numbersGame?Numbers.review(cards,r.answers):`<details><summary>Разбор партии</summary>${cards.map((c,i)=>`<p>${icon(r.answers[i]?'check':'close',16)} ${historyGame?c.year+' · '+esc(c.fact):esc(c.asset+' · '+c.date+' · '+c.title+(r.type===2?'':' · '+sides[c.side]))}</p>`).join('')}</details>`}`;
  change('finish',`<div class="posterWrap"><canvas id="print" width="1080" height="1350" aria-label="${d.title} · ${esc(r.name)} · ${rank(r)}"></canvas></div>
  <section class="summary panel"><div class="genre">${review?'Сохранённый результат':label} · ${r.level} / 5</div>
  <h1>${rank(r)}</h1>${block}
@@ -68,6 +70,7 @@ function displayResult(r,review){
  <button class="ghost" id="replay">${destiny?'Новый расклад':'Новая игра'}</button></div></section>`);
  $('.summary').querySelectorAll('[data-detail]').forEach(b=>b.onclick=()=>detail(cards[b.dataset.detail],+b.dataset.detail));
  $('#replay').onclick=destiny?startDraw:menu;
+ if(numbersGame&&$('#practice'))$('#practice').onclick=()=>startQuiz(cards.filter((_,i)=>!r.answers[i]));
  const canvas=$('#print');
  let file=null;
  const render=paint(canvas,r,cards).then(()=>new Promise(resolve=>canvas.toBlob(blob=>{
@@ -119,6 +122,7 @@ async function paint(canvas,r,cards){
  ctx.fillStyle=r.level>i?accent:'#ffffff3a';ctx.beginPath();ctx.roundRect(260+i*114,1080-height,104,height,6);ctx.fill();
  }
  text(destiny?cards.map(c=>c.ru).join(' · '):r.award?r.award+'  ·  '+r.period:'Лучшая серия  ·  '+r.best,1158,40,'#fff','Manrope',924);
+ if(numbersGame)text(Numbers.caption(cards),1212,31,'#f3e8d7');
  if(historyGame&&r.hits)text(cards.filter((c,i)=>r.answers[i]).map(c=>c.year).sort().join('  ·  '),1212,31,'#f3e8d7');
  text(dateText(r.day)+'    /    Sunspace Cards',1281,30,'#d6d5e8');
 }

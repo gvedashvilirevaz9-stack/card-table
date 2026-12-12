@@ -1,12 +1,12 @@
 "use strict";
 const d=decks.find(x=>x.id===new URLSearchParams(location.search).get('deck'))||decks[0];
-const destiny=d.id==='destiny',historyGame=d.id==='history';
+const destiny=d.id==='destiny',historyGame=d.id==='history',numbersGame=d.id==='numbers';
 const data={},stage=$('#stage');
 const eras={all:'Все эпохи',early:'1450–1788',age:'1789–1913',now:'1914–2025'};
 const groups={all:'Все фигуры',candle:'Свечи',turn:'Развороты',tri:'Треугольники',chan:'Каналы',flag:'Флаги',wedge:'Клинья'};
 const sides={long:'Вверх',short:'Вниз',flat:'Вбок'}, kinds={otboy:'Отбой',break:'Пробой',false:'Ложный пробой'};
 const places=['Прошлое','Настоящее','Будущее'];
-let mode=historyGame?'history':'figures',era='all',order='random',group='all',lengthChoice=10;
+let mode=numbersGame?'numbers':historyGame?'history':'figures',era='all',order='random',group='all',lengthChoice=10;
 let round=null,bag=[],drawn=[],drawPage=0,screen='',active=false,run=0;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.title=d.title+' · Sunspace Cards';
@@ -86,6 +86,7 @@ function menu(){
  $('#ask').onclick=()=>{sfx('turn');const msg=['Что из прошлого стоит взять с собой?','Какой выбор перед вами сегодня?','Каким вы видите следующий шаг?'][thought++%3];$('#whisper').textContent=msg;say(msg)};
  $('#start').onclick=startDraw;return;
  }
+ if(numbersGame)return Numbers.menu();
  const count=pool().length;
  if(![Math.min(count,10),Math.min(count,20)].includes(lengthChoice))lengthChoice=Math.min(count,10);
  const opts=historyGame?
@@ -244,8 +245,13 @@ function detail(c,n){
  $('#artZoom').onclick=$('#artFull').onclick=()=>show(`<img src="${c.src}" alt="${c.ru}">`,'zoom artFull');
 
 }
-function startQuiz(){
+function startQuiz(practice=null){
  run++;active=true;
+ if(numbersGame){
+ const list=Array.isArray(practice)?mix(practice):Numbers.list();
+ round={list,at:0,answers:[],xp:0,streak:0,best:0,locked:false,practice:Array.isArray(practice)};
+ ambience(d.id);sfx('open');return question();
+ }
  let q=pool();
  if(historyGame&&order==='sorted'){
  q.sort((a,b)=>a.year-b.year||a.n-b.n);q=q.slice(random(q.length-lengthChoice+1));
@@ -269,13 +275,16 @@ function chart(c,open){
 }
 function quizHeader(q){
  const number=q.at+1;
- return `<div class="hud"><div>Раунд ${Math.floor(q.at/5)+1} из ${Math.ceil(q.list.length/5)}</div><span>Карта ${number} / ${q.list.length}</span>
- <span class="combo">${icon('bolt',17)}<b id="chain">${q.streak}</b></span><b id="points">${fmt(q.xp)} XP</b></div>
- <div class="track">${q.list.map((_,i)=>`<i class="${i<q.at?q.answers[i]?'good':'bad':i===q.at?'current':''}"></i>`).join('')}</div>`;
+ const first=q.list.length>25?5*Math.floor(q.at/5):0;
+ const shown=q.list.length>25?q.list.slice(first,first+5):q.list;
+ return `<div class="hud"><div>${q.practice?'Практика':'Раунд '+(Math.floor(q.at/5)+1)+' из '+Math.ceil(q.list.length/5)}</div><span>Карта ${number} / ${q.list.length}</span>
+ <span class="combo">${icon('bolt',17)}<b id="chain">${q.streak}</b></span><b id="points">${q.practice?'✓ '+q.answers.filter(Boolean).length:fmt(q.xp)+' XP'}</b></div>
+ <div class="track">${shown.map((_,i)=>`<i class="${first+i<q.at?q.answers[first+i]?'good':'bad':first+i===q.at?'current':''}"></i>`).join('')}</div>`;
 }
 function question(turn=false){
  const q=round,c=q.list[q.at],number=q.at+1;
  q.locked=false;
+ if(numbersGame)return Numbers.question(q,c);
  const opts=historyGame?years(c).map(y=>[String(y),y]):Object.entries(mode==='figures'?sides:kinds);
  const answer=String(historyGame?c.year:mode==='figures'?c.side:c.kind);
  const heading=historyGame?'В каком году?':mode==='figures'?'Куда пойдёт цена?':'Что за уровень?';
@@ -302,7 +311,7 @@ function question(turn=false){
 function answerNow(b,answer,buttons,c){
  const q=round;if(q.locked||!b.isConnected)return;
  q.locked=true;
- const ok=b.dataset.answer===answer,gain=ok?points(q.streak):0;
+ const ok=b.dataset.answer===answer,gain=ok&&!q.practice?points(q.streak):0;
  q.answers.push(Number(ok));q.xp+=gain;q.streak=ok?q.streak+1:0;q.best=Math.max(q.streak,q.best);
  buttons.forEach(el=>{
   el.disabled=true;
@@ -312,31 +321,31 @@ function answerNow(b,answer,buttons,c){
    el.setAttribute('aria-label',el.textContent+', '+note);
   }
  });
- $('#points').textContent=fmt(q.xp)+' XP';$('#chain').textContent=q.streak;
+ $('#points').textContent=q.practice?'✓ '+q.answers.filter(Boolean).length:fmt(q.xp)+' XP';$('#chain').textContent=q.streak;
  $('.current').className=ok?'good':'bad';
  if(historyGame)$('#fact').textContent=c.fact;
- else{$('.blackframe').classList.add('open');$('#fact').textContent=c.asset+' · '+c.date;}
- const right=historyGame?c.year+' · '+c.title:c.title+' · '+(mode==='figures'?sides[c.side]+' · ':'')+c.date;
+ else if(!numbersGame){$('.blackframe').classList.add('open');$('#fact').textContent=c.asset+' · '+c.date;}
+ const right=numbersGame?c.options[0]:historyGame?c.year+' · '+c.title:c.title+' · '+(mode==='figures'?sides[c.side]+' · ':'')+c.date;
  const end=q.at+1===q.list.length,boundary=(q.at+1)%5===0;
- if(end){
- q.record=makeRecord(q.list.map(card=>data[mode].indexOf(card)),q.answers,mode==='levels'?2:1);
+ if(end&&!q.practice){
+ q.record=makeRecord(q.list.map(card=>data[mode].indexOf(card)),q.answers,numbersGame?3:mode==='levels'?2:1);
  logResult(q.record);active=false;
  }
- $('#feedback').innerHTML=`<p><b class="${ok?'positive':'negative'}">${ok?'Верно! +'+gain+' XP':'Ошибка'}</b> · ${esc(right)}</p>
- <button class="primary" id="next">${end?'Посмотреть результат':boundary?'Завершить раунд':'Следующая карта'}</button>`;
+ $('#feedback').innerHTML=`<p><b class="${ok?'positive':'negative'}">${ok?(q.practice?'Верно!':'Верно! +'+gain+' XP'):'Ошибка'}</b> · ${esc(right)}</p>${numbersGame?`<p class="reason">${esc(c.why)}</p>`:''}
+ <button class="primary" id="next">${end?'Посмотреть результат':boundary&&!q.practice?'Завершить раунд':'Следующая карта'}</button>`;
  sfx(ok?'yes':'no');if(ok)confetti();
  $('#next').onclick=()=>{
- if(end)return displayResult(q.record,false);
+ if(end)return q.practice?Numbers.endPractice(q):displayResult(q.record,false);
  if(!b.isConnected)return;
- if(editions.second&&!historyGame)return advanceFuture(q);
+ if(editions.second&&d.id==='future')return advanceFuture(q);
  q.at++;
- if(boundary){
+ if(boundary&&!q.practice){
  const won=q.answers.slice(-5).reduce((s,a)=>s+a,0);
  change('interval',`<section class="panel"><div class="genre">Раунд ${q.at/5} завершён</div><h1>${won} из 5</h1><p>${fmt(q.xp)} XP за игру · Серия ${q.streak}</p><button class="primary" id="continue">Начать раунд ${q.at/5+1}</button></section>`);
  $('#continue').onclick=dealQuestion;
  }else question();
  };
- if(editions.second&&!historyGame&&!end)reviewFuture(q);
+ if(editions.second&&d.id==='future'&&!end)reviewFuture(q);
  if($('#next').getBoundingClientRect().bottom>innerHeight)$('#next').scrollIntoView({block:'nearest',behavior:reduced?'instant':'smooth'});
 }
 async function boot(){

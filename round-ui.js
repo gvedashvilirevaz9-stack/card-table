@@ -1,22 +1,25 @@
 "use strict";
-// Layout changes never regenerate the quiz or its four year choices.
+// Changing the view keeps the same question and answers.
 const layoutRoot=document.documentElement;
-layoutRoot.dataset.historyView=read('history-view','card')==='table'?'table':'card';
+const layoutDeck=new URLSearchParams(location.search).get('deck')==='numbers'?'numbers':'history';
+const viewKey=layoutDeck+'View', viewPref=layoutDeck+'-view';
+const firstView=layoutDeck==='numbers'&&innerWidth>740?'table':'card';
+layoutRoot.dataset[viewKey]=read(viewPref,firstView)==='table'?'table':'card';
 function installLayoutControl(){
  const container=document.createElement('div');
  container.className='historyViews';
  container.setAttribute('role','group');
- container.setAttribute('aria-label','Вид History');
+ container.setAttribute('aria-label',layoutDeck==='numbers'?'Вид Numbers':'Вид History');
  const items=[
   ['table','Стол','M3 4h18v13H3z M8 21h8 M12 17v4'],
   ['card','Телефон','M6 3Q6 2 7 2H17Q18 2 18 3V21Q18 22 17 22H7Q6 22 6 21Z M11 19h2']
  ];
- container.innerHTML=items.map(([id,title,path])=>`<button data-viewmode="${id}" aria-pressed="${id===layoutRoot.dataset.historyView}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>${title}</button>`).join('');
+ container.innerHTML=items.map(([id,title,path])=>`<button data-viewmode="${id}" aria-pressed="${id===layoutRoot.dataset[viewKey]}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>${title}</button>`).join('');
  container.onclick=e=>{
   const mode=e.target.closest('[data-viewmode]')?.dataset.viewmode;
   if(!mode)return;
-  layoutRoot.dataset.historyView=mode;
-  save('history-view',mode);
+  layoutRoot.dataset[viewKey]=mode;
+  save(viewPref,mode);
   for(const btn of container.children)btn.setAttribute('aria-pressed',String(btn.dataset.viewmode===mode));
  };
  if($('.hud'))$('.hud').prepend(container);

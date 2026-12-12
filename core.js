@@ -2,9 +2,11 @@
 const decks = [
  {id:'destiny', title:'Destiny', kind:'Таро', icon:'moon', count:78, cover:'assets/cover-0.webp', color:'#bc97ff', score:'Destiny Score', files:['tarot'], about:'Вытяните три карты Таро и откройте свой расклад на сегодня.'},
  {id:'history', title:'History', kind:'Викторина', icon:'hour', count:160, cover:'assets/cover-1.webp', color:'#ffb865', score:'History Knowledge Score', files:['history'], about:'Угадайте год события из истории открытий, изобретений и перемен.'},
- {id:'future', title:'Future', kind:'Трейдинг', icon:'chart', count:205, cover:'assets/cover-2.webp', color:'#59e4c2', score:'Trading Score', files:['figures','levels'], about:'Изучите биржевой график и угадайте, куда пойдёт цена.'}
+ {id:'future', title:'Future', kind:'Трейдинг', icon:'chart', count:205, cover:'assets/cover-2.webp', color:'#59e4c2', score:'Trading Score', files:['figures','levels'], about:'Изучите биржевой график и угадайте, куда пойдёт цена.'},
+ {id:'numbers', title:'Numbers', kind:'Практикум', icon:'pi', count:100, cover:'assets/numbers.svg', color:'#ffcf77', score:'Numbers Score', files:['numbers'], about:'От дюймов до орбит. Проверьте себя и разберите решения.'}
 ];
 const paths = {
+ pi:'M3 8Q4 5 7 5H21 M9 5C9 15 8 18 5 20 M16 5V16Q16 21 21 18',
  grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
  heart:'M20.5 5.7a5.5 5.5 0 0 0-8.5 1 5.5 5.5 0 0 0-8.5-1C-.9 11 6.1 16.7 12 21c5.9-4.3 12.9-10 8.5-15.3Z',
  trophy:'M6 3h12v6a6 6 0 0 1-12 0Z M6 5H2q0 7 5 7M18 5h4q0 7-5 7M12 15v4m-4 2h8m-6-2h4',
@@ -50,6 +52,7 @@ function logResult(r){
  if(r.xp)save('total.'+r.id,total(r.id)+r.xp);
 }
 const ranks={
+ numbers:['Ученик','Практик','Знаток','Мастер формул','Виртуоз чисел'],
  destiny:['Тишина','Поиск','Равновесие','Решимость','Сияние'],
  history:['Путешественник','Летописец','Исследователь','Хранитель эпох','Повелитель времени'],
  future:['Наблюдатель','Стажёр биржи','Аналитик','Стратег','Мастер рынка']
@@ -102,7 +105,7 @@ function sfx(type){
 function hush(){clearInterval(ambient);window.speechSynthesis?.cancel();if(context?.state==='running')context.suspend().catch(()=>{})}
 function ambience(id){
  clearInterval(ambient);atmosphere=id;if(!sound)return;initAudio();
- const chord={destiny:[146.8,220,293.7,349,440],history:[196,246.9,293.7,392,493],future:[110,164.8,220,329.6,440]}[id];
+ const chord={destiny:[146.8,220,293.7,349,440],history:[196,246.9,293.7,392,493],numbers:[164.81,246.94,329.63,370,493.88],future:[110,164.8,220,329.6,440]}[id];
  if(!chord)return;
  let t=0;const pulse=()=>{if(document.hidden)return;note(chord[0],0,5,.027);note(chord[1],.5,4,.014);note(chord[2+t%3],1.4,3,.019);note(chord[4-t%2],2.2,1.9,.012);t++};
  pulse();ambient=setInterval(pulse,4300);
