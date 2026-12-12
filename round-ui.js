@@ -60,6 +60,18 @@ function coveredQuestion(){
  $('#openChart').onclick=reveal;
  $('.tradeBack').onclick=reveal;
 }
+// Destiny and Future turn the two sides together, only after the face is ready.
+async function flipCard(back,front){
+ if(reduced){front.style.visibility='visible';back.remove();return}
+ const opt={duration:620,easing:'cubic-bezier(.35,.06,.18,1)',fill:'both'};
+ const rotate=angle=>'perspective(1050px) rotateY('+angle+'deg)';
+ const outgoing=back.animate([{transform:rotate(0)},{transform:rotate(-180)}],opt);
+ const incoming=front.animate([{transform:rotate(180)},{transform:rotate(0)}],opt);
+ front.style.visibility='visible';
+ await Promise.allSettled([outgoing.finished,incoming.finished]);
+ back.remove();
+ outgoing.cancel();incoming.cancel();
+}
 function prepareFlip(art,unlock){
  const chart=art.querySelector('.blackframe');
  const lid=document.createElement('img');
@@ -72,14 +84,7 @@ function prepareFlip(art,unlock){
  chart.style.visibility='hidden';
  return async()=>{
   if(!art.isConnected)return;
-  if(!reduced&&editions.second){
-   const opt={duration:620,easing:'cubic-bezier(.35,.06,.18,1)',fill:'both'};
-   const back=lid.animate([{transform:'perspective(1050px) rotateY(0deg)'},{transform:'perspective(1050px) rotateY(-180deg)'}],opt);
-   chart.style.visibility='visible';
-   const front=chart.animate([{transform:'perspective(1050px) rotateY(180deg)'},{transform:'perspective(1050px) rotateY(0deg)'}],opt);
-   await Promise.allSettled([front.finished,back.finished]);
-   front.cancel();back.cancel();
-  }
+  if(editions.second)await flipCard(lid,chart);
   if(!art.isConnected)return;
   lid.remove();chart.style.visibility='visible';art.disabled=false;
   if(lens)lens.hidden=false;

@@ -38,7 +38,8 @@ function save(k,v){
  memory[k]=v;
  try{localStorage.setItem(key+k,JSON.stringify(v))}catch{toast('Память браузера недоступна. Данные останутся до закрытия окна.')}
 }
-const profile=()=>read('profile',{name:'Игрок',pic:0});
+const defaultName='Путник';
+const profile=()=>read('profile',{name:defaultName,pic:0});
 const face=p=>`assets/user-${p.pic}.webp`;
 const results=()=>read('scores',[]);
 const records=id=>results().filter(a=>a.id===id);
@@ -72,12 +73,12 @@ function show(html,cls=''){
 function editProfile(){
  let p=profile();
  show(`<h2>Профиль</h2><p>Выберите портрет для наград.</p><div class="portraits">${Array.from({length:8},(_,i)=>`<button aria-label="Портрет ${i+1}" aria-pressed="${i===p.pic}" data-pic="${i}"><img src="${face({pic:i})}" alt=""></button>`).join('')}</div>
- <form><label>Имя игрока<input class="name" required maxlength="22" value="${esc(p.name)}" autocomplete="off"></label><button class="primary">Сохранить</button></form>`);
+ <form><label>Ваше имя<input class="name" maxlength="22" value="${esc(p.name)}" placeholder="${defaultName}" autocomplete="off"></label><button class="primary">Сохранить</button></form>`);
  modal.querySelectorAll('[data-pic]').forEach(el=>el.onclick=()=>{
  modal.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed','false');el.setAttribute('aria-pressed','true');p.pic=Number(el.dataset.pic);sfx('pick');
  });
  modal.querySelector('form').onsubmit=e=>{
- e.preventDefault();p.name=$('.name').value.trim()||'Игрок';save('profile',p);modal.close();
+ e.preventDefault();p.name=$('.name').value.trim()||defaultName;save('profile',p);modal.close();
  document.querySelectorAll('.avatar img').forEach(i=>i.src=face(p));
  };
 }

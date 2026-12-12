@@ -135,11 +135,11 @@ function wireOrb(){
  el.onlostpointercapture=()=>{el.onpointermove=null;el.style.left='0px';el.style.top='0px';sfx('pick')};
  };
 }
-function fan(){
+function fan(refill=false){
  const total=bag.length,size=innerWidth<610?9:17,pages=Math.ceil(total/size);
  drawPage%=pages;
  const start=drawPage*size,len=Math.min(total-start,size);
- $('#drawzone').innerHTML=`<div class="fan" style="--len:${len}">${bag.slice(start,start+len).map((_,i)=>{
+ $('#drawzone').innerHTML=`<div class="fan${refill?' refill':''}" style="--len:${len}">${bag.slice(start,start+len).map((_,i)=>{
  const v=(i-(len-1)/2)/Math.max(1,(size-1)/2);
  return `<button class="backcard" aria-label="Выбрать карту ${i+start+1}" data-pick="${i+start}" style="--v:${v};--at:${50+v*42}%;--r:${v*18}deg;--h:${v*v*29}%;--j:${i}"><span></span></button>`;
  }).join('')}</div><div class="fanTools"><span>${start+1}–${start+len} из ${total} карт</span><button id="more" class="ghost">Другие карты</button></div>`;
@@ -147,19 +147,89 @@ function fan(){
  document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>draw(+b.dataset.pick,b));
 }
 function draw(i,btn){
- if(drawn.length>=3||!btn.isConnected)return;
+ if(drawn.length>=3||!btn.isConnected||$('#drawzone').inert)return;
  const n=drawn.length,c=bag.splice(i,1)[0];drawn.push(c);
- const slot=stage.querySelectorAll('.slot')[n],r=btn.getBoundingClientRect();
+ const slot=stage.querySelectorAll('.slot')[n];
+ if(editions.second)return dealTarot(c,n,slot,btn);
+ const r=btn.getBoundingClientRect();
  const place=slot.querySelector('.space');
  place.innerHTML=`<button class="revealed" aria-label="Рассмотреть · ${c.ru}"><img src="${c.src}" alt="${c.ru}"></button>`;
  const target=place.querySelector('button'),to=target.getBoundingClientRect();
  target.onclick=()=>detail(c,n);
  if(!reduced)target.animate([{transform:`translate(${r.x-to.x}px,${r.y-to.y}px) rotateY(160deg) scale(.54)`,opacity:0},{transform:'translate(0) rotateY(0) scale(1)',opacity:1}],{duration:680,easing:'cubic-bezier(.22,.7,.2,1)'});
+ finishDraw(c,n,slot);
+}
+function flyToSlot(source,target){
+ if(reduced)return Promise.resolve();
+ const from=source.getBoundingClientRect(),to=target.getBoundingClientRect();
+ const style=getComputedStyle(source);
+ const matrix=new DOMMatrixReadOnly(style.transform);
+ const angle=Math.atan2(matrix.b,matrix.a);
+ const scale=parseFloat(style.width)*Math.hypot(matrix.a,matrix.b)/to.width;
+ const dx=from.left+from.width/2-to.left-to.width/2;
+ const dy=from.top+from.height/2-to.top-to.height/2;
+ const flight=target.animate([
+  {transform:`translate(${dx}px,${dy}px) rotate(${angle}rad) scale(${scale})`},
+  {transform:'translateY(-1.2%) scale(1.015)',offset:.80},
+  {transform:'none'}
+ ],{duration:540,easing:'cubic-bezier(.24,.62,.32,1)'});
+ return flight.finished.catch(()=>{});
+}
+function dealTarot(c,n,slot,btn){
+ const seq=run,zone=$('#drawzone'),place=slot.querySelector('.space');
+ const target=document.createElement('button'),back=document.createElement('span');
+ target.className='revealed dealing';
+ target.setAttribute('aria-label','Карта рубашкой вверх');
+ target.disabled=true;
+ back.className='tarotBack';
+ target.append(back);
+ place.replaceChildren(target);
+ const landed=flyToSlot(btn,target);
+ btn.style.visibility='hidden';
+ zone.inert=true;
+ sfx('pick');
+ const current=()=>seq===run&&target.isConnected;
+ async function reveal(){
+  target.disabled=true;
+  target.querySelector('.retryCard')?.remove();
+  let img;
+  try{
+   // Keep progressive JPEG scans off the table. Reuse this exact decoded element.
+   img=await loadImage(c.src);
+   if(img.decode)await img.decode();
+  }catch{
+   await landed;
+   if(!current())return;
+   const retry=document.createElement('span');
+   retry.className='retryCard';retry.textContent='Повторить';
+   target.append(retry);
+   target.setAttribute('aria-label','Повторить загрузку карты');
+   target.disabled=false;
+   target.onclick=reveal;
+   return;
+  }
+  await landed;
+  if(!current())return;
+  img.alt='';img.draggable=false;img.style.visibility='hidden';
+  target.append(img);
+  await flipCard(back,img);
+  if(!current())return;
+  img.alt=c.ru;
+  target.setAttribute('aria-label','Рассмотреть · '+c.ru);
+  target.classList.remove('dealing');
+  target.onclick=()=>detail(c,n);
+  target.disabled=false;
+  zone.inert=false;
+  finishDraw(c,n,slot,true);
+ }
+ return reveal();
+}
+function finishDraw(c,n,slot,refill=false){
  slot.querySelector('b').textContent=c.ru;
  $('.crystal b').textContent=['☾','✦','☀'][n];$('.crystal').animate([{filter:'brightness(2.4)'},{filter:'brightness(1)'}],{duration:1300});
  sfx('turn');say(c.ru+'. '+c.light);
  $('#prompt').textContent=['Выберите карту настоящего','Выберите карту будущего','Ваши карты открыты'][n];
- if(n<2)fan();
+ if(n<2)fan(refill);
  else{
  stage.classList.add('complete');
  const r=makeRecord(drawn.map(c=>data.tarot.indexOf(c)),[],0);
