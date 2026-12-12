@@ -158,3 +158,49 @@ body.numbers{--ambient:#062629;--scene:url(assets/study.svg)}
  .numbers #stage .answers button{font-size:.95rem}
  .numbers #bar strong{font-size:.95rem}
 }
+
+/* Keep the drawing and hint control in place as the question moves down. */
+.numbers .quizRow{overflow-anchor:none}
+@media(min-width:741px){
+ [data-numbers-view=table] .numbers #stage.quiz{justify-content:flex-start;padding-top:clamp(10px,calc(20dvh - 104px),123px)}
+ [data-numbers-view=table] .numbers .quizRow{align-items:start}
+ [data-numbers-view=table] .numbers .qa{margin-top:clamp(0px,calc(21dvh - 139px),78px)}
+}
+.numbers .grade{min-height:36px}
+.numbers .hintToggle{
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-left:auto;flex-shrink:0;
+ font-size:.9375rem;line-height:1.25;min-height:36px;padding:7px 13px;border-radius:999px;
+ color:#e5f0ed;border:1px solid #ddebe859;background:#e8fff908;box-shadow:inset 0 1px #ffffff0a
+}
+.numbers .hintToggle:hover,.numbers .hintToggle[aria-expanded=true]{
+ background:#ffda8b18;border-color:#f8d89391;color:#ffe0a5
+}
+.numbers .hintToggle:active{transform:scale(.97)}
+#numberHint{
+ display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;
+ transition:grid-template-rows .26s ease,opacity .18s,visibility 0s .26s
+}
+#numberHint[aria-hidden=false]{
+ grid-template-rows:1fr;opacity:1;visibility:visible;transition-delay:0s
+}
+#numberHint>div{min-height:0;overflow:hidden}
+.hintNote,.numberSolution{
+ margin-top:12px;padding:13px 16px;border-radius:3px 12px 12px 3px;
+ border-left:2px solid #f4cd82aa;background:linear-gradient(105deg,#ffe3a311,#dcfff906);
+ color:#e9f1ef;font-size:1rem;line-height:1.48;overflow-wrap:anywhere
+}
+.numbers .ruleLine{
+ display:block;margin:0 0 6px;font:700 clamp(1.09rem,1.35vw,1.34rem)/1.34 Lora,Georgia,serif;
+ color:#ffdea1;letter-spacing:0;text-wrap:pretty;overflow-wrap:anywhere
+}
+.numbers .hintNote p,.numbers #feedback .reason{margin:0;color:#e7efed;line-height:1.45;font-size:1rem}
+.numbers .optionalSolution{margin-top:9px}
+.numbers .optionalSolution summary{color:#f7d79b;font-weight:700;font-size:.94rem;width:fit-content}
+.numbers .optionalSolution summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.numbers .optionalSolution[open] .whenClosed,.numbers .optionalSolution:not([open]) .whenOpen{display:none}
+.numbers .studyNotes .ruleLine{font-size:1rem}
+@media(max-width:740px){
+ .numbers .grade{gap:8px;font-size:.9rem}
+ .numbers .hintToggle{min-height:40px;padding:8px 12px}
+ .numbers .hintNote,.numbers .numberSolution{padding:10px 12px;margin-top:10px}
+}

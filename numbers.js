@@ -19,7 +19,7 @@ const Numbers=(()=>{
   <section class="panel setup">
    <div class="genre">${icon('pi',19)} Numbers · 100 карт</div>
    <h1>Числа вокруг нас</h1>
-   <p>Выберите один из четырёх ответов. После каждой задачи увидите решение.</p>
+   <p>Выберите один из четырёх ответов. «Инфо» подскажет ход решения без потери очков.</p>
    <div class="field"><h3>Тема</h3>${buttons('subject',{all:'Все',...subjects},'chips topics')}</div>
    <div class="field"><h3>Сложность</h3>${buttons('level',levels,'grades')}</div>
    <div class="field" id="sequence"><h3>Порядок</h3>${buttons('order',{rise:'По нарастающей',mix:'Вразброс'},'toggle')}</div>
@@ -47,6 +47,7 @@ const Numbers=(()=>{
   $('#rules').onclick=()=>show(`<h2>Как проходить колоду</h2>
    <p>Классы и курсы подсказывают примерную сложность. В каждой из четырёх тем по пять задач на каждую ступень.</p>
    <p>«По нарастающей» ведёт от школьных задач к университетским. «Вразброс» перемешивает весь выбор. На одной ступени карты всегда перемешаны.</p>
+   <p>Нажмите «Инфо» рядом с уровнем, чтобы вспомнить формулу или правило. Это не влияет на очки. После ошибки появится разбор с числами из задачи.</p>
    <p>В раунде пять карт. Верные ответы подряд дают 100, 125, 150, 175 и дальше по 200 XP. Ошибка обнуляет серию. Для зачёта нужно 60% верных ответов.</p>
    <p>Ответьте верно хотя бы на три вопроса одной темы с точностью от 75%, чтобы получить специализацию. Повтор ошибок в конце не меняет счёт.</p>`,'numberRules');
  }
@@ -59,18 +60,48 @@ const Numbers=(()=>{
    <footer><i></i>${subjects[c.subject]}<i></i></footer>
   </article>`;
  }
+ function solution(c,ok){
+  const worked=`<div class="numberSolution">
+   <b class="ruleLine">${esc(c.rule)}</b>
+   <p class="reason">${esc(c.why)}</p>
+  </div>`;
+  return ok?`<details class="optionalSolution"><summary><span class="whenClosed">Показать решение</span><span class="whenOpen">Скрыть решение</span></summary>${worked}</details>`:worked;
+ }
  function question(q,c){
   const ids=mix([0,1,2,3]);
   change('quiz',`${quizHeader(q)}
    <div class="quizRow">
    ${paper(c)}
    <section class="qa panel">
-    <div class="grade"><span class="steps" aria-label="Ступень ${c.level} из 5">${levels.slice(1).map((_,i)=>`<i class="${i<c.level?'lit':''}"></i>`).join('')}</span> ${levels[c.level]}</div>
+    <div class="grade"><span class="steps" aria-label="Ступень ${c.level} из 5">${levels.slice(1).map((_,i)=>`<i class="${i<c.level?'lit':''}"></i>`).join('')}</span> ${levels[c.level]}
+     <button type="button" class="hintToggle" aria-controls="numberHint" aria-expanded="false" title="Подсказка без потери очков">${icon('info',17)} Инфо</button>
+    </div>
+    <div id="numberHint" aria-hidden="true"><div>
+     <aside class="hintNote" aria-label="Как решить задачу">
+      <b class="ruleLine">${esc(c.rule)}</b>
+      <p>${esc(c.hint)}</p>
+     </aside>
+    </div></div>
     <h1>${esc(c.question)}</h1>
     <div class="answers">${ids.map(i=>`<button data-answer="${i}">${esc(c.options[i])}</button>`).join('')}</div>
     <div id="feedback" role="status"></div>
    </section></div>`);
   installLayoutControl();
+  const toggle=$('.hintToggle'),hint=$('#numberHint');
+  toggle.onclick=()=>{
+   const open=toggle.getAttribute('aria-expanded')!=='true';
+   toggle.setAttribute('aria-expanded',String(open));
+   hint.setAttribute('aria-hidden',String(!open));
+   if(open&&!q.locked){
+    // Measure the final layout only. Leave the diagram in view even on short screens.
+    Promise.allSettled(hint.getAnimations().map(a=>a.finished)).then(()=>{
+     if(!hint.isConnected||hint.getAttribute('aria-hidden')!=='false'||q.locked)return;
+     const overflow=$('.qa .answers').getBoundingClientRect().bottom+16-innerHeight;
+     const room=$('.engraving').getBoundingClientRect().top-8;
+     if(overflow>0&&room>0)window.scrollBy({top:Math.min(overflow,room),behavior:reduced?'instant':'smooth'});
+    });
+   }
+  };
   const group=Array.from(stage.querySelectorAll('[data-answer]'));
   group.forEach(b=>b.onclick=()=>answerNow(b,'0',group,c));
  }
@@ -93,7 +124,7 @@ const Numbers=(()=>{
  function review(cards,answers){
   const count=answers.filter(a=>!a).length;
   return `<div class="subjectScores">${totals(cards,answers).map(s=>`<div>${subjects[s.id]} <b>${s.hits} / ${s.n}</b></div>`).join('')}</div>
-   <details><summary>Разбор решений</summary><div class="studyNotes">${cards.map((c,i)=>`<p>${icon(answers[i]?'check':'close',16)} <b>${esc(c.print)}</b> · ${esc(c.question)}<strong>${esc(c.options[0])}</strong>${esc(c.why)}</p>`).join('')}</div></details>
+   <details><summary>Разбор решений</summary><div class="studyNotes">${cards.map((c,i)=>`<p>${icon(answers[i]?'check':'close',16)} <b>${esc(c.print)}</b> · ${esc(c.question)}<strong>${esc(c.options[0])}</strong><span class="ruleLine">${esc(c.rule)}</span>${esc(c.why)}</p>`).join('')}</div></details>
    ${count?`<button id="practice" class="ghost">Повторить ошибки · ${count}</button>`:''}`;
  }
  function endPractice(q){
@@ -218,5 +249,5 @@ const Numbers=(()=>{
   }
   return `<svg class="mathFigure" aria-hidden="true" viewBox="0 0 300 200" fill="none" stroke-linejoin="round" stroke-linecap="round">${v}</svg>`;
  }
- return {menu,list,question,award,review,endPractice,caption};
+ return {menu,list,question,solution,award,review,endPractice,caption};
 })();

@@ -331,8 +331,13 @@ function answerNow(b,answer,buttons,c){
  q.record=makeRecord(q.list.map(card=>data[mode].indexOf(card)),q.answers,numbersGame?3:mode==='levels'?2:1);
  logResult(q.record);active=false;
  }
- $('#feedback').innerHTML=`<p><b class="${ok?'positive':'negative'}">${ok?(q.practice?'Верно!':'Верно! +'+gain+' XP'):'Ошибка'}</b> · ${esc(right)}</p>${numbersGame?`<p class="reason">${esc(c.why)}</p>`:''}
+ $('#feedback').innerHTML=`<p><b class="${ok?'positive':'negative'}">${ok?(q.practice?'Верно!':'Верно! +'+gain+' XP'):'Ошибка'}</b> · ${esc(right)}</p>${numbersGame?Numbers.solution(c,ok):''}
  <button class="primary" id="next">${end?'Посмотреть результат':boundary&&!q.practice?'Завершить раунд':'Следующая карта'}</button>`;
+ if(numbersGame&&ok){
+  $('.optionalSolution').ontoggle=e=>{
+   if(e.currentTarget.open&&e.currentTarget.isConnected)e.currentTarget.scrollIntoView({block:'nearest',behavior:reduced?'instant':'smooth'});
+  };
+ }
  sfx(ok?'yes':'no');if(ok)confetti();
  $('#next').onclick=()=>{
  if(end)return q.practice?Numbers.endPractice(q):displayResult(q.record,false);
