@@ -25,9 +25,9 @@ if(historyGame||destiny){
  ).join('');
  $('#backdrop').prepend(layer);
 }
-$('#bar').innerHTML=`<button class="exit" id="exit">${icon('back')}Колоды</button><strong>${icon(d.icon,23)}${d.title}</strong><div class="utils">${soundButton()}${avatar()}</div>`;
+$('#bar').innerHTML=`<button class="exit" id="exit">${icon('back')}Колоды</button><strong>${icon(d.icon,23)}${d.title}</strong><div class="utils">${editions.control()}${soundButton()}${avatar()}</div>`;
 function leave(){
- hush();if(parent===window)location.assign('./');
+ hush();if(parent===window)location.assign('./?v='+editions.version);
  else parent.postMessage({type:'sunspace.cards.exit'},location.origin);
 }
 $('#exit').onclick=()=>{
@@ -36,6 +36,7 @@ $('#exit').onclick=()=>{
  $('#quit').onclick=leave;
 };
 function change(name,html){
+ stopReview();
  screen=name;stage.className=name;stage.innerHTML=html;
  window.scrollTo(0,0);
 }
@@ -99,6 +100,7 @@ function menu(){
  <p>${historyGame?'Прочитайте описание события и выберите год из четырёх вариантов.':mode==='figures'?'Последние шесть свечей скрыты. Предскажите движение цены по первым шестнадцати.':'Рассмотрите весь график. Определите, отскочила ли цена от линии или пробила её.'}</p>
  ${opts}<div class="field"><h3>Длина партии</h3>${choices('length',sizes,lengthChoice)}</div>
  <button class="primary" id="start">${icon('play',16)}Начать игру</button><button class="textbtn" id="rules">${icon('info',17)}Как начисляются очки</button></section>`);
+ if(historyGame)installLayoutControl();
  stage.querySelectorAll('[data-field]').forEach(b=>b.onclick=()=>{
  const v=b.dataset.value;
  switch(b.dataset.field){
@@ -179,7 +181,7 @@ function startQuiz(){
  q.sort((a,b)=>a.year-b.year||a.n-b.n);q=q.slice(random(q.length-lengthChoice+1));
  }else q=mix(q);
  round={list:q.slice(0,lengthChoice),at:0,answers:[],xp:0,streak:0,best:0,locked:false};
- ambience(d.id);sfx('open');question();
+ ambience(d.id);sfx('open');dealQuestion();
 }
 const conceal=s=>s.replace(/\b(?:1[4-9]\d{2}|20\d{2})(?:\s*[–—-]\s*(?:1[4-9]\d{2}|20\d{2}))?\b/g,'____');
 function years(c){
@@ -195,7 +197,13 @@ function years(c){
 function chart(c,open){
  return `<div class="blackframe ${open?'open':''}"><img draggable="false" src="${c.src}" alt="График ${esc(c.asset)}">${mode==='figures'?'<div class="mask"><b>?</b></div>':''}</div>`;
 }
-function question(){
+function quizHeader(q){
+ const number=q.at+1;
+ return `<div class="hud"><div>Раунд ${Math.floor(q.at/5)+1} из ${Math.ceil(q.list.length/5)}</div><span>Карта ${number} / ${q.list.length}</span>
+ <span class="combo">${icon('bolt',17)}<b id="chain">${q.streak}</b></span><b id="points">${fmt(q.xp)} XP</b></div>
+ <div class="track">${q.list.map((_,i)=>`<i class="${i<q.at?q.answers[i]?'good':'bad':i===q.at?'current':''}"></i>`).join('')}</div>`;
+}
+function question(turn=false){
  const q=round,c=q.list[q.at],number=q.at+1;
  q.locked=false;
  const opts=historyGame?years(c).map(y=>[String(y),y]):Object.entries(mode==='figures'?sides:kinds);
@@ -203,21 +211,22 @@ function question(){
  const heading=historyGame?'В каком году?':mode==='figures'?'Куда пойдёт цена?':'Что за уровень?';
  const prompt=historyGame?esc(conceal(c.fact)):esc(c.asset)+' · '+(mode==='figures'?'16 свечей открыто':'Определите тип движения');
  const art=historyGame?`<img class="eventPic" src="${c.src}" alt="Иллюстрация события">`:chart(c,false);
- change('quiz',`<div class="hud"><div>Раунд ${Math.floor(q.at/5)+1} из ${Math.ceil(q.list.length/5)}</div><span>Карта ${number} / ${q.list.length}</span>
- <span class="combo">${icon('bolt',17)}<b id="chain">${q.streak}</b></span><b id="points">${fmt(q.xp)} XP</b></div>
- <div class="track">${q.list.map((_,i)=>`<i class="${i<q.at?q.answers[i]?'good':'bad':i===q.at?'current':''}"></i>`).join('')}</div>
+ change('quiz',`${quizHeader(q)}
  <div class="quizRow"><button class="illustration" id="zoom" aria-label="Увеличить изображение">${art}<span>${icon('zoom')}</span></button>
  <div class="qa panel"><h1>${heading}</h1><p id="fact">${prompt}</p>
  <div class="answers">${opts.map(([key,label])=>`<button data-answer="${key}">${label}</button>`).join('')}</div>
  <div id="feedback" role="status"></div></div></div>`);
+ if(historyGame) installLayoutControl();
  $('#zoom').onclick=()=>show(historyGame?art:chart(c,q.locked),'zoom');
  const img=$('#zoom img');
  const buttons=Array.from(stage.querySelectorAll('[data-answer]'));
  buttons.forEach(b=>{b.disabled=true;b.onclick=()=>answerNow(b,answer,buttons,c)});
- const enable=()=>buttons.forEach(b=>b.disabled=false);
- const fail=()=>{$('#feedback').innerHTML='<button class="ghost" id="retry">Загрузить картинку ещё раз</button>';$('#retry').onclick=()=>{$('#feedback').replaceChildren();img.src=c.src}};
- img.onload=enable;if(img.complete)img.naturalWidth?enable():fail();
+ const unlock=()=>buttons.forEach(b=>b.disabled=false);
+ const enable=turn ? prepareFlip($('#zoom'),unlock) : unlock;
+ const fail=()=>{if(!img.isConnected)return;$('#feedback').innerHTML='<button class="ghost" id="retry">Загрузить картинку ещё раз</button>';$('#retry').onclick=()=>{$('#feedback').replaceChildren();img.src=c.src}};
+ img.onload=()=>{img.onload=null;enable()};
  img.onerror=fail;
+ if(img.complete)img.naturalWidth?img.onload():fail();
  if(q.list[number])new Image().src=q.list[number].src;
 }
 function answerNow(b,answer,buttons,c){
@@ -225,7 +234,14 @@ function answerNow(b,answer,buttons,c){
  q.locked=true;
  const ok=b.dataset.answer===answer,gain=ok?points(q.streak):0;
  q.answers.push(Number(ok));q.xp+=gain;q.streak=ok?q.streak+1:0;q.best=Math.max(q.streak,q.best);
- buttons.forEach(el=>{el.disabled=true;el.className=el.dataset.answer===answer?'correct':el===b?'incorrect':'fade'});
+ buttons.forEach(el=>{
+  el.disabled=true;
+  el.className=el.dataset.answer===answer?'correct':el===b?'incorrect':'fade';
+  if(el===b||el.className==='correct'){
+   const note=el===b?(ok?'ваш ответ, верно':'ваш ответ, ошибка'):'верный ответ';
+   el.setAttribute('aria-label',el.textContent+', '+note);
+  }
+ });
  $('#points').textContent=fmt(q.xp)+' XP';$('#chain').textContent=q.streak;
  $('.current').className=ok?'good':'bad';
  if(historyGame)$('#fact').textContent=c.fact;
@@ -241,13 +257,16 @@ function answerNow(b,answer,buttons,c){
  sfx(ok?'yes':'no');if(ok)confetti();
  $('#next').onclick=()=>{
  if(end)return displayResult(q.record,false);
+ if(!b.isConnected)return;
+ if(editions.second&&!historyGame)return advanceFuture(q);
  q.at++;
  if(boundary){
  const won=q.answers.slice(-5).reduce((s,a)=>s+a,0);
  change('interval',`<section class="panel"><div class="genre">Раунд ${q.at/5} завершён</div><h1>${won} из 5</h1><p>${fmt(q.xp)} XP за игру · Серия ${q.streak}</p><button class="primary" id="continue">Начать раунд ${q.at/5+1}</button></section>`);
- $('#continue').onclick=question;
+ $('#continue').onclick=dealQuestion;
  }else question();
  };
+ if(editions.second&&!historyGame&&!end)reviewFuture(q);
  if($('#next').getBoundingClientRect().bottom>innerHeight)$('#next').scrollIntoView({block:'nearest',behavior:reduced?'instant':'smooth'});
 }
 async function boot(){

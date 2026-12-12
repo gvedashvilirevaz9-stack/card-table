@@ -7,7 +7,7 @@ function render(){
  const url=new URL(location.href), d=decks.find(x=>x.id===url.searchParams.get('deck'));
  if(d){
   const src=new URL(d.entry||'deck.html',location.href);
-  src.searchParams.set('deck',d.id);
+  src.searchParams.set('deck',d.id);src.searchParams.set('v',editions.version);
   if(/^#r=[a-zA-Z0-9_-]{1,950}$/.test(url.hash))src.hash=url.hash;
   document.title=d.title+' · Sunspace Cards';document.body.className='playing';
   store.innerHTML=`<iframe title="${d.title}" src="${esc(src.href)}" allow="fullscreen; clipboard-write; web-share" allowfullscreen></iframe>`;return;
@@ -17,7 +17,7 @@ function render(){
  store.innerHTML=`<header class="mast"><div class="wrap">
  <button class="brand" data-view="all" aria-label="Sunspace Cards"><img src="assets/mark.svg" alt="">Sunspace<span>Cards</span></button>
  <nav>${tabs.map(([t,i,s])=>`<button data-view="${t}" aria-pressed="${view===t}">${icon(i,19)}${s}</button>`).join('')}</nav>
- <div class="utils">${soundButton()}${avatar()}</div></div></header>
+ <div class="utils">${editions.control()}${soundButton()}${avatar()}</div></div></header>
  <main class="wrap shelves"><div class="rowTitle"><h1>${view==='all'?'Выберите колоду':view==='favs'?'Избранное':'Мои результаты'}</h1>
  ${view==='scores'?'<span class="muted">На этом устройстве</span>':`<label class="search">${icon('search',21)}<input type="search" placeholder="Поиск колод" aria-label="Поиск колод" value="${esc(search)}"></label>`}</div>
  <section id="list"></section></main>`;
@@ -56,7 +56,7 @@ function board(){
 }
 function openDeck(id,code){
  scrollPos=scrollY;
- const u=new URL(location.href);u.searchParams.set('deck',id);u.hash=code?'r='+code:'';
+ const u=new URL(location.href);u.searchParams.set('deck',id);u.searchParams.set('v',editions.version);u.hash=code?'r='+code:'';
  history.pushState({fromLobby:true},'',u);sfx('open');render();
 }
 function leaveDeck(){
@@ -65,10 +65,11 @@ function leaveDeck(){
 }
 window.addEventListener('message',e=>{
  if(e.source!==$('iframe')?.contentWindow||e.origin!==location.origin)return;
+ if(e.data?.type==='sunspace.cards.version')editions.select(e.data.value,false);
  if(e.data?.type==='sunspace.cards.exit')leaveDeck();
  if(e.data?.type==='sunspace.cards.clean'&&location.hash)history.replaceState(history.state,'',location.pathname+location.search);
 });
-window.addEventListener('popstate',()=>{render();if(!$('iframe'))scrollTo(0,scrollPos)});
+window.addEventListener('popstate',()=>{editions.syncAddress();render();if(!$('iframe'))scrollTo(0,scrollPos)});
 store.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  const {view:v,open,like,board:tab}=b.dataset;

@@ -1,0 +1,199 @@
+/* Shared comparison controls. A version change only swaps presentation. */
+.editions,.historyViews{
+ display:inline-flex;align-items:center;justify-content:center;gap:3px;
+ background:#090b16a8;border:1px solid #ffffff29;border-radius:24px;
+ padding:3px;backdrop-filter:blur(18px);font-size:.88rem;flex:none
+}
+.editions button,.historyViews button{
+ color:#c8c8d7;border-radius:23px;padding:6px 13px;min-height:33px;
+ display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;
+}
+.editions button:hover,.historyViews button:hover{background:#fff1;color:#fff}
+.editions [aria-pressed=true],.historyViews [aria-pressed=true]{
+ background:#fffffff0;color:#141723;box-shadow:inset 0 0 1px white,0 2px 9px #0002
+}
+.historyViews{display:none}
+[data-edition="2"] .historyViews{display:inline-flex}
+[data-edition="2"] .setup .historyViews{display:flex;margin:-3px auto 20px;border-radius:15px;padding:5px}
+.setup .historyViews button{border-radius:11px;flex:1;padding:10px}
+.history .hud>.historyViews{margin:0;order:2}
+.history .hud>.historyViews+div{margin-right:auto}
+[data-edition="2"] .history .hud{
+ gap:18px;padding:8px 12px 8px 21px;border-radius:15px;border:1px solid #ffffff26;
+ background:linear-gradient(135deg,#2c2525ad,#0c0b10b8);backdrop-filter:blur(19px)
+}
+@media(max-width:1000px) and (min-width:941px){
+ nav{gap:20px}nav button{font-size:.88rem}.mast .wrap{width:96%}
+}
+@media(max-width:630px){
+ .editions{padding:2px;gap:2px}
+ .editions button{font-size:.81rem;min-height:32px;padding:6px 10px}
+ .mast .wrap{width:94%}.mast .utils,#bar .utils{gap:7px}
+ .mast .brand{font-size:1.08rem}.mast .brand img{width:33px;margin-right:4px}
+ #bar strong{position:static;transform:none;gap:3px}#bar strong svg{display:none}
+ #bar{gap:5px}.exit{gap:1px}
+ [data-edition="2"] .history .hud{padding:8px 13px;font-size:.85rem}
+ [data-edition="2"] .history .hud .historyViews{margin:0 auto}
+}
+@media(max-width:410px){
+ .mast .brand{font-size:1rem}.mast .brand img{width:27px}
+ .mast .utils,#bar .utils{gap:5px}
+ .mast .circle,#bar .circle,.mast .avatar,#bar .avatar{width:35px;height:35px}
+ .mast .brand span{margin-left:3px}
+ #bar{padding:0 2.5%}
+ #bar .exit{padding:8px 10px 8px 4px}
+ #bar .exit svg{width:16px}
+ #bar strong{font-size:1rem}
+}
+@media(max-width:360px){
+ .mast .brand img{display:none}.mast .brand{font-size:.9rem}
+ .editions button{padding:5px 8px}
+ #bar .exit{font-size:0;gap:0;width:34px;height:34px;padding:0}
+}
+
+/* Destiny keeps the original card faces and replaces only the reverse. */
+[data-edition="2"] .backcard{
+ padding:0;border:none;border-radius:6%;
+ background:#290f38 url(assets/destiny-filigree.webp) center/100% 100% no-repeat;
+ box-shadow:-4px 1px 9px #0f001c8c,0 0 0 1px #30151c;
+}
+[data-edition="2"] .backcard span{display:none}
+[data-edition="2"] .backcard:is(:hover,:focus-visible){
+ box-shadow:0 0 0 1px #ffdf9f,0 0 19px #dfb05666;filter:brightness(1.14)
+}
+
+/* White and ink denote the solution. A thin strike denotes an incorrect selection. */
+[data-edition="2"] .quiz .qa{
+ background:linear-gradient(135deg,#211f29b8,#0c101ac7);
+ box-shadow:inset 0 1px #ffffff1f,0 18px 38px #0005;
+ border:1px solid #ffffff42;backdrop-filter:blur(24px) saturate(105%)
+}
+[data-edition="2"] .answers button{
+ position:relative;background:linear-gradient(145deg,#ffffff13,#ffffff08);
+ border:1px solid #ffffff45;box-shadow:inset 0 1px #ffffff09;color:#fff;
+ transition:background-color .22s,color .22s,opacity .22s,box-shadow .22s;
+}
+[data-edition="2"] .answers button:enabled:hover{
+ color:#fff;border-color:#ffffffc9;background-color:#fff2
+}
+[data-edition="2"] .answers button.correct{
+ color:#10121a;background:#f7f8fb;
+ border-color:white;box-shadow:0 3px 18px #fff2,inset 0 -2px 4px #10183009
+}
+[data-edition="2"] .answers button.correct:before{
+ content:"";position:absolute;width:.53em;height:.26em;border-left:.105em solid;border-bottom:.105em solid;
+ left:9%;top:48%;transform:translateY(-50%) rotate(-45deg)
+}
+[data-edition="2"] .answers button.incorrect{
+ text-decoration:line-through;text-decoration-thickness:1.5px;
+ text-decoration-color:#ffebc8;color:#d1cbd0;border-color:#e2d3b960;
+ background:#0f0c1629;box-shadow:none
+}
+[data-edition="2"] .answers button.fade{opacity:.58}
+[data-edition="2"] .track .good{background:#fff}
+[data-edition="2"] .track .bad{background:repeating-linear-gradient(122deg,#ffedd280 0 2px,#ffffff18 2px 5px)}
+[data-edition="2"] #feedback .positive{color:white}
+[data-edition="2"] #feedback .negative{color:#f6d9b5}
+[data-edition="2"] .quiz #next{
+ background:#ffffff0d;border:1px solid #ffffff55;box-shadow:none;color:white
+}
+[data-edition="2"] .quiz #next:hover{background:#ffffff26;border-color:#fff9}
+
+/* History portrait. The full 1008x1152 image sits above the question with no clipping. */
+[data-edition="2"][data-history-view="card"] .history{
+ --card-width:min(94vw,clamp(328px,calc(52dvh - 62px),590px))
+}
+[data-edition="2"][data-history-view="card"] .history #stage.quiz{
+ width:min(94%,950px);padding:3px 0 18px;gap:10px;justify-content:flex-start
+}
+[data-edition="2"][data-history-view="card"] .history .track{margin:0 0 4px}
+[data-edition="2"][data-history-view="card"] .history .quizRow{
+ width:var(--card-width);max-width:100%;display:flex;flex-direction:column;gap:0;
+ border:1px solid #d6e4fa9c;border-radius:23px;overflow:hidden;
+ background:#151e2b52;box-shadow:0 16px 60px #05050b88,0 2px 5px #0004;
+}
+[data-edition="2"][data-history-view="card"] .history .illustration{
+ width:100%;border-radius:0;box-shadow:none
+}
+[data-edition="2"][data-history-view="card"] .history .illustration span{
+ bottom:10px;right:10px;padding:6px 8px
+}
+[data-edition="2"][data-history-view="card"] .history #stage .qa{
+ width:100%;max-width:none;padding:clamp(14px,1.8dvh,24px) clamp(15px,2.3dvh,26px);
+ border:0;border-radius:0;border-top:1px solid #d7e3ff63;
+ background:linear-gradient(155deg,#475b73cb,#202e42dd 65%,#142134e8);
+ box-shadow:inset 0 1px #ffffff22;backdrop-filter:blur(24px)
+}
+[data-edition="2"][data-history-view="card"] .history #stage .qa h1{
+ font-size:clamp(1.22rem,2.56dvh,1.78rem)
+}
+[data-edition="2"][data-history-view="card"] .history .qa #fact{
+ font-size:clamp(1rem,1.8dvh,1.22rem);line-height:1.38;color:#f8fbff;margin:8px 0 14px
+}
+[data-edition="2"][data-history-view="card"] .history .answers{gap:7px}
+[data-edition="2"][data-history-view="card"] .history .answers button{
+ font-size:clamp(1rem,2.02dvh,1.36rem);min-height:43px;padding:8px 16px;border-radius:12px
+}
+[data-edition="2"][data-history-view="card"] .history #feedback:not(:empty){margin-top:11px}
+[data-edition="2"][data-history-view="card"] .history #feedback p{font-size:.93rem}
+[data-edition="2"][data-history-view="card"] .history #next{margin-top:10px;min-height:42px;padding:9px}
+@media(min-width:741px) and (max-height:850px){
+ [data-edition="2"][data-history-view="card"] .history #bar{height:62px}
+ [data-edition="2"][data-history-view="card"] .history #stage.quiz{min-height:calc(100dvh - 62px)}
+ [data-edition="2"][data-history-view="card"] .history .hud{padding:4px 8px 4px 16px}
+}
+@media(max-width:630px){
+ [data-edition="2"] .history .hud{display:grid;grid-template-columns:1fr 1fr auto auto;column-gap:8px;row-gap:6px}
+ [data-edition="2"] .history .hud .historyViews{grid-column:1/-1;grid-row:1;justify-self:center}
+ [data-edition="2"] .history .historyViews button{padding:5px 12px;min-height:29px}
+ [data-edition="2"] .history .hud .historyViews+div{margin:0}
+ [data-edition="2"] .history .hud span{white-space:nowrap}
+}
+@media(max-width:365px){
+ [data-edition="2"] .history .hud{font-size:.78rem;padding:8px}
+}
+
+/* Future uses one frame size for the reverse, shuttered face and answer. */
+.tradeBack,.tradeLid{
+ background:#081729;aspect-ratio:1008/1613;overflow:hidden;object-fit:cover;
+ backface-visibility:hidden
+}
+.tradeBack{cursor:pointer}
+.tradeBack img{width:100%;height:100%;object-fit:cover;transition:filter .22s}
+.tradeBack:hover img{filter:brightness(1.15)}
+.tradeLid{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit}
+.future .blackframe{backface-visibility:hidden}
+[data-edition="2"] .covered .qa h1{margin:14px 0 17px}
+[data-edition="2"] .covered .qa p{color:#e7eaf2;font-size:1.12rem}
+#openChart{width:100%;margin-top:24px;background:#f7f8fb;color:#131823;box-shadow:0 4px 20px #fff1}
+.future #stage.chartTurn>div{animation:none}
+.future #stage.chartTurn .qa{animation:appear .38s both}
+@media(min-width:741px){
+ [data-edition="2"][data-history-view="card"] .history:has(#stage.quiz) .sunDust{
+  left:calc(50% - var(--card-width) / 2 - 5vw)
+ }
+}
+.reviewControls{margin-top:14px}
+.reviewLabel{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#e4edf1;font-size:.93rem}
+.reviewLabel b{display:inline-block;min-width:1ch;font-variant-numeric:tabular-nums}
+.reviewLabel button{color:#fff;padding:7px 10px;border-radius:10px;background:#ffffff0f}
+.reviewLabel button:hover{background:#ffffff23}
+.reviewBar{height:3px;background:#ffffff24;border-radius:3px;overflow:hidden;margin-top:9px}
+.reviewBar i{display:block;width:100%;height:100%;background:#e5f8ff;transform-origin:left}
+[data-edition="2"] .future .quiz .qa{padding:clamp(22px,2.4vw,36px)}
+[data-edition="2"] .future #feedback p{line-height:1.4}
+@media(max-width:740px){
+ [data-edition="2"] .future .quiz .qa{padding:16px 18px}
+ [data-edition="2"] .future #stage.quiz{padding:5px 0 15px}
+ [data-edition="2"] .future .illustration{width:min(75vw,32.5dvh)}
+ [data-edition="2"] .future #openChart{margin-top:14px}
+ [data-edition="2"] .quiz #next{scroll-margin-bottom:14px}
+ [data-edition="2"] .future .answers button.correct:before{display:none}
+ [data-edition="2"] .future .covered .qa h1{margin:8px 0 11px}
+ [data-edition="2"] .future .covered .qa p{font-size:1rem}
+ [data-edition="2"] .future .reviewLabel{font-size:.86rem;flex-wrap:wrap}
+ [data-edition="2"] .future #feedback:not(:empty){margin-top:10px}
+ [data-edition="2"] .future #next{min-height:40px;padding:8px;margin-top:9px}
+ [data-edition="2"] .future .reviewControls{margin-top:5px}
+}
+@media(prefers-reduced-motion:reduce){.reviewBar{display:none}}

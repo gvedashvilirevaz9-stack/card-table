@@ -123,7 +123,7 @@ async function paint(canvas,r,cards){
  text(dateText(r.day)+'    /    Sunspace Cards',1281,30,'#d6d5e8');
 }
 function shareWindow(r,file){
- const url=new URL('./',location.href);url.searchParams.set('deck',d.id);url.hash='r='+r.code;
+ const url=new URL('./',location.href);url.searchParams.set('deck',d.id);url.searchParams.set('v',editions.version);url.hash='r='+r.code;
  const msg=`${d.title} · ${rank(r)} · ${scoreText(r)} | Sunspace Cards`;
  const shareLinks=[['Telegram','https://t.me/share/url?url='+encodeURIComponent(url.href)+'&text='+encodeURIComponent(msg)],['WhatsApp','https://wa.me/?text='+encodeURIComponent(msg+' '+url.href)],['X','https://twitter.com/intent/tweet?text='+encodeURIComponent(msg)+'&url='+encodeURIComponent(url.href)]];
  show(`<h2>Поделиться</h2><p>QR-код откроет эту карточку с именем игрока и результатом.</p>
