@@ -1,0 +1,2647 @@
+{
+ "ui": {
+  "Язык": "Dil",
+  "Смена языка": "Dil seçimi",
+  "Начатая партия будет прервана. Сменить язык?": "Cari oyun yarımçıq qalacaq. Dil dəyişdirilsin?",
+  "Сменить язык": "Dili dəyiş",
+  "Отмена": "Ləğv et",
+  "Таро": "Tarot",
+  "Destiny Score": "Destiny · xalı",
+  "Вытяните три карты Таро и откройте свой расклад на сегодня.": "Üç Tarot kartı çəkin və bugünkü açılımınıza baxın.",
+  "Викторина": "Viktorina",
+  "History Knowledge Score": "History · xalı",
+  "Угадайте год события из истории открытий, изобретений и перемен.": "Kəşflər, ixtiralar və dəyişikliklər tarixindən bir hadisənin ilini tapın.",
+  "Трейдинг": "Treydinq",
+  "Trading Score": "Trading · xalı",
+  "Изучите биржевой график и угадайте, куда пойдёт цена.": "Birja qrafikinə baxın və qiymətin hansı istiqamətdə dəyişəcəyini tapın.",
+  "Практикум": "Məşq",
+  "Numbers Score": "Numbers · xalı",
+  "От дюймов до орбит. Проверьте себя и разберите решения.": "Düymdən orbitə qədər. Özünüzü sınayın və həlləri araşdırın.",
+  "Память браузера недоступна. Данные останутся до закрытия окна.": "Brauzerin yaddaşı əlçatan deyil. Pəncərə bağlananda məlumatlar silinəcək.",
+  "Путник": "Yolçu",
+  "Ученик": "Şagird",
+  "Практик": "Təcrübəçi",
+  "Знаток": "Bilici",
+  "Мастер формул": "Düstur ustası",
+  "Виртуоз чисел": "Ədədlər virtuozu",
+  "Тишина": "Sükut",
+  "Поиск": "Axtarış",
+  "Равновесие": "Tarazlıq",
+  "Решимость": "Qətiyyət",
+  "Сияние": "Parıltı",
+  "Путешественник": "Səyyah",
+  "Летописец": "Salnaməçi",
+  "Исследователь": "Tədqiqatçı",
+  "Хранитель эпох": "Dövrlərin qoruyucusu",
+  "Повелитель времени": "Zamanın hökmdarı",
+  "Наблюдатель": "Müşahidəçi",
+  "Стажёр биржи": "Birja təcrübəçisi",
+  "Аналитик": "Analitik",
+  "Стратег": "Strateq",
+  "Мастер рынка": "Bazar ustası",
+  "Профиль": "Profil",
+  "Выключить звук": "Səsi söndür",
+  "Включить звук": "Səsi aç",
+  "Закрыть": "Bağla",
+  "Портрет": "Portret",
+  "Выберите портрет для наград.": "Mükafatlar üçün portret seçin.",
+  "Ваше имя": "Adınız",
+  "Сохранить": "Yadda saxla",
+  "Версия": "Versiya",
+  "Версия оформления": "Dizayn versiyası",
+  "Каталог": "Kataloq",
+  "Избранное": "Seçilmişlər",
+  "Результаты": "Nəticələr",
+  "Выберите колоду": "Dəst seçin",
+  "Мои результаты": "Nəticələrim",
+  "На этом устройстве": "Bu cihazda",
+  "Поиск колод": "Dəst axtar",
+  "история": "tarix",
+  "рынок трейд": "bazar birja ticarət treydinq",
+  "числа математика величины единицы измерения физика геометрия алгебра π пи обучение": "ədədlər rəqəmlər riyaziyyat kəmiyyətlər ölçü vahidləri fizika həndəsə cəbr π pi təhsil",
+  "судьба": "tale",
+  "Убрать из избранного": "Seçilmişlərdən sil",
+  "В избранное": "Seçilmişlərə əlavə et",
+  "Последняя ступень дня": "Günün son pilləsi",
+  "Лучший результат сегодня": "Bugünkü ən yaxşı nəticə",
+  "карт": "kart",
+  "Открыть": "Aç",
+  "Ничего не найдено": "Heç nə tapılmadı",
+  "Здесь будут любимые колоды": "Sevimli dəstləriniz burada görünəcək",
+  "Попробуйте другое название.": "Başqa adla axtarın.",
+  "Нажмите на сердце на обложке, чтобы добавить колоду.": "Dəsti əlavə etmək üçün üz qabığındakı ürəyə toxunun.",
+  "Все колоды": "Bütün dəstlər",
+  "Ступень сегодня": "Bugünkü pillə",
+  "Лучший счёт сегодня": "Bugünkü ən yüksək xal",
+  "Дней с раскладами": "Açılım edilən günlər",
+  "Всего опыта": "Ümumi təcrübə",
+  "Раскладов": "Açılım sayı",
+  "Партий": "Oyun sayı",
+  "Дневник раскладов": "Açılım gündəliyi",
+  "Таблица рекордов": "Rekordlar cədvəli",
+  "Последний расклад определяет ступень дня.": "Günün pilləsini son açılım müəyyən edir.",
+  "100 XP за верный ответ. Каждый следующий подряд даёт ещё 25 XP, до 200 XP за карту.": "Düzgün cavab 100 XP qazandırır. Ardıcıl hər düzgün cavab üçün daha 25 XP alırsınız. Hər karta görə ən çox 200 XP qazana bilərsiniz.",
+  "Здесь появится первый результат.": "İlk nəticəniz burada görünəcək.",
+  "Все эпохи": "Bütün dövrlər",
+  "Все фигуры": "Bütün fiqurlar",
+  "Свечи": "Şamlar",
+  "Развороты": "Dönüşlər",
+  "Треугольники": "Üçbucaqlar",
+  "Каналы": "Kanallar",
+  "Флаги": "Bayraqlar",
+  "Клинья": "Pazlar",
+  "Вверх": "Yuxarı",
+  "Вниз": "Aşağı",
+  "Вбок": "Yana",
+  "Отбой": "Geri sıçrayış",
+  "Пробой": "Qırılma",
+  "Ложный пробой": "Yalançı qırılma",
+  "Прошлое": "Keçmiş",
+  "Настоящее": "İndi",
+  "Будущее": "Gələcək",
+  "Колоды": "Dəstlər",
+  "Выйти из колоды?": "Dəstdən çıxılsın?",
+  "Незавершённая партия не попадёт в результаты.": "Yarımçıq oyun nəticələrə daxil edilməyəcək.",
+  "Продолжить": "Davam et",
+  "Выйти в каталог": "Kataloqa qayıt",
+  "Вернуться к раскладу дня": "Günün açılımına qayıt",
+  "Голос оракула": "Kahinin səsi",
+  "Спросить шар": "Kürədən soruş",
+  "Хрустальный шар": "Büllur kürə",
+  "Три карты дня": "Günün üç kartı",
+  "Задумайте вопрос. Выберите три карты, чтобы увидеть прошлое, настоящее и возможное будущее.": "Ürəyinizdə bir sual tutun. Keçmişi, indini və mümkün gələcəyi görmək üçün üç kart seçin.",
+  "Перемешать 78 карт": "78 kartı qarışdır",
+  "Игра для размышления": "Düşünmək üçün oyun",
+  "Задайте свой вопрос.": "Sualınızı verin.",
+  "Что из прошлого стоит взять с собой?": "Keçmişdən özünüzlə nə götürməyə dəyər?",
+  "Какой выбор перед вами сегодня?": "Bu gün hansı seçim qarşısındasınız?",
+  "Каким вы видите следующий шаг?": "Növbəti addımı necə görürsünüz?",
+  "Случайно": "Təsadüfi",
+  "По годам": "İllərə görə",
+  "Эпоха": "Dövr",
+  "Порядок событий": "Hadisələrin sırası",
+  "Фигуры": "Fiqurlar",
+  "Уровни": "Səviyyələr",
+  "Тип фигуры": "Fiqurun növü",
+  "Спринт · 10": "Sprint · 10",
+  "Марафон ·": "Marafon ·",
+  "карта": "kart",
+  "В каком году?": "Hansı ildə?",
+  "Куда пойдёт цена?": "Qiymət hara gedəcək?",
+  "Что за уровень?": "Bu hansı səviyyədir?",
+  "Прочитайте описание события и выберите год из четырёх вариантов.": "Hadisənin təsvirini oxuyun və dörd variantdan bir il seçin.",
+  "Последние шесть свечей скрыты. Предскажите движение цены по первым шестнадцати.": "Son altı şam gizlidir. İlk on altı şama baxıb qiymətin hərəkətini proqnozlaşdırın.",
+  "Рассмотрите весь график. Определите, отскочила ли цена от линии или пробила её.": "Bütün qrafikə baxın. Qiymətin xətdən geri sıçradığını, yoxsa xətti qırdığını müəyyən edin.",
+  "Длина партии": "Oyunun uzunluğu",
+  "Начать игру": "Oyuna başla",
+  "Как начисляются очки": "Xallar necə hesablanır",
+  "Звание специалиста даётся за три верных ответа об одной эпохе.": "Bir dövrə aid üç düzgün cavaba görə mütəxəssis adı verilir.",
+  "Фигуры и уровни взяты из исторических графиков. Игра не даёт торговых рекомендаций.": "Fiqurlar və səviyyələr keçmiş birja qrafiklərindən götürülüb. Oyun ticarət tövsiyəsi vermir.",
+  "Правила игры": "Oyun qaydaları",
+  "Раунд состоит из 5 карт. Первый верный ответ приносит 100 XP. За серию вы получаете 125, 150, 175 и затем 200 XP за каждый следующий верный ответ. Ошибка прерывает серию. Уже набранные очки сохраняются.": "Hər raundda 5 kart var. İlk düzgün cavab 100 XP qazandırır. Ardıcıl düzgün cavablar üçün əvvəl 125, 150, 175, sonra isə hər cavaba 200 XP alırsınız. Səhv seriyanı dayandırır. Qazandığınız xallar qalır.",
+  "Ступень зависит от доли верных ответов. Пороги пяти ступеней — 0%, 40%, 60%, 80% и 100%. Для прохождения нужно 60%.": "Pillə düzgün cavabların payından asılıdır. Beş pillənin hədləri 0%, 40%, 60%, 80% və 100%-dir. Keçmək üçün 60% lazımdır.",
+  "Выберите карту прошлого.": "Keçmişin kartını seçin.",
+  "Выберите карту прошлого": "Keçmişin kartını seçin",
+  "Выбрать карту": "Kart seç",
+  "из": "/",
+  "Другие карты": "Digər kartlar",
+  "Рассмотреть ·": "Yaxından bax ·",
+  "Карта рубашкой вверх": "Üzübağlı kart",
+  "Повторить": "Təkrarla",
+  "Повторить загрузку карты": "Kartı yenidən yüklə",
+  "Выберите карту настоящего": "İndinin kartını seçin",
+  "Выберите карту будущего": "Gələcəyin kartını seçin",
+  "Ваши карты открыты": "Kartlarınız açıldı",
+  "Нажмите на карту, чтобы прочесть её значение.": "Mənasını oxumaq üçün karta toxunun.",
+  "Узнать ступень дня": "Günün pilləsini öyrən",
+  "На весь экран": "Tam ekran",
+  "Светлая сторона —": "İşıqlı tərəf —",
+  "Теневая сторона —": "Kölgəli tərəf —",
+  "Только карта": "Yalnız kart",
+  "График": "Qrafik",
+  "Практика": "Məşq",
+  "Раунд": "Raund",
+  "Карта": "Kart",
+  "16 свечей открыто": "16 şam görünür",
+  "Определите тип движения": "Hərəkətin növünü müəyyən edin",
+  "Иллюстрация события": "Hadisənin təsviri",
+  "Увеличить изображение": "Şəkli böyüt",
+  "Загрузить картинку ещё раз": "Şəkli yenidən yüklə",
+  "ваш ответ, верно": "cavabınız düzgündür",
+  "ваш ответ, ошибка": "cavabınız səhvdir",
+  "верный ответ": "düzgün cavab",
+  "Верно!": "Düzdür!",
+  "Верно! +": "Düzdür! +",
+  "Ошибка": "Səhv",
+  "Посмотреть результат": "Nəticəyə bax",
+  "Завершить раунд": "Raundu bitir",
+  "Следующая карта": "Növbəti kart",
+  "завершён": "bitdi",
+  "из 5": "/ 5",
+  "XP за игру · Серия": "oyun üzrə XP · Seriya",
+  "Начать раунд": "Raunda başla",
+  "Открываем колоду…": "Dəst açılır…",
+  "Не удалось открыть результат. Начните новую игру.": "Nəticəni açmaq mümkün olmadı. Yeni oyuna başlayın.",
+  "Повторить загрузку": "Yenidən yüklə",
+  "Специалист эпохи": "Dövr üzrə mütəxəssis",
+  "Эксперт по уровням": "Səviyyələr üzrə ekspert",
+  "Эксперт по фигурам": "Fiqurlar üzrə ekspert",
+  "подряд": "ardıcıl",
+  "чувствам": "hissləriniz",
+  "действию": "hərəkətləriniz",
+  "мыслям и решениям": "fikir və qərarlarınız",
+  "практическим делам": "gündəlik işləriniz",
+  "В раскладе преобладают старшие арканы. Какое большое решение стоит за вашим вопросом?": "Açılımda böyük arkanlar üstünlük təşkil edir. Sualınızın arxasında hansı mühüm qərar dayanır?",
+  "Все три карты одной масти. Сегодня стоит присмотреться к": "Hər üç kart eyni növdəndir. Bu gün diqqətə layiq olan mövzu —",
+  "От тени к свету. Что раньше мешало, а теперь может стать опорой?": "Kölgədən işığa. Əvvəllər sizə mane olan nə indi dayağınız ola bilər?",
+  "Последняя карта предлагает замедлиться. Что стоит обдумать, прежде чем действовать?": "Son kart sizə tələsməməyi məsləhət görür. Hərəkətə keçməzdən əvvəl nəyi düşünməyə dəyər?",
+  "Карты открывают разные стороны вопроса. Какой небольшой шаг вы готовы сделать сегодня?": "Kartlar sualın müxtəlif tərəflərini göstərir. Bu gün hansı kiçik addımı atmağa hazırsınız?",
+  "Ваш расклад": "Açılımınız",
+  "Без единой ошибки": "Bir səhv də yoxdur",
+  "Испытание пройдено": "Sınaqdan keçdiniz",
+  "Попробуйте ещё раз": "Yenidən sınayın",
+  "Как определяется ступень": "Pillə necə müəyyən edilir",
+  "От равновесия на третьей ступени светлая карта поднимает на одну, тёмная опускает на одну, смешанная оставляет на месте. Это символ дня, а не оценка удачи.": "Üçüncü pillədən, tarazlıqdan başlayırsınız. İşıqlı kart sizi bir pillə qaldırır, qaranlıq kart bir pillə endirir, qarışıq kart isə yerinizdə saxlayır. Bu, günün rəmzidir və bəxtinizi ölçmür.",
+  "Всего в колоде": "Dəstdə cəmi",
+  "Угаданные годы": "Tapılan illər",
+  "Разбор партии": "Oyunun təhlili",
+  "Верных ответов": "Düzgün cavablar",
+  "Лучшая серия": "Ən yaxşı seriya",
+  "За игру": "Oyun üzrə",
+  "XP за ответы +": "XP cavablara görə +",
+  "XP за серии.": "XP seriyalara görə.",
+  "Сохранённый результат": "Saxlanmış nəticə",
+  "Новый расклад": "Yeni açılım",
+  "Новая игра": "Yeni oyun",
+  "Поделиться": "Paylaş",
+  "Не удалось собрать картинку. Можно поделиться ссылкой.": "Şəkli hazırlamaq mümkün olmadı. Keçidi paylaşa bilərsiniz.",
+  "Ступень": "Pillə",
+  "Лучшая серия  ·": "Ən yaxşı seriya ·",
+  "Поделиться с устройства": "Cihazdan paylaş",
+  "Скачать PNG": "PNG endir",
+  "QR-код откроет эту карточку с именем и результатом.": "QR kod bu kartı adınız və nəticənizlə birlikdə açacaq.",
+  "QR-код результата": "Nəticənin QR kodu",
+  "Копировать ссылку": "Keçidi kopyala",
+  "Ссылка скопирована": "Keçid kopyalandı",
+  "Можно сохранить картинку или скопировать ссылку.": "Şəkli saxlaya və ya keçidi kopyalaya bilərsiniz.",
+  "Вид Numbers": "Numbers görünüşü",
+  "Вид History": "History görünüşü",
+  "Стол": "Masa",
+  "Телефон": "Telefon",
+  "завершён ·": "bitdi ·",
+  "Откройте график и выберите направление цены.": "Qrafiki açın və qiymətin istiqamətini seçin.",
+  "Откройте график и определите, как цена отреагировала на уровень.": "Qrafiki açın və qiymətin səviyyəyə necə reaksiya verdiyini müəyyən edin.",
+  "Перевернуть карту": "Kartı çevir",
+  "Открыть карту": "Kartı aç",
+  "До следующей карты": "Növbəti karta qədər",
+  "с": "san",
+  "Пауза": "Fasilə",
+  "Величины": "Kəmiyyətlər",
+  "Математика": "Riyaziyyat",
+  "Геометрия": "Həndəsə",
+  "Физика": "Fizika",
+  "Все уровни": "Bütün səviyyələr",
+  "5–6 классы": "5–6-cı siniflər",
+  "7–8 классы": "7–8-ci siniflər",
+  "9–11 классы": "9–11-ci siniflər",
+  "Первый курс": "Birinci kurs",
+  "Вуз": "Ali məktəb",
+  "Мастер измерений": "Ölçmə ustası",
+  "Знаток математики": "Riyaziyyat bilicisi",
+  "Знаток геометрии": "Həndəsə bilicisi",
+  "Знаток физики": "Fizika bilicisi",
+  "Все": "Hamısı",
+  "По нарастающей": "Artan çətinliklə",
+  "Вразброс": "Qarışıq",
+  "Числа": "Ədədlər",
+  "вокруг нас": "ətrafımızda",
+  "100 задач &nbsp; ✦ &nbsp; 5 ступеней": "100 məsələ  ✦  5 pillə",
+  "Numbers · 100 карт": "Numbers · 100 kart",
+  "Числа вокруг нас": "Ətrafımızdakı ədədlər",
+  "Выберите один из четырёх ответов. «Инфо» подскажет ход решения без потери очков.": "Dörd cavabdan birini seçin. «İpucu» xal itirmədən həll yolunu göstərir.",
+  "Тема": "Mövzu",
+  "Сложность": "Çətinlik",
+  "Порядок": "Sıra",
+  "Карты за партию": "Oyundakı kart sayı",
+  "Уровни и очки": "Səviyyələr və xallar",
+  "Начать ·": "Başla ·",
+  "Как проходить колоду": "Dəsti necə keçməli",
+  "Классы и курсы подсказывают примерную сложность. В каждой из четырёх тем по пять задач на каждую ступень.": "Siniflər və kurslar təxmini çətinliyi göstərir. Dörd mövzunun hər birində hər pilləyə beş məsələ düşür.",
+  "«По нарастающей» ведёт от школьных задач к университетским. «Вразброс» перемешивает весь выбор. На одной ступени карты всегда перемешаны.": "«Artan çətinliklə» məktəb məsələlərindən universitet səviyyəsinə aparır. «Qarışıq» bütün seçilmiş kartları qarışdırır. Eyni pillədə kartlar həmişə qarışdırılır.",
+  "Нажмите «Инфо» рядом с уровнем, чтобы вспомнить формулу или правило. Это не влияет на очки. После ошибки появится разбор с числами из задачи.": "Düsturu və ya qaydanı xatırlamaq üçün səviyyənin yanındakı «İpucu»na toxunun. Bu, xala təsir etmir. Səhv etdikdə məsələdəki ədədlərlə həlli görəcəksiniz.",
+  "В раунде пять карт. Верные ответы подряд дают 100, 125, 150, 175 и дальше по 200 XP. Ошибка обнуляет серию. Для зачёта нужно 60% верных ответов.": "Raundda beş kart var. Ardıcıl düzgün cavablara görə 100, 125, 150, 175, sonra isə hər cavab üçün 200 XP alırsınız. Səhv seriyanı sıfırlayır. Keçmək üçün düzgün cavabların payı ən azı 60% olmalıdır.",
+  "Ответьте верно хотя бы на три вопроса одной темы с точностью от 75%, чтобы получить специализацию. Повтор ошибок в конце не меняет счёт.": "Mütəxəssis adı üçün bir mövzuda ən azı üç düzgün cavab verin və həmin mövzuda ən azı 75% dəqiqliyə çatın. Sonda səhvləri təkrarlamaq xalı dəyişmir.",
+  "Показать решение": "Həlli göstər",
+  "Скрыть решение": "Həlli gizlət",
+  "Подсказка без потери очков": "Xal itirmədən ipucu",
+  "Инфо": "İpucu",
+  "Как решить задачу": "Məsələni necə həll etməli",
+  "Разные темы": "Müxtəlif mövzular",
+  "Разные уровни": "Müxtəlif səviyyələr",
+  "Повторить ошибки ·": "Səhvlərə qayıt ·",
+  "Разбор решений": "Həllərin təhlili",
+  "Можно разобрать оставшиеся задачи ещё раз.": "Qalan məsələlərə yenidən baxa bilərsiniz.",
+  "Все задачи решены верно!": "Bütün məsələlər düzgün həll edildi!",
+  "Повторить ошибки": "Səhvlərə qayıt",
+  "Счёт партии сохранён.": "Oyunun xalı saxlanıldı.",
+  "К выбору задач": "Məsələ seçiminə qayıt",
+  "Утренняя звезда": "Səhər ulduzu",
+  "Вечерняя звезда": "Axşam ulduzu",
+  "Бычье поглощение": "Buğa udması",
+  "Медвежье поглощение": "Ayı udması",
+  "Молот": "Çəkic",
+  "Падающая звезда": "Axan ulduz",
+  "Двойная вершина": "İkiqat zirvə",
+  "Двойное дно": "İkiqat dib",
+  "Голова и плечи": "Baş və çiyinlər",
+  "Перевёрнутая голова и плечи": "Tərs baş və çiyinlər",
+  "Восходящий треугольник": "Yüksələn üçbucaq",
+  "Нисходящий треугольник": "Enən üçbucaq",
+  "Симметричный треугольник": "Simmetrik üçbucaq",
+  "Восходящий канал": "Yüksələn kanal",
+  "Нисходящий канал": "Enən kanal",
+  "Бычий флаг": "Buğa bayrağı",
+  "Медвежий флаг": "Ayı bayrağı",
+  "Три солдата": "Üç əsgər",
+  "Три вороны": "Üç qarğa",
+  "Нисходящий клин": "Enən paz",
+  "Пробой вверх": "Yuxarı qırılma",
+  "Пробой вниз": "Aşağı qırılma"
+ },
+ "tarot": [
+  [
+   "Axmaq",
+   "qapı açıqdır, bu hələ səhv demək deyil",
+   "ayağının altında yer olmadan atılan addım"
+  ],
+  [
+   "Sehrbaz",
+   "alətlər artıq masadadır",
+   "iş görmək əvəzinə gözəl bir jest"
+  ],
+  [
+   "Baş kahinə",
+   "sükut səs-küydən çox şey bilir",
+   "artıq mane olan bir sirr"
+  ],
+  [
+   "İmperatriça",
+   "rahat buraxsanız, böyüyər",
+   "əl çəkməyən qayğı"
+  ],
+  [
+   "İmperator",
+   "qaydaya arxalana bilərsiniz",
+   "qayda qəfəsə çevrilib"
+  ],
+  [
+   "Baş kahin",
+   "köhnə cavab hələ də keçərlidir",
+   "öz ayininizi başqasınınkı ilə əvəz etmisiniz"
+  ],
+  [
+   "Aşiqlər",
+   "ürəyin də qatıldığı seçim",
+   "iki yol var, ikisi də cəlb edir"
+  ],
+  [
+   "Döyüş arabası",
+   "istiqaməti qoruyursunuz",
+   "ətrafa baxmadan qazanılan qələbə"
+  ],
+  [
+   "Güc",
+   "vəhşi heyvanı nəvazişlə ram etmək olar",
+   "səbir artıq qəzəbə çevrilir"
+  ],
+  [
+   "Zahid",
+   "çıraq da sizindir, yol da",
+   "tənhalıq çox uzanıb"
+  ],
+  [
+   "Tale çarxı",
+   "çarx öz-özünə döndü",
+   "bəxtə həmişə arxalanmaq olmaz"
+  ],
+  [
+   "Ədalət",
+   "tərəzi hələ də düz çəkir",
+   "kiminsə eşitmək istəmədiyi haqq-hesab"
+  ],
+  [
+   "Asılmış adam",
+   "fasilə mənzərəni başqa cür göstərir",
+   "ilişib qalmısınız, bu artıq müdriklik deyil"
+  ],
+  [
+   "Ölüm",
+   "köhnə öz yerini boşaldır",
+   "hələ də qəbul edilməyən son"
+  ],
+  [
+   "Mötədillik",
+   "qarışıq damla-damla yaranır",
+   "o qədər qarışdırırsınız ki, dadı itir"
+  ],
+  [
+   "Şeytan",
+   "zənciri görürsünüzsə, aça da bilərsiniz",
+   "şirin, amma sizi sıxan vərdiş"
+  ],
+  [
+   "Qüllə",
+   "saxta olan uçur, həqiqət üzə çıxır",
+   "zərbədən qalxan toz hələ yatmayıb"
+  ],
+  [
+   "Ulduz",
+   "fırtınadan sonra sular durulur",
+   "tək ümidlə qarın doymur"
+  ],
+  [
+   "Ay",
+   "qaranlıqdakı hər şey bədheybət deyil",
+   "qorxu dişlərin sayını artırır"
+  ],
+  [
+   "Günəş",
+   "gün aydındır, gizlənməyə ehtiyac yoxdur",
+   "işıq elə gur düşür ki, yalana yer qalmır"
+  ],
+  [
+   "Məhkəmə",
+   "köhnə çağırış sizə çatdı",
+   "elə bir oyanış ki, yenidən yatmaq istəyirsiniz"
+  ],
+  [
+   "Dünya",
+   "dairə gözəl tamamlandı",
+   "qəfəs sandığınız bir son"
+  ],
+  [
+   "Əsaların ası",
+   "sizi ayağa qalxıb iş görməyə sövq edən fikir",
+   "başqasının şübhəsi ilk qığılcımı asanlıqla söndürə bilər"
+  ],
+  [
+   "Əsaların ikilisi",
+   "qarşınızda iki yol var, ikisi də diqqətə layiqdir",
+   "uzaqlara uzun müddət baxıb evdən heç çıxmaya bilərsiniz"
+  ],
+  [
+   "Əsaların üçlüsü",
+   "zəhmətinizin ilk bəhrəsi artıq görünür",
+   "vaxt tələb edən işi tələsdirməyin"
+  ],
+  [
+   "Əsaların dördlüsü",
+   "kiçik qələbənizi qeyd etməyə yoldaşınız var",
+   "şənlikdə növbəti addımı unutmaq olar"
+  ],
+  [
+   "Əsaların beşlisi",
+   "mübahisə güclü fikri üzə çıxarır",
+   "qalib gəlmək istəyi başqalarını dinləməyə mane olur"
+  ],
+  [
+   "Əsaların altılısı",
+   "nəhayət, zəhmətinizi gördülər",
+   "alqışlara aludə olmaq asandır"
+  ],
+  [
+   "Əsaların yeddilisi",
+   "qərarınızı müdafiə etməyə gücünüz çatır",
+   "hər etiraza görə döyüşməyə dəyməz"
+  ],
+  [
+   "Əsaların səkkizlisi",
+   "xəbərlər işi sürətləndirir",
+   "tələskənlikdə məna itir"
+  ],
+  [
+   "Əsaların doqquzlusu",
+   "uzun yoldan sonra nəyə qadir olduğunuzu bilirsiniz",
+   "yorğunluq hər işdə hiylə axtarmağa vadar edir"
+  ],
+  [
+   "Əsaların onlusu",
+   "böyük iş sona yaxınlaşır",
+   "yükü başqaları ilə bölüşməyin vaxtıdır"
+  ],
+  [
+   "Əsaların pajı",
+   "maraq yeni məşğuliyyətə yol açır",
+   "başlanğıc həvəsi tez keçir"
+  ],
+  [
+   "Əsaların cəngavəri",
+   "cəsarətli addım vəziyyəti dəyişir",
+   "yolu soruşmadan irəli atıla bilərsiniz"
+  ],
+  [
+   "Əsaların kraliçası",
+   "həvəsiniz başqalarına da keçir",
+   "hər şeyi idarə etmək istəyi yorur"
+  ],
+  [
+   "Əsaların kralı",
+   "məqsədi görür və başqalarını həvəsləndirməyi bacarırsınız",
+   "başqalarının fikirlərinə də yer verin"
+  ],
+  [
+   "Qədəhlərin ası",
+   "yeni hissə yer açılır",
+   "inciklikdən sonra ürəyi açmaq çətindir"
+  ],
+  [
+   "Qədəhlərin ikilisi",
+   "iki nəfər bir-birini dinləməyə hazırdır",
+   "gözləntilər yanınızdakı insanı görməyə mane olur"
+  ],
+  [
+   "Qədəhlərin üçlüsü",
+   "dostlar sevincinizi bölüşəcək",
+   "məclisin səs-küyündə özünüzü unuda bilərsiniz"
+  ],
+  [
+   "Qədəhlərin dördlüsü",
+   "fasilə nə istədiyinizi anlamağa kömək edir",
+   "vərdiş üzündən dəvəti görmürsünüz"
+  ],
+  [
+   "Qədəhlərin beşlisi",
+   "itkidən sonra da dəyərli olanın bir hissəsi sizinlə qalır",
+   "gözünüz artıq olmayanda qalıb"
+  ],
+  [
+   "Qədəhlərin altılısı",
+   "xoş xatirə gücünüzü qaytarır",
+   "keçmiş indidən gözəl görünür"
+  ],
+  [
+   "Qədəhlərin yeddilisi",
+   "xəyalınız bir neçə yolu eyni anda göstərir",
+   "gözəl arzu gerçək seçimi kölgədə qoya bilər"
+  ],
+  [
+   "Qədəhlərin səkkizlisi",
+   "artıq sizi sevindirməyən şeyi geridə qoymağa hazırsınız",
+   "bəzən getmək danışmaqdan asandır"
+  ],
+  [
+   "Qədəhlərin doqquzlusu",
+   "əlinizdə olana sevinə bilərsiniz",
+   "yeni arzu gerçəkləşən arzunu unutdurur"
+  ],
+  [
+   "Qədəhlərin onlusu",
+   "yaxınlarınızın yanında özünüzü evdə hiss edirsiniz",
+   "ideal mənzərə səmimi söhbətə mane olur"
+  ],
+  [
+   "Qədəhlərin pajı",
+   "gözlənilməz etiraf qəlbinizi isidir",
+   "hissi sözlə ifadə etmək hələ çətindir"
+  ],
+  [
+   "Qədəhlərin cəngavəri",
+   "səmimi jest insanları yaxınlaşdırır",
+   "qərardan əvvəl söz verildi"
+  ],
+  [
+   "Qədəhlərin kraliçası",
+   "yaxınlarınızın əhvalını incəliklə duyursunuz",
+   "başqalarının qayğıları öz hisslərinizi sıxışdırır"
+  ],
+  [
+   "Qədəhlərin kralı",
+   "hissləriniz coşanda da sakit qalırsınız",
+   "zahiri sakitliyin arxasında sizi görmək çətindir"
+  ],
+  [
+   "Qılıncların ası",
+   "lazım olan sözlər nəhayət tapıldı",
+   "sərrast söz dərindən incidə bilər"
+  ],
+  [
+   "Qılıncların ikilisi",
+   "hər iki tərəfi ölçüb-biçməyə vaxt var",
+   "susmaq çətin seçimi təxirə salır"
+  ],
+  [
+   "Qılıncların üçlüsü",
+   "dürüstlük ağrıya dözməyə kömək edir",
+   "köhnə inciklik yeni söhbətə təsir edir"
+  ],
+  [
+   "Qılıncların dördlüsü",
+   "istirahət fikri aydınlaşdırır",
+   "fasilə uzanıb"
+  ],
+  [
+   "Qılıncların beşlisi",
+   "mübahisədən çıxıb gücünüzü qoruya bilərsiniz",
+   "qələbə düşündüyünüzdən baha başa gəlir"
+  ],
+  [
+   "Qılıncların altılısı",
+   "uzaqdan çıxış yolunu görmək asanlaşır",
+   "hər şeyi geridə qoymaq mümkün olmayacaq"
+  ],
+  [
+   "Qılıncların yeddilisi",
+   "fərasət başqa yol açır",
+   "yarımçıq deyilən sözlər etimadı sarsıdır"
+  ],
+  [
+   "Qılıncların səkkizlisi",
+   "hansı məhdudiyyətlərin gerçək olduğunu yoxlaya bilərsiniz",
+   "köhnə qorxu seçimi daraldır"
+  ],
+  [
+   "Qılıncların doqquzlusu",
+   "narahatlığınızı dilə gətirib müzakirə edə bilərsiniz",
+   "eyni fikirlər başınızda dolanır və yatmağa qoymur"
+  ],
+  [
+   "Qılıncların onlusu",
+   "ağır bir fəsil nəhayət bitir",
+   "qarşıda başqa yol olduğuna inanmaq çətindir"
+  ],
+  [
+   "Qılıncların pajı",
+   "bir sərrast sual söhbəti dəyişir",
+   "şübhəçiliyi müşahidəçilik sanmaq asandır"
+  ],
+  [
+   "Qılıncların cəngavəri",
+   "qətiyyət məsələni tez aydınlaşdırmağa kömək edir",
+   "tələsik nəticə mübahisəyə aparır"
+  ],
+  [
+   "Qılıncların kraliçası",
+   "özünüzə və başqasına aid olanı aydın ayırırsınız",
+   "açıq sözünüz istədiyinizdən sərt səslənir"
+  ],
+  [
+   "Qılıncların kralı",
+   "dəlillər aydın qərara gətirir",
+   "hisslərin də söz haqqı var"
+  ],
+  [
+   "Pentaklların ası",
+   "qarşınızda gerçək fürsət var",
+   "ilk addım olmadan imkan boşa çıxacaq"
+  ],
+  [
+   "Pentaklların ikilisi",
+   "iki iş arasında ahəng tapırsınız",
+   "bir işdən digərinə keçmək çox güc aparır"
+  ],
+  [
+   "Pentaklların üçlüsü",
+   "müxtəlif bacarıqlar ortaq işdə birləşir",
+   "vəzifələrin aydın olmaması əməkdaşlığa mane olur"
+  ],
+  [
+   "Pentaklların dördlüsü",
+   "topladığınız ehtiyat sizə dayaqdır",
+   "itirmək qorxusu yığdıqlarınızdan istifadəyə mane olur"
+  ],
+  [
+   "Pentaklların beşlisi",
+   "kömək düşündüyünüzdən yaxındır",
+   "indi dəstək istəmək asan deyil"
+  ],
+  [
+   "Pentaklların altılısı",
+   "bu gün həm yardım edə, həm də yardım ala bilərsiniz",
+   "hədiyyə öhdəliyə çevrilə bilər"
+  ],
+  [
+   "Pentaklların yeddilisi",
+   "inkişafın ilk əlamətləri göründü",
+   "nəticə həmişə dərhal görünmür"
+  ],
+  [
+   "Pentaklların səkkizlisi",
+   "hər təkrar ustalığınızı artırır",
+   "xırdalıqları cilalayarkən məqsəd unudulur"
+  ],
+  [
+   "Pentaklların doqquzlusu",
+   "müstəqillik zövq verir",
+   "hər işi tək görmək vərdişi insanları uzaqlaşdırır"
+  ],
+  [
+   "Pentaklların onlusu",
+   "əməyinizin bəhrəsi başqalarına da yarayacaq",
+   "başqalarının gözləntiləri yükə çevrilə bilər"
+  ],
+  [
+   "Pentaklların pajı",
+   "yeni bacarığı işdə sınamağa dəyər",
+   "hələlik təkcə planlar kifayət etmir"
+  ],
+  [
+   "Pentaklların cəngavəri",
+   "sabit temp başladığınız işi bitirməyə kömək edir",
+   "nizam yeknəsəqliyə çevrilir"
+  ],
+  [
+   "Pentaklların kraliçası",
+   "qayğı sadə işlərdə görünür",
+   "özünüzə yenə vaxt qalmadı"
+  ],
+  [
+   "Pentaklların kralı",
+   "təcrübə sabaha inam verir",
+   "hər şeyi əldə saxlamaq istəyi dəyişikliklərə mane olur"
+  ]
+ ],
+ "history": [
+  [
+   "Çap dəzgahı",
+   "İohann Qutenberq Avropada yığılıb-sökülən hərflərlə işləyən çap dəzgahını tətbiq etdi. Kitablar daha əlçatan oldu."
+  ],
+  [
+   "Konstantinopol",
+   "Şəhər süqut etdi. Minillik Şərqi Roma imperiyası sona çatdı."
+  ],
+  [
+   "Gəmilər",
+   "Xristofor Kolumb Atlantik okeanını keçib Amerika sahilləri yaxınlığındakı adalara çatdı."
+  ],
+  [
+   "Xəritədə xətt",
+   "İspaniya və Portuqaliya Tordesilyas müqaviləsini imzalayıb uzaq torpaqlara iddialarını okeandan keçən xətlə ayırdılar."
+  ],
+  [
+   "Hindistan sahili",
+   "Vasko da Qama Afrikanı dolanıb Hindistana çatdı və Avropadan birbaşa dəniz yolu açdı."
+  ],
+  [
+   "Qapı",
+   "Martin Lüter tezislərində indulgensiya satışına qarşı çıxdı. Reformasiya Qərb xristianlığını parçaladı."
+  ],
+  [
+   "Göldə şəhər",
+   "İspanlar və müttəfiqləri asteklərin paytaxtı Tenoçtitlanı tutdular."
+  ],
+  [
+   "Dünya səyahəti",
+   "«Viktoriya» ilk dünya səyahətindən İspaniyaya qayıtdı. Səfəri Magellan başlamış, Elkano tamamlamışdı."
+  ],
+  [
+   "Planetlər",
+   "Nikolay Kopernik Yerin Günəş ətrafında fırlandığını əsaslandıran əsərini nəşr etdirdi."
+  ],
+  [
+   "Təqvim",
+   "Papa XIII Qriqori ili fəsillərə daha dəqiq uyğunlaşdıran təqvim tətbiq etdi."
+  ],
+  [
+   "Armada",
+   "İspaniya İngiltərəyə qarşı nəhəng donanma göndərdi. Döyüşlər və fırtınalar Armadanı dağıtdı."
+  ],
+  [
+   "Liman",
+   "İngiltərə Ost-Hind şirkətinə fəaliyyət hüququ verdi. Tezliklə hollandlar da ticarət yarışına qoşuldular."
+  ],
+  [
+   "Qəsr",
+   "Tokuqava İeyasu şoqun oldu. Onun sülaləsi sonralar Yaponiyanın xarici əlaqələrini məhdudlaşdırdı."
+  ],
+  [
+   "Qala",
+   "İngilislər Şimali Amerikada ilk daimi yaşayış məntəqələri olan Ceymstaunu saldılar."
+  ],
+  [
+   "Teleskop",
+   "Qaliley teleskopunu səmaya yönəltdi. Sonra Ayda dağları və Yupiterin peyklərini gördü."
+  ],
+  [
+   "Boş meydan",
+   "1648-ci ilə qədər Mərkəzi Avropanı viran qoyan Otuzillik müharibə başladı."
+  ],
+  [
+   "Qan dövranı",
+   "Uilyam Harvey ürəyin qanı bədəndə dövr etdirdiyini göstərdi."
+  ],
+  [
+   "Tac Mahal",
+   "Aqrada məqbərənin tikintisi başladı. Kompleks təxminən 1653-cü ildə tamamlandı."
+  ],
+  [
+   "Sülh",
+   "Vestfaliya sülhü Otuzillik müharibəyə son qoydu və dövlətlərarası dini mübahisələri həll etdi."
+  ],
+  [
+   "Rəqqas",
+   "Xristian Hüygens vaxtı daha dəqiq ölçən rəqqaslı saat düzəltdi."
+  ],
+  [
+   "Cəmiyyət",
+   "Londonda alimlər elmi fikirləri müntəzəm bölüşmək üçün Kral Cəmiyyətini yaratdılar."
+  ],
+  [
+   "Bir damla",
+   "Antoni van Levenhuk bir damla suda adi gözlə görünməyən canlılar kəşf etdi."
+  ],
+  [
+   "İşığın sürəti",
+   "Ole Römer Yupiterin peyklərini müşahidə edərək işığın yayılmasına vaxt lazım olduğunu göstərdi."
+  ],
+  [
+   "Alma",
+   "İsaak Nyuton «Riyazi əsaslar» əsərini çap etdirdi. Eyni qanun almanın düşməsini və planetlərin hərəkətini izah edirdi."
+  ],
+  [
+   "Hüquqlar haqqında Bill",
+   "İngiltərədə Hüquqlar haqqında Bill kral hakimiyyətini qanunla məhdudlaşdırdı."
+  ],
+  [
+   "Avropaya səfər",
+   "I Pyotr sənətkarlığı, gəmiqayırmanı və idarəçiliyi öyrənmək üçün Avropaya getdi."
+  ],
+  [
+   "İttifaq",
+   "İngiltərə və Şotlandiya birləşib Böyük Britaniya Krallığını yaratdılar."
+  ],
+  [
+   "Buxar maşını",
+   "Tomas Nyukomen mədənlərdən su çəkmək üçün buxar maşını quraşdırdı."
+  ],
+  [
+   "Çiçəyə qarşı qorunma",
+   "Cennerin peyvəndindən çox əvvəl İngiltərədə çiçəyə qarşı variolyasiya üsulu tətbiq olunmağa başladı."
+  ],
+  [
+   "Canlıların adları",
+   "Karl Linney «Təbiətin sistemi» əsərinin ilk nəşrini çap etdirdi. Sonralar canlılara ikili elmi adlar verdi."
+  ],
+  [
+   "Pompey",
+   "Vezuvi püskürəndə kül altında qalan şəhərdə qazıntılar başladı. Qədim küçələr üzə çıxdı."
+  ],
+  [
+   "Ensiklopediya",
+   "Didro və Dalamber geniş oxucu kütləsi üçün hazırladıqları «Ensiklopediya»nın ilk cildini nəşr etdirdilər."
+  ],
+  [
+   "Çərpələng",
+   "Bencamin Franklin şimşəyin elektriklə əlaqəsini göstərdi və ildırımötürəni tanıtdı."
+  ],
+  [
+   "Əyirici Cenni",
+   "«Cenni» əyirici maşını bir işçiyə eyni vaxtda çoxlu sap əyirməyə imkan verdi."
+  ],
+  [
+   "Sakit okean",
+   "Ceyms Kuk Sakit okeanın xəritəsini tərtib etmək üçün ilk səfərinə çıxdı."
+  ],
+  [
+   "Vattın maşını",
+   "Ceyms Vatt buxar maşınlarının səmərəsini artıran ayrıca kondensatoru patentləşdirdi."
+  ],
+  [
+   "Məclis",
+   "On üç müstəmləkə İstiqlaliyyət Bəyannaməsini qəbul edərək ABŞ-ın əsasını qoydu."
+  ],
+  [
+   "Uran",
+   "Uilyam Herşel Günəş sisteminin o vaxt bilinən sərhədlərindən kənarda planet kəşf etdi."
+  ],
+  [
+   "Hava şarı",
+   "Monqolfye qardaşlarının isti hava şarı ilk dəfə insanları səmaya qaldırdı."
+  ],
+  [
+   "Paris müqaviləsi",
+   "Sülh müqaviləsi ABŞ-ın müstəqilliyini tanıdı və müharibəyə son qoydu."
+  ],
+  [
+   "İnqilab",
+   "İyulun 14-də parislilər Bastiliyanı ələ keçirdilər. Bu, Fransa inqilabında dönüş nöqtəsi oldu."
+  ],
+  [
+   "Metr",
+   "Fransa metrik sistemi qəbul etdi. Tacirlər vahid uzunluq ölçüsü əldə etdilər."
+  ],
+  [
+   "Peyvənd",
+   "Edvard Cenner inək çiçəyi ilə peyvəndin təbii çiçəkdən qoruya bildiyini göstərdi."
+  ],
+  [
+   "Haiti",
+   "Uğurlu üsyandan sonra keçmiş qullar Haitinin müstəqilliyini elan etdilər."
+  ],
+  [
+   "Napoleon",
+   "Napoleon fransızların imperatoru oldu. Onun imperiyası belə yarandı."
+  ],
+  [
+   "Qul ticarəti",
+   "Britaniya öz gəmilərində qul ticarətini qadağan etdi."
+  ],
+  [
+   "Latın Amerikası",
+   "İspaniyanın Amerikadakı müstəmləkələrində müstəqillik hərəkatları yayıldı. 1825-ci ilədək xəritə dəyişdi."
+  ],
+  [
+   "Vyana konqresi",
+   "Napoleonun məğlubiyyətindən sonra Avropa dövlətləri sərhədləri yenidən çəkib yeni nizam barədə razılaşdılar."
+  ],
+  [
+   "Rozetta daşı",
+   "Jan-Fransua Şampolyon üç yazı sistemi ilə həkk edilmiş daşın köməyi ilə Misir heroqliflərini oxudu."
+  ],
+  [
+   "Dəmir yolu",
+   "Sərnişin və yük daşıyan Stokton–Darlinqton dəmir yolu açıldı."
+  ],
+  [
+   "Köləliyin ləğvi",
+   "Britaniya imperiyasının böyük hissəsində köləliyi ləğv edən qanun qəbul etdi."
+  ],
+  [
+   "Fotoqrafiya",
+   "Lui Dager metal lövhədə fotoşəkli qoruyub saxlamaq üsulunu açıqladı."
+  ],
+  [
+   "Teleqraf",
+   "Samuel Morze Vaşinqtondan Baltimora naqillə xəbər göndərdi. Xəbərlər artıq bir an içində çatırdı."
+  ],
+  [
+   "Neptun",
+   "Astronomlar planeti teleskopla görməzdən əvvəl onun yerini riyazi yolla hesabladılar."
+  ],
+  [
+   "Xalqların baharı",
+   "Avropanı inqilablar bürüdü. Xalqlar konstitusiya və öz müqəddəratını təyin etmək hüququ tələb etdilər."
+  ],
+  [
+   "Kristal saray",
+   "Londonda nəhəng şüşə salonda maşın dövrünün nailiyyətlərini göstərən Böyük Sərgi açıldı."
+  ],
+  [
+   "Yaponiya",
+   "Kanaqava müqaviləsi əsrlərlə davam edən məhdudiyyətlərdən sonra Yaponiya limanlarını ABŞ gəmilərinə açdı."
+  ],
+  [
+   "Xəstəxana",
+   "Florens Naytingeyl hərbi xəstəxanada qulluğu yenidən təşkil edərək müasir tibb bacısı işinin əsasını qoydu."
+  ],
+  [
+   "Darvin",
+   "Canlıların ortaq əcdadlardan gəldiyini izah edən «Növlərin mənşəyi» əsəri nəşr olundu."
+  ],
+  [
+   "İtaliya",
+   "Bir neçə italyan dövləti birləşib İtaliya Krallığını yaratdı."
+  ],
+  [
+   "Paster",
+   "Lui Paster şərabı qızdırmaqla mikrobların onu korlamasının qarşısını almağın mümkünlüyünü göstərdi. Üsul sonralar südə də tətbiq edildi."
+  ],
+  [
+   "Köləliyin sonu",
+   "ABŞ Vətəndaş müharibəsindən sonra köləliyi ləğv etdi."
+  ],
+  [
+   "Meyci",
+   "Meyci islahatları Yaponiyanın idarəçiliyində, təhsilində və sənayesində böyük dəyişikliklərə yol açdı."
+  ],
+  [
+   "Süveyş",
+   "Aralıq dənizi ilə Qırmızı dənizi birləşdirən kanal Avropadan Asiyaya yolu qısaltdı."
+  ],
+  [
+   "Mendeleyev",
+   "Dmitri Mendeleyev kimyəvi elementləri dövri cədvəldə düzdü və kəşf olunmamış elementlərə yer saxladı."
+  ],
+  [
+   "Almaniya",
+   "Alman dövlətləri vahid imperiyada birləşdi."
+  ],
+  [
+   "Telefon",
+   "Aleksandr Qrehem Bell insan nitqini naqillə ötürdü."
+  ],
+  [
+   "Elektrik işığı",
+   "Gündəlik istifadə üçün yararlı közərmə lampası elektriklə işıqlandırmada dönüş yaratdı."
+  ],
+  [
+   "Afrikanın bölüşdürülməsi",
+   "Avropa dövlətləri Berlində Afrika torpaqlarını ələ keçirmə qaydalarını yerli əhalidən soruşmadan müəyyən etdilər."
+  ],
+  [
+   "Eyfel qülləsi",
+   "Parisdə Ümumdünya Sərgisi üçün dəmir qüllə tikildi. O, maşın dövrünün rəmzinə çevrildi."
+  ],
+  [
+   "Qadınların səs hüququ",
+   "Yeni Zelandiya qadınlara parlament seçkilərində səs hüququ verən ilk özünüidarə edən ölkə oldu."
+  ],
+  [
+   "Kino",
+   "Lümyer qardaşları hərəkətli təsvirləri ictimaiyyətə nümayiş etdirdilər."
+  ],
+  [
+   "Rentgen şüaları",
+   "Vilhelm Rentgen dəri altındakı sümükləri görünən etdi. Həkimlər bədənin daxilini görmək imkanı qazandılar."
+  ],
+  [
+   "Olimpiada",
+   "Afinada ilk müasir Olimpiya Oyunları keçirildi."
+  ],
+  [
+   "Radium",
+   "Mariya və Pyer Küri radioaktivliyi araşdırarkən radiumu kəşf etdilər."
+  ],
+  [
+   "Radio",
+   "Qulyelmo Markoni Atlantik okeanının o tayından simsiz siqnal aldığını bildirdi."
+  ],
+  [
+   "İlk uçuş",
+   "Rayt qardaşları mühərrikli təyyarə ilə idarə olunan davamlı uçuş həyata keçirdilər."
+  ],
+  [
+   "Möcüzələr ili",
+   "Albert Eynşteyn işıq, atomlar, məkan və zaman arasındakı əlaqə haqqında məqalələr dərc etdi."
+  ],
+  [
+   "Avtomobil",
+   "Ford «Model T» avtomobilini təqdim etdi. Maşın daha çox ailə üçün əlçatan oldu."
+  ],
+  [
+   "Cənub qütbü",
+   "Cənub qütbünə çatan ilk ekspedisiyaya Roald Amundsen rəhbərlik etdi."
+  ],
+  [
+   "Panama",
+   "Avqustun 15-də «Ankon» Panama kanalından keçdi. Gəmilər artıq Cənubi Amerikanı dolanmaya bilərdi."
+  ],
+  [
+   "Birinci Dünya müharibəsi",
+   "Sarayevodakı sui-qəsd onlarla ölkəni müharibəyə sürüklədi. Dörd imperiya süqut etdi."
+  ],
+  [
+   "Rusiyada inqilablar",
+   "Rusiyada fevralda monarxiya devrildi, oktyabrda bolşeviklər hakimiyyəti ələ keçirdilər. SSRİ-nin yaranmasına yol açıldı."
+  ],
+  [
+   "Britaniyada səs hüququ",
+   "Britaniya müəyyən şərtlərə cavab verən, yaşı 30 və daha çox olan qadınlara səs hüququ verdi."
+  ],
+  [
+   "Millətlər Cəmiyyəti",
+   "Mübahisələri həll etmək və yeni dünya müharibəsinin qarşısını almaq üçün Millətlər Cəmiyyətinin nizamnaməsi qəbul edildi."
+  ],
+  [
+   "ABŞ-da səs hüququ",
+   "ABŞ Konstitusiyasına 19-cu düzəliş cinsə görə səs hüququndan məhrum etməyi qadağan etdi."
+  ],
+  [
+   "Tutanxamon",
+   "Noyabrda Hovard Karter fironun demək olar ki, toxunulmamış məzarını tapdı. Qədim Misir həyatı üzə çıxdı."
+  ],
+  [
+   "İnsulin",
+   "Diabetli bir yeniyetmənin insulinlə ilk uğurlu müalicəsi xəstələrə ümid verdi."
+  ],
+  [
+   "SSRİ",
+   "Dekabrın 30-da dörd respublika birləşərək Sovet İttifaqını yaratdı."
+  ],
+  [
+   "Atlantik üzərindən uçuş",
+   "Mayın 20–21-də Çarlz Lindberq «Spirit of St. Louis» ilə Nyu-Yorkdan Parisə enişsiz uçdu."
+  ],
+  [
+   "Penisillin",
+   "Aleksandr Fleminq kifin bakteriyaların çoxalmasına mane olduğunu gördü. Bu müşahidə penisillinin kəşfinə gətirdi."
+  ],
+  [
+   "Qalaktikalar",
+   "Edvin Habbl qalaktikaların məsafəsi ilə uzaqlaşma sürəti arasında əlaqə tapdı. Bu, kainatın genişləndiyini göstərirdi."
+  ],
+  [
+   "Böyük depressiya",
+   "ABŞ fond bazarı çökdü. Qlobal iqtisadi böhran milyonlarla insanı işsiz qoydu."
+  ],
+  [
+   "Pluton",
+   "Klayd Tombo Plutonu kəşf etdi. Astronomlar sonralar onu cırtdan planetlərə aid etdilər."
+  ],
+  [
+   "Diktatura",
+   "Adolf Hitler Almaniyanın kansleri oldu. Ardınca diktatura və dünya müharibəsi gəldi."
+  ],
+  [
+   "Televiziya",
+   "BBC Londonda müntəzəm yüksək dəqiqlikli televiziya yayımına başladı."
+  ],
+  [
+   "Nüvənin bölünməsi",
+   "Otto Han və Frits Ştrassmanın təcrübələrinə əsaslanan Liza Maytner və Otto Friş uran nüvəsinin bölünməsini izah etdilər."
+  ],
+  [
+   "İkinci Dünya müharibəsi",
+   "Sentyabrın 1-də Almaniya Polşaya hücum etdi. Avropada İkinci Dünya müharibəsi başladı."
+  ],
+  [
+   "Pörl-Harbor",
+   "Dekabrın 7-də Yaponiya ABŞ-ın Havaydakı bazasına hücum etdi. ABŞ müharibəyə qoşuldu."
+  ],
+  [
+   "Holokost",
+   "Nasistlər Avropa yəhudilərinin soyqırımını əlaqələndirmək üçün Vanzedə görüşdülər. Holokostda təxminən altı milyon yəhudi öldürüldü."
+  ],
+  [
+   "Stalinqrad",
+   "Fevralın 2-də mühasirədəki son alman qüvvələri Qızıl Orduya təslim oldu. Şərq cəbhəsində dönüş baş verdi."
+  ],
+  [
+   "Birləşmiş Millətlər Təşkilatı",
+   "BMT Nizamnaməsi iyunun 26-da imzalandı və oktyabrın 24-də qüvvəyə mindi."
+  ],
+  [
+   "Hirosima və Naqasaki",
+   "Avqustda ABŞ Yaponiyanın iki şəhərinə atom bombası atdı. Tezliklə Yaponiya təslim oldu."
+  ],
+  [
+   "Tranzistor",
+   "Bell Labs alimləri kompüter və telefonları dəyişdirəcək kiçik elektron açarı nümayiş etdirdilər."
+  ],
+  [
+   "Hindistan",
+   "Britaniya Hindistanı müstəqillik qazandı və Hindistanla Pakistana bölündü."
+  ],
+  [
+   "İnsan hüquqları",
+   "BMT dekabrın 10-da Ümumdünya İnsan Hüquqları Bəyannaməsini qəbul etdi."
+  ],
+  [
+   "ÜST",
+   "Aprelin 7-də Ümumdünya Səhiyyə Təşkilatı xəstəliklərə qarşı beynəlxalq mübarizəni əlaqələndirmək üçün fəaliyyətə başladı."
+  ],
+  [
+   "Çin",
+   "Mao Tszedun oktyabrın 1-də Tyananmen meydanında Çin Xalq Respublikasının yarandığını elan etdi."
+  ],
+  [
+   "NATO",
+   "Aprelin 4-də Qərb dövlətləri üzvlərdən birinə hücum olarsa birgə müdafiəni nəzərdə tutan müqavilə imzaladılar."
+  ],
+  [
+   "Koreya",
+   "Koreya müharibəsi başladı. Atəşkəsdən sonra yarımada bölünmüş qaldı, sülh müqaviləsi bağlanmadı."
+  ],
+  [
+   "DNT",
+   "Uotson və Krik Rozalind Franklin və həmkarlarının rentgen tədqiqatlarına əsaslanaraq DNT-nin ikiqat spiralını təsvir etdilər."
+  ],
+  [
+   "Everest",
+   "Mayın 29-da Edmund Hillari və Tensinq Norqey dünyanın ən yüksək zirvəsinə ilk təsdiqlənmiş qalxışı həyata keçirdilər."
+  ],
+  [
+   "Poliomielit",
+   "Conas Solkun poliomielit peyvəndinin effektivliyi elan olundu. Uşaqların kütləvi peyvəndlənməsi başladı."
+  ],
+  [
+   "Roma müqaviləsi",
+   "Altı Avropa ölkəsi Aİ-nin təməllərindən olan ümumi bazarı yaradan müqaviləni imzaladı."
+  ],
+  [
+   "Sputnik 1",
+   "Oktyabrın 4-də SSRİ ilk süni peyki orbitə çıxardı. Kosmos dövrü başladı."
+  ],
+  [
+   "Lazer",
+   "Mayın 16-da Teodor Meyman ilk lazeri işə saldı. Lazer sonralar tibbdə, sənayedə və rabitədə tətbiq olundu."
+  ],
+  [
+   "Afrika ili",
+   "Müstəmləkə imperiyaları sürətlə dağılarkən 17 Afrika ölkəsi müstəqillik qazandı."
+  ],
+  [
+   "Kosmosda ilk insan",
+   "Aprelin 12-də Yuri Qaqarin «Vostok 1» gəmisi ilə Yerin ətrafını 108 dəqiqəyə dolandı."
+  ],
+  [
+   "Berlin divarı",
+   "Avqustun 13-də Berlində ailələri onilliklər boyu ayrı salan divarın tikintisi başladı."
+  ],
+  [
+   "Karib böhranı",
+   "Kubaya görə ABŞ və SSRİ nüvə müharibəsi həddinə çatdı. Danışıqlar oktyabr böhranına son qoydu."
+  ],
+  [
+   "Vətəndaş hüquqları",
+   "ABŞ-da Vətəndaş Hüquqları Aktı ictimai yerlərdə və işdə irqi ayrı-seçkiliyi qadağan etdi, məktəblərdə irqi bölgünün ləğvinə kömək etdi."
+  ],
+  [
+   "Ürək köçürülməsi",
+   "Dekabrın 3-də Kristian Barnard Keyptaunda ilk dəfə bir insanın ürəyini digərinə köçürdü."
+  ],
+  [
+   "Aya eniş",
+   "İyulun 20-də Nil Armstronq Aya ilk ayaq basan insan oldu. «Apollon 11»in heyətindən Bazz Oldrin də ona qoşuldu."
+  ],
+  [
+   "ARPANET",
+   "Oktyabrın 29-da Kaliforniyada iki kompüter arasında ilk ARPANET mesajı ötürüldü. Bu, internetə doğru mühüm addım idi."
+  ],
+  [
+   "Buğda",
+   "Norman Borlauq milyonlarla insanın qidalanmasına kömək edən buğda sortları üzərində işinə görə Nobel sülh mükafatı aldı."
+  ],
+  [
+   "Elektron poçt",
+   "Rey Tomlinson şəbəkə ilə elektron məktub göndərdi və istifadəçi adını kompüter adından ayırmaq üçün @ işarəsini seçdi."
+  ],
+  [
+   "Voyager",
+   "İki Voyager zondu Yerin səsləri yazılmış qızıl disklərlə uzaq planetlərə yola düşdü."
+  ],
+  [
+   "Süni mayalanma",
+   "İyulun 25-də bədəndən kənar mayalanma ilə dünyaya gələn ilk körpə Luiza Braun doğuldu."
+  ],
+  [
+   "Çində islahatlar",
+   "Den Syaopin Çin iqtisadiyyatını dəyişdirən bazar islahatlarına başladı."
+  ],
+  [
+   "Təbii çiçək",
+   "ÜST təbii çiçəyin kökünün kəsildiyini elan etdi. Bu, dünyada tam aradan qaldırılan ilk insan xəstəliyi idi."
+  ],
+  [
+   "Fərdi kompüter",
+   "Avqustun 12-də IBM masaüstü kompüterlər üçün standart yaradan PC modelini təqdim etdi."
+  ],
+  [
+   "Mobil telefon",
+   "Motorola şirkətinin DynaTAC modeli satışa çıxan ilk əl mobil telefonu oldu."
+  ],
+  [
+   "Çernobıl",
+   "Aprelin 26-da Çernobılda reaktor partladı. Radioaktiv bulud Avropa üzərindən keçdi."
+  ],
+  [
+   "Ozon",
+   "Sentyabrın 16-da ozon qatını dağıdan maddələrdən mərhələli imtina üçün Monreal protokolu imzalandı."
+  ],
+  [
+   "Ümumdünya hörümçək toru",
+   "Tim Berners-Li sənədləri hipermətnlə əlaqələndirməyi təklif edərək vebin əsasını qoydu."
+  ],
+  [
+   "Divarın yıxılması",
+   "Noyabrın 9-da berlinlilər sərhədi keçib divarı sökməyə başladılar."
+  ],
+  [
+   "Mandela",
+   "Fevralın 11-də Nelson Mandela 27 illik həbsdən azad edildi. O, sonralar Cənubi Afrika prezidenti oldu."
+  ],
+  [
+   "Habbl",
+   "Aprelin 24-də uzaq qalaktikaları atmosferdən kənardan izləmək üçün Habbl kosmik teleskopu orbitə buraxıldı."
+  ],
+  [
+   "SSRİ-nin dağılması",
+   "Dekabrın 26-da Sovet İttifaqının mövcudluğuna rəsmən son qoyuldu. Yerində müstəqil dövlətlər yarandı."
+  ],
+  [
+   "Linux",
+   "Linus Torvalds bu gün telefon və serverlərdə işləyən əməliyyat sistemi nüvəsinin mənbə kodunu yayımladı."
+  ],
+  [
+   "La-Manş tuneli",
+   "Mayın 6-da Britaniya ilə Fransanı dənizin altından dəmir yolu ilə birləşdirən La-Manş tuneli açıldı."
+  ],
+  [
+   "Dolli",
+   "Alimlər yetkin heyvanın hüceyrəsindən Dolli adlı qoyunu klonladılar. Xəbər bir il sonra yayıldı."
+  ],
+  [
+   "Kosmik stansiya",
+   "Noyabrın 20-də Beynəlxalq Kosmik Stansiyanın ilk modulu «Zarya» orbitə buraxıldı."
+  ],
+  [
+   "Vikipediya",
+   "Yanvarın 15-də oxucuların özlərinin yazdığı azad ensiklopediya açıldı."
+  ],
+  [
+   "11 sentyabr",
+   "Qaçırılmış təyyarələr Nyu-Yorkda binalara və Pentaqona çırpıldı. Hadisə aviasiyanı və dünya siyasətini dəyişdi."
+  ],
+  [
+   "Avro",
+   "Yanvarın 1-də on iki ölkə avro əsginas və sikkələrini dövriyyəyə buraxdı."
+  ],
+  [
+   "İnsan genomu",
+   "Alimlər insan DNT-sinin demək olar ki, hamısının xəritəsini çıxararaq «İnsan genomu» layihəsinin tamamlandığını elan etdilər."
+  ],
+  [
+   "iPhone",
+   "İyunun 29-da Apple ilk iPhone-u satışa çıxardı. Sensor ekranlı smartfonlar populyarlaşdı."
+  ],
+  [
+   "Kollayder",
+   "Cenevrə yaxınlığında Böyük Adron Kollayderi işə salındı. Sonralar burada Hiqqs bozonu kəşf edildi."
+  ],
+  [
+   "Genlərin redaktəsi",
+   "Cennifer Daudna və Emmanuel Şarpantye CRISPR ilə genlərin redaktəsi üsulunu təsvir etdilər. Sonralar buna görə Nobel mükafatı aldılar."
+  ],
+  [
+   "Kometə eniş",
+   "Noyabrın 12-də «Philae» aparatı ilk dəfə kometə yumşaq eniş etdi. Bu, 67P kometi idi."
+  ],
+  [
+   "Pluton yaxından",
+   "İyulun 14-də «New Horizons» ilk dəfə Plutonun lap yaxınlığından keçdi."
+  ],
+  [
+   "Qravitasiya dalğaları",
+   "Sentyabrın 14-də LIGO iki qara dəliyin birləşməsindən yaranan məkan-zaman dalğalarını qeydə aldı. Kəşf növbəti il açıqlandı."
+  ],
+  [
+   "Paris sazişi",
+   "Dekabrın 12-də ölkələr qlobal istiləşməni məhdudlaşdırmaq üçün birgə işləməyə razılaşdılar."
+  ],
+  [
+   "Qara dəlik",
+   "Aprelin 10-da beynəlxalq teleskop şəbəkəsi M87 qalaktikasındakı qara dəliyin kölgəsinin ilk şəklini göstərdi."
+  ],
+  [
+   "Pandemiya",
+   "Martın 11-də ÜST COVID-19-un pandemiya olduğunu elan etdi."
+  ],
+  [
+   "Peyvəndlər",
+   "Dekabrda, xəstəliyin yayılmasından bir il keçməmiş COVID-19-a qarşı ilk mRNT peyvəndlərinə icazə verildi."
+  ],
+  [
+   "Ceyms Vebb",
+   "Dekabrın 25-də Ceyms Vebb kosmik teleskopu qatlanmış halda buraxıldı. İlk qalaktikaları müşahidə etmək üçün qızılı güzgüsü sonradan açıldı."
+  ],
+  [
+   "ChatGPT",
+   "Noyabrın 30-da ChatGPT hamıya açıldı. Süni intellektlə söhbət geniş kütləyə əlçatan oldu."
+  ],
+  [
+   "Orion",
+   "Noyabrın 16-da Artemis I missiyası çərçivəsində pilotsuz Orion gəmisi Ayın ətrafını dolanıb qayıtmaq üçün buraxıldı."
+  ]
+ ],
+ "numbers": [
+  [
+   "1 cm = ? mm",
+   "Bir santimetrdə neçə millimetr var?",
+   [
+    "10 mm",
+    "100 mm",
+    "0,1 mm",
+    "5 mm"
+   ],
+   "5 cm = 50 mm",
+   "Xətkeşdə 5 santimetrə 50 millimetr düşür. Millimetrlərin sayını santimetrlərin sayına bölün.",
+   "50 ÷ 5 = 10 mm"
+  ],
+  [
+   "2 m 35 cm",
+   "Lentin uzunluğu 2 m 35 sm-dir. Bu neçə santimetrdir?",
+   [
+    "235 cm",
+    "205 cm",
+    "55 cm",
+    "2 035 cm"
+   ],
+   "L (cm) = a (m) × 100 + b (cm)",
+   "Tam metrləri santimetrə çevirib qalan hissəni əlavə edin.",
+   "2 × 100 + 35 = 235 cm"
+  ],
+  [
+   "1,5 L = ? mL",
+   "Bir litr yarım şirə neçə millilitrdir?",
+   [
+    "1 500 mL",
+    "150 mL",
+    "15 000 mL",
+    "1 050 mL"
+   ],
+   "V (mL) = V (L) × 1 000",
+   "Bir litrdə 1 000 millilitr var. Yarım litri ayrıca hesablayın.",
+   "1,5 × 1 000 = 1 500 mL"
+  ],
+  [
+   "1 h 45 min",
+   "Bir saat üç rüb davam edən film neçə dəqiqədir?",
+   [
+    "105 min",
+    "145 min",
+    "75 min",
+    "115 min"
+   ],
+   "t (min) = 60 × t (h)",
+   "Bir saat 60 dəqiqədir. Ona saatın dörddə üçünü əlavə edin.",
+   "60 + 45 = 105 min"
+  ],
+  [
+   "¾ kg = ? g",
+   "Reseptdə ¾ kq un göstərilib. Neçə qram un lazımdır?",
+   [
+    "750 g",
+    "250 g",
+    "340 g",
+    "700 g"
+   ],
+   "m × a/b = (m ÷ b) × a",
+   "Bir kiloqramdakı 1 000 qramı dörd bərabər hissəyə bölüb üçünü götürün.",
+   "1 000 ÷ 4 × 3 = 750 g"
+  ],
+  [
+   "¼ × 28",
+   "28 şagirdin dörddə biri velosipedlə gəlib. Bu neçə nəfərdir?",
+   [
+    "7",
+    "4",
+    "14",
+    "8"
+   ],
+   "n × a/b",
+   "Şagirdlərin sayını dördə bölün.",
+   "28 ÷ 4 = 7"
+  ],
+  [
+   "10% × 350",
+   "Mağaza 350 lariyə olan bel çantasına 10% endirim edir. Endirim neçə laridir?",
+   [
+    "35 ₾",
+    "315 ₾",
+    "3,5 ₾",
+    "30 ₾"
+   ],
+   "D = P × p / 100",
+   "Qiyməti endirim faizinə vurub 100-ə bölün.",
+   "350 × 10 / 100 = 35 ₾"
+  ],
+  [
+   "18 − 2 × 5",
+   "Əməllərin sırasına əməl etsəniz, nəticə nə olar?",
+   [
+    "8",
+    "80",
+    "16",
+    "10"
+   ],
+   "a − b × c = a − (b × c)",
+   "Əvvəl vurmanı, sonra çıxmanı yerinə yetirin.",
+   "18 − 10 = 8"
+  ],
+  [
+   "6, 8, 10",
+   "Üç gündə müvafiq olaraq 6, 8 və 10 km getmisiniz. Gündə orta hesabla neçə kilometr getmisiniz?",
+   [
+    "8 km",
+    "24 km",
+    "6 km",
+    "9 km"
+   ],
+   "x̄ = Σx / n",
+   "Məsafələri toplayıb günlərin sayına bölün.",
+   "(6 + 8 + 10) / 3 = 8 km"
+  ],
+  [
+   "x + 17 = 41",
+   "x hansı ədəddir?",
+   [
+    "24",
+    "58",
+    "34",
+    "26"
+   ],
+   "x + a = b  →  x = b − a",
+   "Cəmdən məlum toplananı çıxın.",
+   "41 − 17 = 24"
+  ],
+  [
+   "a = 6 cm",
+   "Tərəfi 6 sm olan kvadratın perimetri nə qədərdir?",
+   [
+    "24 cm",
+    "36 cm",
+    "12 cm",
+    "18 cm"
+   ],
+   "P = 4 × a",
+   "Kvadratın dörd bərabər tərəfinin uzunluqlarını toplayın.",
+   "4 × 6 = 24 cm"
+  ],
+  [
+   "5 m × 4 m",
+   "Düzbucaqlı otağın uzunluğu 5 m, eni 4 m-dir. Döşəmənin sahəsi nə qədərdir?",
+   [
+    "20 m²",
+    "18 m²",
+    "9 m²",
+    "25 m²"
+   ],
+   "S = a × b",
+   "Uzunluğu enə vurun.",
+   "5 × 4 = 20 m²"
+  ],
+  [
+   "r = 7 cm",
+   "Dairəvi qapağın radiusu 7 sm-dir. Diametri nə qədərdir?",
+   [
+    "14 cm",
+    "3,5 cm",
+    "7 cm",
+    "21 cm"
+   ],
+   "D = 2 × r",
+   "Diametr iki radiusun cəmidir.",
+   "2 × 7 = 14 cm"
+  ],
+  [
+   "∠A + ∠B + ∠C",
+   "Müstəvidə üçbucağın daxili bucaqlarının cəmi neçə dərəcədir?",
+   [
+    "180°",
+    "90°",
+    "270°",
+    "360°"
+   ],
+   "∠A + ∠B + ∠C = 360° / 2",
+   "Üç bucaq birlikdə tam dövrənin yarısını təşkil edir.",
+   "360° ÷ 2 = 180°"
+  ],
+  [
+   "a × a × a",
+   "Kubun neçə kvadrat üzü var?",
+   [
+    "6",
+    "8",
+    "12",
+    "4"
+   ],
+   "□ ↔ □",
+   "Üst və alt, ön və arxa, sağ və sol üzləri cüt-cüt sayın.",
+   "2 + 2 + 2 = 6"
+  ],
+  [
+   "m = 1 kg",
+   "Sıxlığı 1 kq/l olan 1 kq su nə qədər həcm tutur?",
+   [
+    "1 L",
+    "0,1 L",
+    "10 L",
+    "0,5 L"
+   ],
+   "V = m / ρ",
+   "Kütləni sıxlığa bölün.",
+   "1 kg ÷ 1 kg/L = 1 L"
+  ],
+  [
+   "60 km/h · 2 h",
+   "Avtomobil iki saat 60 km/saat sabit sürətlə gedir. Nə qədər yol qət edər?",
+   [
+    "120 km",
+    "30 km",
+    "62 km",
+    "180 km"
+   ],
+   "s = v × t",
+   "Sürəti saatla verilmiş vaxta vurun.",
+   "60 × 2 = 120 km"
+  ],
+  [
+   "−3 °C + 8 °C",
+   "Səhər −3 °C idi. Günorta hava 8 dərəcə isindi. Temperatur neçə dərəcə oldu?",
+   [
+    "5 °C",
+    "11 °C",
+    "−5 °C",
+    "−11 °C"
+   ],
+   "T₂ = T₁ + ΔT",
+   "İlkin mənfi temperatura artımı əlavə edin.",
+   "−3 + 8 = 5 °C"
+  ],
+  [
+   "🌍 · 24 h",
+   "Yerin hansı hərəkəti gecə ilə gündüzün növbələşməsinə səbəb olur?",
+   [
+    "Öz oxu ətrafında",
+    "Günəş ətrafında",
+    "Ay ətrafında",
+    "Orbitin dəyişməsi"
+   ],
+   "☀ → 🌍",
+   "Lampa qlobusun yarısını işıqlandırır. Bir nöqtənin sutka ərzində gah işıqda, gah kölgədə olması üçün qlobusu necə hərəkət etdirməli?",
+   "Yer öz oxu ətrafında fırlanır. Bir yer Günəşə tərəf çevriləndə orada gündüz, əks tərəfə çevriləndə gecə olur."
+  ],
+  [
+   "12 km / 3 h",
+   "Turist 3 saata 12 km gedib. Orta sürəti nə qədərdir?",
+   [
+    "4 km/h",
+    "36 km/h",
+    "9 km/h",
+    "6 km/h"
+   ],
+   "v = s / t",
+   "Yolu sərf olunan vaxta bölün.",
+   "12 ÷ 3 = 4 km/h"
+  ],
+  [
+   "1″ = ? cm",
+   "Bir düym dəqiq neçə santimetrdir?",
+   [
+    "2,54 cm",
+    "2,45 cm",
+    "25,4 cm",
+    "0,254 cm"
+   ],
+   "L (cm) = L (mm) / 10",
+   "Bir düym 25,4 mm-dir. Millimetri santimetrə çevirin.",
+   "25,4 ÷ 10 = 2,54 cm"
+  ],
+  [
+   "1 m ≈ ? ft",
+   "Bir metrdə neçə beynəlxalq fut var? Yüzdəbirlərə qədər yuvarlaqlaşdırın.",
+   [
+    "3,28",
+    "0,30",
+    "2,54",
+    "3,05"
+   ],
+   "L (ft) = L (m) / 0,3048",
+   "Bir fut 0,3048 metrdir. Bir metri bu uzunluğa bölün.",
+   "1 ÷ 0,3048 ≈ 3,28 ft"
+  ],
+  [
+   "1 km ≈ ? mi",
+   "Bir kilometrdə neçə quru mili var? Yüzdəbirlərə qədər yuvarlaqlaşdırın.",
+   [
+    "0,62",
+    "1,61",
+    "0,54",
+    "1,85"
+   ],
+   "L (mi) = L (km) / 1,609344",
+   "Bir mil 1,609344 kilometrdir. Kilometrlərin sayını bu ədədə bölün.",
+   "1 ÷ 1,609344 ≈ 0,62 mi"
+  ],
+  [
+   "1 m³ = ? L",
+   "Daxili tili 1 m olan kubşəkilli çən neçə litr su tutur?",
+   [
+    "1 000 L",
+    "100 L",
+    "10 L",
+    "10 000 L"
+   ],
+   "V = a³",
+   "Tili desimetrlə ifadə edib kuba yüksəldin. Bir kub desimetr bir litrdir.",
+   "10³ dm³ = 1 000 L"
+  ],
+  [
+   "1 ha = ? m²",
+   "Bir hektar neçə kvadratmetrdir?",
+   [
+    "10 000 m²",
+    "100 m²",
+    "1 000 m²",
+    "100 000 m²"
+   ],
+   "S = a²",
+   "Tərəfi 100 metr olan kvadratın sahəsini tapın.",
+   "100 × 100 = 10 000 m²"
+  ],
+  [
+   "120 ₾ · −25%",
+   "Gödəkçə 120 lari idi. 25% endirimdən sonra qiyməti nə qədərdir?",
+   [
+    "90 ₾",
+    "30 ₾",
+    "95 ₾",
+    "100 ₾"
+   ],
+   "P₂ = P₁ × (1 − p / 100)",
+   "Qiymətdən onun dörddə birini çıxın.",
+   "120 × 0,75 = 90 ₾"
+  ],
+  [
+   "3x − 7 = 14",
+   "Tənlikdə x-i tapın.",
+   [
+    "7",
+    "3",
+    "21",
+    "9"
+   ],
+   "ax − b = c  →  x = (c + b) / a",
+   "Hər iki tərəfə 7 əlavə edib nəticəni 3-ə bölün.",
+   "(14 + 7) ÷ 3 = 7"
+  ],
+  [
+   "2 : 3",
+   "Qarışıqda qozla kişmişin kütlə nisbəti 2-nin 3-ə nisbətidir. 500 q qarışıqda neçə qram qoz var?",
+   [
+    "200 g",
+    "300 g",
+    "250 g",
+    "100 g"
+   ],
+   "m₁ = m × a / (a + b)",
+   "Kütləni payların ümumi sayına bölüb qozun pay sayına vurun.",
+   "500 × 2 / (2 + 3) = 200 g"
+  ],
+  [
+   "2, 6, 18, 54, …",
+   "Hər ədəd eyni vuruğa vurulur. Növbəti ədəd hansıdır?",
+   [
+    "162",
+    "108",
+    "72",
+    "216"
+   ],
+   "aₙ₊₁ = aₙ × q",
+   "İkinci həddi birinciyə bölün. Son həddi alınan vuruğa vurun.",
+   "54 × (6 ÷ 2) = 162"
+  ],
+  [
+   "√144",
+   "144-ün hesabi kvadrat kökü neçədir?",
+   [
+    "12",
+    "−12",
+    "14",
+    "72"
+   ],
+   "√a = x ⇔ x² = a, x ≥ 0",
+   "Kvadratı 144 olan mənfi olmayan ədədi tapın.",
+   "12² = 144 → √144 = 12"
+  ],
+  [
+   "3 m · 4 m",
+   "Düzbucaqlı üçbucağın katetləri 3 və 4 m-dir. Hipotenuzun uzunluğu nə qədərdir?",
+   [
+    "5 m",
+    "7 m",
+    "6 m",
+    "25 m"
+   ],
+   "c = √(a² + b²)",
+   "Katetlərin kvadratlarını toplayıb kvadrat kök alın.",
+   "√(3² + 4²) = √25 = 5 m"
+  ],
+  [
+   "π ≈ ?",
+   "π ədədini yüzdəbirlərə qədər necə yazmaq olar?",
+   [
+    "3,14",
+    "3,41",
+    "3,15",
+    "2,72"
+   ],
+   "π = L / D",
+   "π ədədi 3,14159… ilə başlayır. Vergüldən sonrakı üçüncü rəqəmə baxın.",
+   "π = 3,14159… ≈ 3,14"
+  ],
+  [
+   "b = 8, h = 5",
+   "Üçbucağın oturacağı 8 sm, ona çəkilən hündürlük 5 sm-dir. Sahəsi nə qədərdir?",
+   [
+    "20 cm²",
+    "40 cm²",
+    "13 cm²",
+    "26 cm²"
+   ],
+   "S = b × h / 2",
+   "Oturacağı hündürlüyə vurub ikiyə bölün.",
+   "8 × 5 / 2 = 20 cm²"
+  ],
+  [
+   "a = 3 cm",
+   "Tili 3 sm olan kubun həcmi nə qədərdir?",
+   [
+    "27 cm³",
+    "9 cm³",
+    "18 cm³",
+    "54 cm³"
+   ],
+   "V = a³",
+   "Tilin uzunluğunu üçüncü dərəcəyə yüksəldin.",
+   "3³ = 27 cm³"
+  ],
+  [
+   "1 : 50 000",
+   "1 : 50 000 miqyaslı xəritədə cığır 4 sm-dir. Həqiqi uzunluğu nə qədərdir?",
+   [
+    "2 km",
+    "20 km",
+    "200 m",
+    "500 m"
+   ],
+   "L = l × n",
+   "Xəritədəki uzunluğu 50 000-ə vurub santimetri kilometrə çevirin.",
+   "4 × 50 000 = 200 000 cm = 2 km"
+  ],
+  [
+   "ρ = 0,8 kg/L",
+   "Sıxlığı 0,8 kq/l olan 1 kq yağ nə qədər həcm tutur?",
+   [
+    "1,25 L",
+    "0,8 L",
+    "1 L",
+    "1,8 L"
+   ],
+   "V = m / ρ",
+   "Kütləni litrə düşən kütləyə bölün.",
+   "1 ÷ 0,8 = 1,25 L"
+  ],
+  [
+   "g ≈ ?",
+   "Yer səthi yaxınlığında sərbəstdüşmə təcili təxminən nə qədərdir?",
+   [
+    "9,8 m/s²",
+    "1,6 m/s²",
+    "98 m/s²",
+    "3,6 m/s²"
+   ],
+   "g = 2h / t²",
+   "Sükunətdən sərbəst düşən cisim ilk saniyədə təxminən 4,9 m yol gedir. Məsafənin iki mislini zamanın kvadratına bölün.",
+   "h ≈ 4,9 m, t = 1 s → 2 × 4,9 / 1² = 9,8 m/s²"
+  ],
+  [
+   "m = 5 kg",
+   "g = 9,8 m/s² olduqda 5 kq kütləli bel çantasına hansı ağırlıq qüvvəsi təsir edir?",
+   [
+    "49 N",
+    "5 N",
+    "14,8 N",
+    "0,51 N"
+   ],
+   "F = m × g",
+   "Kütləni sərbəstdüşmə təcilinə vurun.",
+   "5 × 9,8 = 49 N"
+  ],
+  [
+   "72 km/h",
+   "72 km/saat sürət saniyədə neçə metrdir?",
+   [
+    "20 m/s",
+    "26 m/s",
+    "7,2 m/s",
+    "36 m/s"
+   ],
+   "v (m/s) = v (km/h) / 3,6",
+   "Kilometri metrə, saatı saniyəyə çevirin. Bunun üçün sürəti 3,6-ya bölün.",
+   "72 ÷ 3,6 = 20 m/s"
+  ],
+  [
+   "U = 12 V",
+   "Müqaviməti 4 Om olan rezistora 12 V gərginlik verilib. Cərəyan şiddəti nə qədərdir?",
+   [
+    "3 A",
+    "48 A",
+    "8 A",
+    "0,33 A"
+   ],
+   "I = U / R",
+   "Om qanununa görə gərginliyi müqavimətə bölün.",
+   "12 ÷ 4 = 3 A"
+  ],
+  [
+   "55″ ≈ ? cm",
+   "Televizorun qutusunda diaqonal 55 düym göstərilib. Onda bir dəqiqliklə bu neçə santimetrdir?",
+   [
+    "139,7 cm",
+    "125,4 cm",
+    "135,5 cm",
+    "152,4 cm"
+   ],
+   "L (cm) = L (in) × 2,54",
+   "Düym sayını 2,54-ə vurub nəticəni yuvarlaqlaşdırın.",
+   "55 × 2,54 = 139,7 cm"
+  ],
+  [
+   "90 km/h ≈ ? mph",
+   "Spidometr 90 km/saat göstərir. Tam ədədə yuvarlaqlaşdırsaq, bu saatda neçə mildir?",
+   [
+    "56",
+    "145",
+    "48",
+    "62"
+   ],
+   "v (mph) = v (km/h) / 1,609344",
+   "Kilometrlə verilmiş sürəti 1,609344-ə bölüb yuvarlaqlaşdırın.",
+   "90 ÷ 1,609344 ≈ 56 mph"
+  ],
+  [
+   "68 °F = ? °C",
+   "Farenheytlə 68 dərəcə Selsi ilə neçə dərəcədir?",
+   [
+    "20 °C",
+    "36 °C",
+    "25 °C",
+    "17 °C"
+   ],
+   "°C = (°F − 32) × 5 / 9",
+   "32 çıxın, sonra 5-ə vurub 9-a bölün.",
+   "(68 − 32) × 5 / 9 = 20 °C"
+  ],
+  [
+   "0,75 g/cm³",
+   "0,75 q/sm³ sıxlıq kubmetrə neçə kiloqramdır?",
+   [
+    "750 kg/m³",
+    "75 kg/m³",
+    "7 500 kg/m³",
+    "0,75 kg/m³"
+   ],
+   "ρ (kg/m³) = ρ (g/cm³) × 1 000",
+   "Bir kubmetrdə bir milyon kub santimetr, bir kiloqramda min qram var. Sıxlığı minə vurun.",
+   "0,75 × 1 000 = 750 kg/m³"
+  ],
+  [
+   "1 ms = ? μs",
+   "Bir millisaniyədə neçə mikrosaniyə var?",
+   [
+    "1 000",
+    "100",
+    "1 000 000",
+    "0,001"
+   ],
+   "1 ms = 10⁻³ s, 1 μs = 10⁻⁶ s",
+   "Hər iki vahidi saniyə ilə yazıb birincini ikinciyə bölün.",
+   "10⁻³ ÷ 10⁻⁶ = 1 000"
+  ],
+  [
+   "x² − 5x + 6 = 0",
+   "Tənliyin böyük kökü hansıdır?",
+   [
+    "3",
+    "2",
+    "5",
+    "6"
+   ],
+   "x² − (a + b)x + ab = 0",
+   "Cəmi 5, hasili 6 olan iki ədədi tapıb böyüyünü seçin.",
+   "(x − 2)(x − 3) = 0 → max(2, 3) = 3"
+  ],
+  [
+   "+20% → −20%",
+   "Qiymət əvvəl 20% artıb, sonra 20% azalıb. İlkin qiymətlə müqayisədə dəyişiklik nə qədərdir?",
+   [
+    "−4%",
+    "0%",
+    "+4%",
+    "−8%"
+   ],
+   "P₂ = P₁ × (1 + p/100) × (1 − p/100)",
+   "İlkin qiyməti 1,2-yə, alınan qiyməti 0,8-ə vurun. Nəticəni ilkin qiymətlə müqayisə edin.",
+   "1,2 × 0,8 − 1 = −0,04 = −4%"
+  ],
+  [
+   "log₂ 32",
+   "32-nin 2 əsasına görə loqarifmi neçədir?",
+   [
+    "5",
+    "4",
+    "6",
+    "16"
+   ],
+   "logₐ b = x ⇔ aˣ = b",
+   "32 almaq üçün 2-ni hansı qüvvətə yüksəltmək lazım olduğunu tapın.",
+   "2⁵ = 32 → log₂ 32 = 5"
+  ],
+  [
+   "2 × 🪙",
+   "İki simmetrik sikkə bir-birindən asılı olmadan atılır. Yalnız birinin gerb üzü ilə düşmə ehtimalı nədir?",
+   [
+    "1/2",
+    "1/4",
+    "3/4",
+    "1/3"
+   ],
+   "P = n / N",
+   "Dörd bərabər ehtimallı nəticəni yazın. Tək gerb olanların sayını ümumi saya bölün.",
+   "2 / 4 = 1/2"
+  ],
+  [
+   "y = 2x − 3",
+   "Bu düz xətt x oxunu x-in hansı qiymətində kəsir?",
+   [
+    "1,5",
+    "−3",
+    "3",
+    "−1,5"
+   ],
+   "y = kx + b, y = 0 → x = −b/k",
+   "Kəsişmə nöqtəsində y sıfırdır. Tənliyi x-ə görə həll edin.",
+   "2x − 3 = 0 → x = 3/2 = 1,5"
+  ],
+  [
+   "D = 10 cm",
+   "Diametri 10 sm olan təkər sürüşmədən bir dövrə vuranda nə qədər yol gedir? π ≈ 3,14 götürün.",
+   [
+    "31,4 cm",
+    "62,8 cm",
+    "78,5 cm",
+    "15,7 cm"
+   ],
+   "L = π × D",
+   "Bir dövrədə gedilən yol çevrənin uzunluğudur. Diametri π-yə vurun.",
+   "3,14 × 10 = 31,4 cm"
+  ],
+  [
+   "r = 4 m",
+   "Radiusu 4 m olan dairənin sahəsi neçə kvadratmetrdir? Cavabda π-ni saxlayın.",
+   [
+    "16π m²",
+    "8π m²",
+    "4π m²",
+    "32π m²"
+   ],
+   "S = πr²",
+   "Radiusun kvadratını π-yə vurun.",
+   "π × 4² = 16π m²"
+  ],
+  [
+   "⬡ · n = 6",
+   "Düzgün altıbucaqlının bir daxili bucağı neçə dərəcədir?",
+   [
+    "120°",
+    "60°",
+    "108°",
+    "135°"
+   ],
+   "α = (n − 2) × 180° / n",
+   "Tərəflərin sayından 2 çıxıb 180°-yə vurun və tərəflərin sayına bölün.",
+   "(6 − 2) × 180° / 6 = 120°"
+  ],
+  [
+   "sin 30°",
+   "30°-nin sinusu neçədir?",
+   [
+    "1/2",
+    "√3 / 2",
+    "√2 / 2",
+    "1"
+   ],
+   "sin α = a / c",
+   "Bərabərtərəfli üçbucağı hündürlüklə iki yerə bölün. 30° qarşısındakı kateti hipotenuza bölün.",
+   "sin 30° = (a/2) / a = 1/2"
+  ],
+  [
+   "a = 2 cm",
+   "Tili 2 sm olan kubun bütün üzlərini üst-üstə düşmədən örtmək üçün neçə kvadrat santimetr lazımdır?",
+   [
+    "24 cm²",
+    "8 cm²",
+    "12 cm²",
+    "16 cm²"
+   ],
+   "S = 6a²",
+   "Bir üzün sahəsini tapıb üzlərin sayına vurun.",
+   "6 × 2² = 24 cm²"
+  ],
+  [
+   "f = 5 Hz",
+   "Rəqqas saniyədə beş tam rəqs edir. Bir rəqs nə qədər çəkir?",
+   [
+    "0,2 s",
+    "5 s",
+    "0,5 s",
+    "2 s"
+   ],
+   "T = 1 / f",
+   "Bir saniyəni rəqslərin sayına bölün.",
+   "1 ÷ 5 = 0,2 s"
+  ],
+  [
+   "100 W · 3 h",
+   "100 Vt gücündə lampa üç saat yanıb. Nə qədər elektrik enerjisi sərf edib?",
+   [
+    "0,3 kW·h",
+    "3 kW·h",
+    "30 kW·h",
+    "0,03 kW·h"
+   ],
+   "E = P × t",
+   "Gücü kilovata çevirib saatların sayına vurun.",
+   "0,1 × 3 = 0,3 kW·h"
+  ],
+  [
+   "m = 2 kg, v = 3 m/s",
+   "Kütləsi 2 kq, sürəti 3 m/s olan arabanın kinetik enerjisi nə qədərdir?",
+   [
+    "9 J",
+    "6 J",
+    "18 J",
+    "3 J"
+   ],
+   "Eₖ = m × v² / 2",
+   "Kütləni sürətin kvadratına vurub ikiyə bölün.",
+   "2 × 3² / 2 = 9 J"
+  ],
+  [
+   "h = 20 m",
+   "Daş 20 m hündürlükdən ilk sürətsiz düşür. Hava müqaviməti yoxdursa və g = 10 m/s² olarsa, düşmə nə qədər çəkər?",
+   [
+    "2 s",
+    "4 s",
+    "1 s",
+    "10 s"
+   ],
+   "t = √(2h / g)",
+   "Hündürlüyün iki mislini təcilə bölüb kvadrat kök alın.",
+   "√(2 × 20 / 10) = 2 s"
+  ],
+  [
+   "ΔT = 10 °C",
+   "1 kq suyu itkisiz 10 °C qızdırmaq üçün nə qədər enerji lazımdır? Suyun xüsusi istilik tutumu 4 200 J/(kg·°C)-dir.",
+   [
+    "42 kJ",
+    "4,2 kJ",
+    "420 kJ",
+    "0,42 kJ"
+   ],
+   "Q = c × m × ΔT",
+   "Xüsusi istilik tutumunu kütləyə və temperatur artımına vurun. Coulu kilocoula çevirin.",
+   "4 200 × 1 × 10 = 42 000 J = 42 kJ"
+  ],
+  [
+   "25 °C = ? K",
+   "Otaqda 25 °C olarsa, cihaz neçə kelvin göstərər?",
+   [
+    "298,15 K",
+    "248,15 K",
+    "273,15 K",
+    "300,15 K"
+   ],
+   "T (K) = t (°C) + 273,15",
+   "Selsi ilə verilmiş temperatura 273,15 əlavə edin.",
+   "25 + 273,15 = 298,15 K"
+  ],
+  [
+   "1 kW·h = ? MJ",
+   "Bir kilovat-saat neçə meqacouldur?",
+   [
+    "3,6 MJ",
+    "0,36 MJ",
+    "36 MJ",
+    "1 MJ"
+   ],
+   "E = P × t",
+   "Kilovatı vata, saatı saniyəyə çevirib vurun. Nəticəni meqacoulla yazın.",
+   "1 000 W × 3 600 s = 3,6 MJ"
+  ],
+  [
+   "150° = ? rad",
+   "150 dərəcəlik bucaq neçə radiandır?",
+   [
+    "5π / 6",
+    "3π / 4",
+    "2π / 3",
+    "π / 6"
+   ],
+   "α (rad) = α (°) × π / 180",
+   "Dərəcə sayını π-yə vurub 180-ə bölün.",
+   "150 × π / 180 = 5π / 6"
+  ],
+  [
+   "1 N/cm² = ? Pa",
+   "1 sm² sahəyə perpendikulyar təsir edən 1 N qüvvə neçə paskal təzyiq yaradır?",
+   [
+    "10 000 Pa",
+    "100 Pa",
+    "1 000 Pa",
+    "0,01 Pa"
+   ],
+   "p = F / S",
+   "Sahəni kvadratmetrə çevirin. Qüvvəni sahəyə bölün.",
+   "1 N / 0,0001 m² = 10 000 Pa"
+  ],
+  [
+   "3,2 GHz",
+   "3,2 GHz tezlikli prosessor saniyədə neçə takt yerinə yetirir?",
+   [
+    "3 200 × 10⁶",
+    "320 × 10⁶",
+    "32 × 10⁶",
+    "3,2 × 10⁶"
+   ],
+   "1 GHz = 10⁹ Hz",
+   "Bir gigahers min meqahersdir. Bir meqahers saniyədə bir milyon taktdır.",
+   "3,2 × 10⁹ = 3 200 × 10⁶ Hz"
+  ],
+  [
+   "f(x) = x³",
+   "Bu funksiyanın x = 2 nöqtəsində törəməsini tapın.",
+   [
+    "12",
+    "8",
+    "6",
+    "4"
+   ],
+   "(xⁿ)′ = n × xⁿ⁻¹",
+   "Üstü əmsal kimi önə çıxarıb bir vahid azaldın. Sonra x yerinə 2 yazın.",
+   "3 × 2² = 12"
+  ],
+  [
+   "∫₀² x dx",
+   "0-dan 2-yə qədər y = x qrafikinin altında qalan sahə nə qədərdir?",
+   [
+    "2",
+    "1",
+    "4",
+    "8"
+   ],
+   "S = ½ × b × h",
+   "Fiqur düzbucaqlı üçbucaqdır. Oturacağı hündürlüyə vurub ikiyə bölün.",
+   "2 × 2 / 2 = 2"
+  ],
+  [
+   "C(5, 2)",
+   "Beş nəfərdən ikisi komandaya seçilir. Sıra vacib deyilsə, neçə müxtəlif cüt alınar?",
+   [
+    "10",
+    "20",
+    "25",
+    "5"
+   ],
+   "C(n, 2) = n × (n − 1) / 2",
+   "Birinci və ikinci seçimlərin sayını vurun. Hər cüt iki dəfə sayıldığı üçün ikiyə bölün.",
+   "5 × 4 / 2 = 10"
+  ],
+  [
+   "i² = −1",
+   "i xəyali vahiddirsə, onun altıncı qüvvəti neçədir?",
+   [
+    "−1",
+    "1",
+    "i",
+    "−i"
+   ],
+   "i⁽²ⁿ⁾ = (i²)ⁿ",
+   "Altıncı qüvvəti i²-nin kubu kimi yazın.",
+   "(i²)³ = (−1)³ = −1"
+  ],
+  [
+   "2, 3, 4, 5, 96",
+   "Bu ədədlər sırasının medianı neçədir?",
+   [
+    "4",
+    "22",
+    "5",
+    "3"
+   ],
+   "k = (n + 1) / 2",
+   "Ədədləri artan sıra ilə düzüb ortadakı həddi seçin.",
+   "(5 + 1) / 2 = 3 → x₃ = 4"
+  ],
+  [
+   "r = 3 cm",
+   "Radiusu 3 sm olan kürənin həcmi nə qədərdir?",
+   [
+    "36π cm³",
+    "27π cm³",
+    "12π cm³",
+    "9π cm³"
+   ],
+   "V = 4πr³ / 3",
+   "Radiusun kubunu 4π-yə vurub 3-ə bölün.",
+   "4π × 3³ / 3 = 36π cm³"
+  ],
+  [
+   "r = 3, h = 4",
+   "Oturacağının radiusu 3 sm, hündürlüyü 4 sm olan konusun həcmini tapın.",
+   [
+    "12π cm³",
+    "36π cm³",
+    "9π cm³",
+    "24π cm³"
+   ],
+   "V = πr²h / 3",
+   "Dairəvi oturacağın sahəsini hündürlüyə vurub üçə bölün.",
+   "π × 3² × 4 / 3 = 12π cm³"
+  ],
+  [
+   "u = (3, 4)",
+   "Dekart sistemində koordinatları (3, 4) olan vektorun uzunluğu nə qədərdir?",
+   [
+    "5",
+    "7",
+    "25",
+    "√7"
+   ],
+   "‖u‖ = √(x² + y²)",
+   "Koordinatların kvadratları cəmindən kvadrat kök alın.",
+   "√(3² + 4²) = 5"
+  ],
+  [
+   "r = 6, α = 60°",
+   "Radiusu 6 sm, mərkəzi bucağı 60° olan qövsün uzunluğu nə qədərdir?",
+   [
+    "2π cm",
+    "6π cm",
+    "π cm",
+    "3π cm"
+   ],
+   "L = 2πr × α / 360°",
+   "Çevrənin uzunluğunu mərkəzi bucağın tam dövrəyə nisbətinə vurun.",
+   "2π × 6 × 60 / 360 = 2π cm"
+  ],
+  [
+   "A(−2, 3), B(4, 7)",
+   "AB parçasının orta nöqtəsi haradadır?",
+   [
+    "(1, 5)",
+    "(2, 4)",
+    "(3, 2)",
+    "(1, 4)"
+   ],
+   "M = ((x₁ + x₂)/2, (y₁ + y₂)/2)",
+   "İki ucun x və y koordinatlarının ədədi ortalarını ayrı-ayrılıqda tapın.",
+   "((−2 + 4)/2, (3 + 7)/2) = (1, 5)"
+  ],
+  [
+   "v = 340 m/s",
+   "170 Hz tezlikli səs 340 m/s sürətlə yayılır. Dalğa uzunluğu nə qədərdir?",
+   [
+    "2 m",
+    "0,5 m",
+    "170 m",
+    "20 m"
+   ],
+   "λ = v / f",
+   "Yayılma sürətini tezliyə bölün.",
+   "340 ÷ 170 = 2 m"
+  ],
+  [
+   "R₁ = R₂ = 6 Ω",
+   "Hər biri 6 Om olan iki rezistor paralel qoşulub. Ümumi müqavimət nə qədərdir?",
+   [
+    "3 Ω",
+    "12 Ω",
+    "6 Ω",
+    "1,5 Ω"
+   ],
+   "R = R₁ × R₂ / (R₁ + R₂)",
+   "Müqavimətlərin hasilini cəminə bölün.",
+   "6 × 6 / (6 + 6) = 3 Ω"
+  ],
+  [
+   "F = 40 N, s = 5 m",
+   "İnsan kirşəni hərəkət istiqaməti ilə 60° bucaq yaradan 40 N qüvvə ilə çəkir. Bu qüvvə 5 m yolda nə qədər iş görür?",
+   [
+    "100 J",
+    "200 J",
+    "20 J",
+    "400 J"
+   ],
+   "A = F × s × cos α",
+   "Qüvvəni yerdəyişməyə və bucağın kosinusuna vurun.",
+   "40 × 5 × 0,5 = 100 J"
+  ],
+  [
+   "h = 3 m",
+   "3 m dərinlikdə təzyiq suyun səthindəkindən nə qədər çoxdur? ρ = 1 000 kg/m³ və g = 10 m/s² götürün.",
+   [
+    "30 kPa",
+    "3 kPa",
+    "300 kPa",
+    "130 kPa"
+   ],
+   "Δp = ρ × g × h",
+   "Sıxlığı sərbəstdüşmə təcilinə və dərinliyə vurun. Paskalı kilopaskala çevirin.",
+   "1 000 × 10 × 3 = 30 000 Pa = 30 kPa"
+  ],
+  [
+   "r → 2r",
+   "İki maddi nöqtə arasındakı məsafə ikiqat artarsa, cazibə qüvvəsi necə dəyişər?",
+   [
+    "F / 4",
+    "F / 2",
+    "4F",
+    "F"
+   ],
+   "F₂ / F₁ = (r₁ / r₂)²",
+   "Cazibə qüvvəsi məsafənin kvadratı ilə tərs mütənasibdir.",
+   "F × (1/2)² = F / 4"
+  ],
+  [
+   "λ = 550 nm",
+   "550 nanometrlik dalğa uzunluğunu metrlə necə yazmaq olar?",
+   [
+    "5,5 × 10⁻⁷ m",
+    "5,5 × 10⁻⁹ m",
+    "5,5 × 10⁻⁵ m",
+    "5,5 × 10⁻⁶ m"
+   ],
+   "λ (m) = λ (nm) × 10⁻⁹",
+   "Nanometrlərin sayını 10⁻⁹-a vurub standart şəkildə yazın.",
+   "550 × 10⁻⁹ = 5,5 × 10⁻⁷ m"
+  ],
+  [
+   "2,4 L/min",
+   "Dəqiqədə 2,4 litr axın saniyədə neçə kubmetrdir?",
+   [
+    "4 × 10⁻⁵",
+    "4 × 10⁻³",
+    "1,44 × 10⁻¹",
+    "4 × 10⁻²"
+   ],
+   "Q (m³/s) = Q (L/min) / 1 000 / 60",
+   "Litri kubmetrə çevirmək üçün 1 000-ə, dəqiqədən saniyəyə keçmək üçün 60-a bölün.",
+   "2,4 ÷ 1 000 ÷ 60 = 4 × 10⁻⁵ m³/s"
+  ],
+  [
+   "1 800 rpm",
+   "Val dəqiqədə 1 800 dövr edir. Bucaq sürəti saniyədə neçə radiandır?",
+   [
+    "60π rad/s",
+    "30π rad/s",
+    "120π rad/s",
+    "1 800π rad/s"
+   ],
+   "ω = 2π × n / 60",
+   "Dövr sayını 2π-yə vurub bir dəqiqədəki saniyələrin sayına bölün.",
+   "2π × 1 800 / 60 = 60π rad/s"
+  ],
+  [
+   "5 mA × 2 h",
+   "Naqildən iki saat ərzində 5 mA cərəyan keçir. Naqildən nə qədər yük keçib?",
+   [
+    "36 C",
+    "10 C",
+    "3,6 C",
+    "0,01 C"
+   ],
+   "Q = I × t",
+   "Milliamperi amperə, saatı saniyəyə çevirib nəticələri vurun.",
+   "0,005 × 7 200 = 36 C"
+  ],
+  [
+   "2,7 g/cm³",
+   "Alüminium lövhənin sahəsi 2 m², qalınlığı 1 mm-dir. Sıxlığı 2,7 q/sm³ olarsa, kütləsi nə qədərdir?",
+   [
+    "5,4 kg",
+    "54 kg",
+    "0,54 kg",
+    "2,7 kg"
+   ],
+   "m = ρ × S × h",
+   "Sıxlığı kg/m³, qalınlığı metrlə yazın. Sıxlığı sahəyə və qalınlığa vurun.",
+   "2 700 × 2 × 0,001 = 5,4 kg"
+  ],
+  [
+   "f(x) = exp(2x)",
+   "f(x) = exp(2x) funksiyasının x = 0 nöqtəsində törəməsini tapın.",
+   [
+    "2",
+    "1",
+    "0",
+    "4"
+   ],
+   "(exp u)′ = exp(u) × u′",
+   "Eksponenti daxili funksiyanın törəməsinə vurun. Sonra x yerinə sıfır yazın.",
+   "2 × exp(0) = 2"
+  ],
+  [
+   "∫₀¹ 3x² dx",
+   "3x² funksiyasının 0-dan 1-ə müəyyən inteqralı neçədir?",
+   [
+    "1",
+    "3",
+    "1/3",
+    "1/2"
+   ],
+   "∫ₐᵇ f(x) dx = F(b) − F(a)",
+   "İbtidai funksiyanı tapın. Yuxarı sərhəddəki qiymətindən aşağı sərhəddəki qiymətini çıxın.",
+   "1³ − 0³ = 1"
+  ],
+  [
+   "P = 0,2",
+   "Üç müstəqil cəhdin hər birində uğur ehtimalı 0,2-dir. Ən azı bir uğurun ehtimalı neçədir?",
+   [
+    "48,8%",
+    "60%",
+    "51,2%",
+    "0,8%"
+   ],
+   "P = 1 − (1 − p)ⁿ",
+   "Bir cəhddə uğursuzluq ehtimalını kuba yüksəldib birdən çıxın.",
+   "1 − 0,8³ = 0,488 = 48,8%"
+  ],
+  [
+   "1 + ½ + ¼ + …",
+   "İlk həddi 1, vuruğu ½ olan sonsuz həndəsi silsilənin cəmi neçədir?",
+   [
+    "2",
+    "1,5",
+    "4",
+    "∞"
+   ],
+   "S = a₁ / (1 − q)",
+   "İlk həddi 1 ilə silsilənin vuruğu arasındakı fərqə bölün.",
+   "1 / (1 − 1/2) = 2"
+  ],
+  [
+   "X = 1, 3, 5",
+   "Təsadüfi kəmiyyət eyni ehtimalla 1, 3 və 5 qiymətlərini alır. Dispersiyası neçədir?",
+   [
+    "8/3",
+    "4",
+    "2",
+    "8"
+   ],
+   "D(X) = Σ(xᵢ − x̄)² / n",
+   "Ədədi ortanı tapın. Hər qiymətin ortadan fərqinin kvadratını hesablayıb onların ortasını alın.",
+   "[(1 − 3)² + 0² + (5 − 3)²] / 3 = 8/3"
+  ],
+  [
+   "u(1, 2), v(4, −2)",
+   "Koordinatları (1, 2) və (4, −2) olan vektorlar arasında hansı bucaq var?",
+   [
+    "90°",
+    "45°",
+    "60°",
+    "180°"
+   ],
+   "u · v = x₁ × x₂ + y₁ × y₂",
+   "Uyğun koordinatların hasillərini toplayın. Skalyar hasilin bucağın kosinusu ilə əlaqəsini xatırlayın.",
+   "1 × 4 + 2 × (−2) = 0 → 90°"
+  ],
+  [
+   "a = 5, b = 8",
+   "Üçbucağın iki tərəfi 5 və 8 sm, aralarındakı bucaq 30°-dir. Sahəsi nə qədərdir?",
+   [
+    "10 cm²",
+    "20 cm²",
+    "40 cm²",
+    "5 cm²"
+   ],
+   "S = a × b × sin α / 2",
+   "Tərəflərin hasilini bucağın sinusuna vurub ikiyə bölün.",
+   "5 × 8 × 0,5 / 2 = 10 cm²"
+  ],
+  [
+   "V → 8V",
+   "Kürənin həcmi 8 dəfə artdı. Səthinin sahəsi neçə dəfə artdı?",
+   [
+    "×4",
+    "×8",
+    "×2",
+    "×16"
+   ],
+   "V₂ / V₁ = k³, S₂ / S₁ = k²",
+   "Həcmlərin nisbətindən kub kök alın. Alınan radiuslar nisbətini kvadrata yüksəldin.",
+   "∛8 = 2 → 2² = 4"
+  ],
+  [
+   "a = 5, b = 3",
+   "Ellipsin böyük və kiçik yarımoxları 5 və 3 sm-dir. Sahəsi nə qədərdir?",
+   [
+    "15π cm²",
+    "8π cm²",
+    "25π cm²",
+    "30π cm²"
+   ],
+   "S = π × a × b",
+   "Yarımoxların uzunluqlarını bir-birinə və π-yə vurun.",
+   "π × 5 × 3 = 15π cm²"
+  ],
+  [
+   "a = 4 cm",
+   "Tili 4 sm olan kubun fəza diaqonalının uzunluğu nə qədərdir?",
+   [
+    "4√3 cm",
+    "4√2 cm",
+    "8 cm",
+    "12 cm"
+   ],
+   "d = √(a² + a² + a²)",
+   "Üç perpendikulyar tilin uzunluqlarının kvadratlarını toplayıb kvadrat kök alın.",
+   "√(3 × 4²) = 4√3 cm"
+  ],
+  [
+   "R → 4R",
+   "Peykin eyni planet ətrafındakı dairəvi orbitinin radiusu 4 dəfə artıb. Dövretmə periodu necə dəyişib?",
+   [
+    "8T",
+    "4T",
+    "2T",
+    "16T"
+   ],
+   "T₂ / T₁ = √((R₂ / R₁)³)",
+   "Radiusların nisbətini kuba yüksəldib kvadrat kök alın.",
+   "T × √(4³) = 8T"
+  ],
+  [
+   "m → 4m",
+   "Yaydan asılmış yükün kütləsi dörd dəfə artıb. Sərtlik dəyişmirsə, kiçik rəqslərin periodu necə dəyişib?",
+   [
+    "2T",
+    "T / 2",
+    "4T",
+    "T"
+   ],
+   "T = 2π√(m / k)",
+   "Sərtlik sabit olduqda period kütlənin kvadrat kökü ilə düz mütənasibdir.",
+   "T × √4 = 2T"
+  ],
+  [
+   "V → V/3",
+   "Sabit temperaturda eyni miqdarda ideal qazın həcmi üç dəfə azaldılıb. Təzyiq necə dəyişib?",
+   [
+    "3p",
+    "p / 3",
+    "9p",
+    "p"
+   ],
+   "p₁V₁ = p₂V₂",
+   "Təzyiqlə həcmin hasili sabit qalır. İlkin hasili yeni həcmə bölün.",
+   "pV / (V/3) = 3p"
+  ],
+  [
+   "C = 2 μF, U = 10 V",
+   "Tutumu 2 μF olan kondensator 10 V-a qədər yüklənib. Onda nə qədər enerji toplanıb?",
+   [
+    "100 μJ",
+    "20 μJ",
+    "200 μJ",
+    "10 μJ"
+   ],
+   "E = C × U² / 2",
+   "Tutumu gərginliyin kvadratına vurub ikiyə bölün. Mikrofaradla hesablasanız, nəticə mikrocoulla alınar.",
+   "2 × 10² / 2 = 100 μJ"
+  ],
+  [
+   "Δt = 8 min 20 s",
+   "İşıq Günəşdən Yerə 8 dəqiqə 20 saniyəyə çatır. Sürəti 300 000 km/s olarsa, məsafə nə qədərdir?",
+   [
+    "150 × 10⁶ km",
+    "24 × 10⁶ km",
+    "15 × 10⁶ km",
+    "300 × 10⁶ km"
+   ],
+   "s = c × t",
+   "Vaxtı tamamilə saniyə ilə ifadə edib işığın sürətinə vurun.",
+   "300 000 × (8 × 60 + 20) = 150 × 10⁶ km"
+  ]
+ ]
+}

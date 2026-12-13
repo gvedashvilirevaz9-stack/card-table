@@ -1,0 +1,2647 @@
+{
+ "ui": {
+  "Язык": "Language",
+  "Смена языка": "Change language",
+  "Начатая партия будет прервана. Сменить язык?": "Switching languages will end this round. Continue?",
+  "Сменить язык": "Switch language",
+  "Отмена": "Cancel",
+  "Таро": "Tarot",
+  "Destiny Score": "Destiny Score",
+  "Вытяните три карты Таро и откройте свой расклад на сегодня.": "Draw three Tarot cards for your reading today.",
+  "Викторина": "Quiz",
+  "History Knowledge Score": "History Knowledge Score",
+  "Угадайте год события из истории открытий, изобретений и перемен.": "Guess the year of each discovery, invention or turning point.",
+  "Трейдинг": "Trading",
+  "Trading Score": "Trading Score",
+  "Изучите биржевой график и угадайте, куда пойдёт цена.": "Read a market chart and predict where the price goes next.",
+  "Практикум": "Practice",
+  "Numbers Score": "Numbers Score",
+  "От дюймов до орбит. Проверьте себя и разберите решения.": "From inches to orbits. Test your skills and explore the solutions.",
+  "Память браузера недоступна. Данные останутся до закрытия окна.": "Browser storage is unavailable. Your progress will last until you close this window.",
+  "Путник": "Wayfarer",
+  "Ученик": "Learner",
+  "Практик": "Practitioner",
+  "Знаток": "Expert",
+  "Мастер формул": "Formula Master",
+  "Виртуоз чисел": "Number Virtuoso",
+  "Тишина": "Stillness",
+  "Поиск": "Discovery",
+  "Равновесие": "Balance",
+  "Решимость": "Resolve",
+  "Сияние": "Radiance",
+  "Путешественник": "Explorer",
+  "Летописец": "Chronicler",
+  "Исследователь": "Researcher",
+  "Хранитель эпох": "Keeper of Ages",
+  "Повелитель времени": "Master of Time",
+  "Наблюдатель": "Observer",
+  "Стажёр биржи": "Trainee Trader",
+  "Аналитик": "Analyst",
+  "Стратег": "Strategist",
+  "Мастер рынка": "Market Master",
+  "Профиль": "Profile",
+  "Выключить звук": "Mute",
+  "Включить звук": "Enable sound",
+  "Закрыть": "Close",
+  "Портрет": "Portrait",
+  "Выберите портрет для наград.": "Pick a portrait for your awards.",
+  "Ваше имя": "Your name",
+  "Сохранить": "Save",
+  "Версия": "Version",
+  "Версия оформления": "Design version",
+  "Каталог": "Catalog",
+  "Избранное": "Favorites",
+  "Результаты": "Results",
+  "Выберите колоду": "Choose a deck",
+  "Мои результаты": "My results",
+  "На этом устройстве": "On this device",
+  "Поиск колод": "Search decks",
+  "история": "history",
+  "рынок трейд": "stock market trading",
+  "числа математика величины единицы измерения физика геометрия алгебра π пи обучение": "numbers math units measurements physics geometry algebra π pi learning",
+  "судьба": "destiny",
+  "Убрать из избранного": "Remove from favorites",
+  "В избранное": "Add to favorites",
+  "Последняя ступень дня": "Latest level today",
+  "Лучший результат сегодня": "Today’s best",
+  "карт": "cards",
+  "Открыть": "Open",
+  "Ничего не найдено": "No decks found",
+  "Здесь будут любимые колоды": "Your favorite decks go here",
+  "Попробуйте другое название.": "Try another name.",
+  "Нажмите на сердце на обложке, чтобы добавить колоду.": "Tap the heart on a cover to save a deck.",
+  "Все колоды": "All decks",
+  "Ступень сегодня": "Today’s level",
+  "Лучший счёт сегодня": "Best today",
+  "Дней с раскладами": "Days with readings",
+  "Всего опыта": "Total experience",
+  "Раскладов": "Readings",
+  "Партий": "Games",
+  "Дневник раскладов": "Reading journal",
+  "Таблица рекордов": "High scores",
+  "Последний расклад определяет ступень дня.": "Your latest reading sets today’s level.",
+  "100 XP за верный ответ. Каждый следующий подряд даёт ещё 25 XP, до 200 XP за карту.": "100 XP per correct answer. Each consecutive hit adds 25 XP, up to 200 XP per card.",
+  "Здесь появится первый результат.": "Your first result will appear here.",
+  "Все эпохи": "All eras",
+  "Все фигуры": "All patterns",
+  "Свечи": "Candles",
+  "Развороты": "Reversals",
+  "Треугольники": "Triangles",
+  "Каналы": "Channels",
+  "Флаги": "Flags",
+  "Клинья": "Wedges",
+  "Вверх": "Up",
+  "Вниз": "Down",
+  "Вбок": "Sideways",
+  "Отбой": "Bounce",
+  "Пробой": "Breakout",
+  "Ложный пробой": "False breakout",
+  "Прошлое": "Past",
+  "Настоящее": "Present",
+  "Будущее": "Future",
+  "Колоды": "Decks",
+  "Выйти из колоды?": "Leave the deck?",
+  "Незавершённая партия не попадёт в результаты.": "This unfinished game won’t count toward your results.",
+  "Продолжить": "Continue",
+  "Выйти в каталог": "Back to catalog",
+  "Вернуться к раскладу дня": "Return to today’s reading",
+  "Голос оракула": "Oracle voice",
+  "Спросить шар": "Ask the orb",
+  "Хрустальный шар": "Crystal ball",
+  "Три карты дня": "Three cards for today",
+  "Задумайте вопрос. Выберите три карты, чтобы увидеть прошлое, настоящее и возможное будущее.": "Think of a question. Draw three cards to explore your past, present and possible future.",
+  "Перемешать 78 карт": "Shuffle 78 cards",
+  "Игра для размышления": "A moment for reflection",
+  "Задайте свой вопрос.": "Ask your question.",
+  "Что из прошлого стоит взять с собой?": "What would you like to carry forward from your past?",
+  "Какой выбор перед вами сегодня?": "What choice do you face today?",
+  "Каким вы видите следующий шаг?": "How do you picture your next step?",
+  "Случайно": "Random",
+  "По годам": "By year",
+  "Эпоха": "Era",
+  "Порядок событий": "Event order",
+  "Фигуры": "Patterns",
+  "Уровни": "Levels",
+  "Тип фигуры": "Pattern type",
+  "Спринт · 10": "Sprint · 10",
+  "Марафон ·": "Marathon ·",
+  "карта": "card",
+  "В каком году?": "Which year?",
+  "Куда пойдёт цена?": "Where will the price go?",
+  "Что за уровень?": "What happens at this level?",
+  "Прочитайте описание события и выберите год из четырёх вариантов.": "Read the event and choose one of four years.",
+  "Последние шесть свечей скрыты. Предскажите движение цены по первым шестнадцати.": "The final six candles are hidden. Use the first sixteen to predict the price direction.",
+  "Рассмотрите весь график. Определите, отскочила ли цена от линии или пробила её.": "Study the chart. Did the price bounce off the line or break through it?",
+  "Длина партии": "Game length",
+  "Начать игру": "Start game",
+  "Как начисляются очки": "Scoring",
+  "Звание специалиста даётся за три верных ответа об одной эпохе.": "Three correct answers from one era earn a specialist title.",
+  "Фигуры и уровни взяты из исторических графиков. Игра не даёт торговых рекомендаций.": "Patterns and levels come from historical charts. This game offers no trading advice.",
+  "Правила игры": "Rules",
+  "Раунд состоит из 5 карт. Первый верный ответ приносит 100 XP. За серию вы получаете 125, 150, 175 и затем 200 XP за каждый следующий верный ответ. Ошибка прерывает серию. Уже набранные очки сохраняются.": "Each round has five cards. The first correct answer earns 100 XP. A streak earns 125, 150, 175 and then 200 XP per answer. A miss ends the streak. You keep the points you earned.",
+  "Ступень зависит от доли верных ответов. Пороги пяти ступеней — 0%, 40%, 60%, 80% и 100%. Для прохождения нужно 60%.": "Accuracy determines your level. The five thresholds are 0%, 40%, 60%, 80% and 100%. Pass with 60%.",
+  "Выберите карту прошлого.": "Choose a card for the past.",
+  "Выберите карту прошлого": "Choose a card for the past",
+  "Выбрать карту": "Choose card",
+  "из": "of",
+  "Другие карты": "More cards",
+  "Рассмотреть ·": "Inspect ·",
+  "Карта рубашкой вверх": "Face-down card",
+  "Повторить": "Retry",
+  "Повторить загрузку карты": "Reload card",
+  "Выберите карту настоящего": "Choose a card for the present",
+  "Выберите карту будущего": "Choose a card for the future",
+  "Ваши карты открыты": "Your cards are revealed",
+  "Нажмите на карту, чтобы прочесть её значение.": "Tap a card to discover its meaning.",
+  "Узнать ступень дня": "See today’s level",
+  "На весь экран": "Full screen",
+  "Светлая сторона —": "Light —",
+  "Теневая сторона —": "Shadow —",
+  "Только карта": "Card only",
+  "График": "Chart",
+  "Практика": "Practice",
+  "Раунд": "Round",
+  "Карта": "Card",
+  "16 свечей открыто": "16 candles visible",
+  "Определите тип движения": "Identify the move",
+  "Иллюстрация события": "Event illustration",
+  "Увеличить изображение": "Enlarge image",
+  "Загрузить картинку ещё раз": "Reload image",
+  "ваш ответ, верно": "your answer, correct",
+  "ваш ответ, ошибка": "your answer, incorrect",
+  "верный ответ": "correct answer",
+  "Верно!": "Correct!",
+  "Верно! +": "Correct! +",
+  "Ошибка": "Incorrect",
+  "Посмотреть результат": "View results",
+  "Завершить раунд": "Finish round",
+  "Следующая карта": "Next card",
+  "завершён": "complete",
+  "из 5": "of 5",
+  "XP за игру · Серия": "XP this game · Streak",
+  "Начать раунд": "Start round",
+  "Открываем колоду…": "Opening deck…",
+  "Не удалось открыть результат. Начните новую игру.": "Couldn’t open this result. Start a new game.",
+  "Повторить загрузку": "Retry",
+  "Специалист эпохи": "Era Specialist",
+  "Эксперт по уровням": "Level Expert",
+  "Эксперт по фигурам": "Pattern Expert",
+  "подряд": "in a row",
+  "чувствам": "feelings",
+  "действию": "action",
+  "мыслям и решениям": "thoughts and decisions",
+  "практическим делам": "practical matters",
+  "В раскладе преобладают старшие арканы. Какое большое решение стоит за вашим вопросом?": "The Major Arcana dominate this reading. What big decision lies behind your question?",
+  "Все три карты одной масти. Сегодня стоит присмотреться к": "All three cards share a suit. Today’s focus is on",
+  "От тени к свету. Что раньше мешало, а теперь может стать опорой?": "From shadow to light. What once held you back that might now support you?",
+  "Последняя карта предлагает замедлиться. Что стоит обдумать, прежде чем действовать?": "The last card invites you to slow down. What deserves thought before you act?",
+  "Карты открывают разные стороны вопроса. Какой небольшой шаг вы готовы сделать сегодня?": "The cards reveal different sides of your question. What small step could you take today?",
+  "Ваш расклад": "Your reading",
+  "Без единой ошибки": "Perfect score",
+  "Испытание пройдено": "Challenge passed",
+  "Попробуйте ещё раз": "Try again",
+  "Как определяется ступень": "How your level works",
+  "От равновесия на третьей ступени светлая карта поднимает на одну, тёмная опускает на одну, смешанная оставляет на месте. Это символ дня, а не оценка удачи.": "Start at level three. A light card adds one, a dark card subtracts one and a mixed card leaves it unchanged. This is a symbol for the day, not a measure of luck.",
+  "Всего в колоде": "Deck total",
+  "Угаданные годы": "Years guessed correctly",
+  "Разбор партии": "Review game",
+  "Верных ответов": "Correct answers",
+  "Лучшая серия": "Best streak",
+  "За игру": "This game",
+  "XP за ответы +": "XP for answers +",
+  "XP за серии.": "XP for streaks.",
+  "Сохранённый результат": "Saved result",
+  "Новый расклад": "New reading",
+  "Новая игра": "New game",
+  "Поделиться": "Share",
+  "Не удалось собрать картинку. Можно поделиться ссылкой.": "Couldn’t create the image. You can still share the link.",
+  "Ступень": "Level",
+  "Лучшая серия  ·": "Best streak ·",
+  "Поделиться с устройства": "Share from device",
+  "Скачать PNG": "Save PNG",
+  "QR-код откроет эту карточку с именем и результатом.": "The QR code opens this card with your name and result.",
+  "QR-код результата": "Result QR code",
+  "Копировать ссылку": "Copy link",
+  "Ссылка скопирована": "Link copied",
+  "Можно сохранить картинку или скопировать ссылку.": "Save the image or copy the link.",
+  "Вид Numbers": "Numbers layout",
+  "Вид History": "History layout",
+  "Стол": "Table",
+  "Телефон": "Phone",
+  "завершён ·": "complete ·",
+  "Откройте график и выберите направление цены.": "Reveal the chart and choose the price direction.",
+  "Откройте график и определите, как цена отреагировала на уровень.": "Reveal the chart and identify how the price reacted at the level.",
+  "Перевернуть карту": "Flip card",
+  "Открыть карту": "Reveal card",
+  "До следующей карты": "Next card in",
+  "с": "s",
+  "Пауза": "Pause",
+  "Величины": "Units",
+  "Математика": "Math",
+  "Геометрия": "Geometry",
+  "Физика": "Physics",
+  "Все уровни": "All levels",
+  "5–6 классы": "Grades 5–6",
+  "7–8 классы": "Grades 7–8",
+  "9–11 классы": "Grades 9–11",
+  "Первый курс": "First year",
+  "Вуз": "University",
+  "Мастер измерений": "Measurement Master",
+  "Знаток математики": "Math Expert",
+  "Знаток геометрии": "Geometry Expert",
+  "Знаток физики": "Physics Expert",
+  "Все": "All",
+  "По нарастающей": "Increasing difficulty",
+  "Вразброс": "Shuffle",
+  "Числа": "Numbers",
+  "вокруг нас": "around us",
+  "100 задач &nbsp; ✦ &nbsp; 5 ступеней": "100 problems ✦ 5 levels",
+  "Numbers · 100 карт": "Numbers · 100 cards",
+  "Числа вокруг нас": "Numbers around us",
+  "Выберите один из четырёх ответов. «Инфо» подскажет ход решения без потери очков.": "Choose one of four answers. Tap Info for a hint without losing points.",
+  "Тема": "Topic",
+  "Сложность": "Difficulty",
+  "Порядок": "Order",
+  "Карты за партию": "Cards per game",
+  "Уровни и очки": "Levels and points",
+  "Начать ·": "Start ·",
+  "Как проходить колоду": "How to play",
+  "Классы и курсы подсказывают примерную сложность. В каждой из четырёх тем по пять задач на каждую ступень.": "Grades give a rough guide to difficulty. Each of the four topics has five problems at each level.",
+  "«По нарастающей» ведёт от школьных задач к университетским. «Вразброс» перемешивает весь выбор. На одной ступени карты всегда перемешаны.": "Increasing difficulty takes you from school to university. Shuffle mixes your selection. A single level is always shuffled.",
+  "Нажмите «Инфо» рядом с уровнем, чтобы вспомнить формулу или правило. Это не влияет на очки. После ошибки появится разбор с числами из задачи.": "Tap Info by the level for a formula or rule. Hints cost no points. After a miss you’ll see the worked example.",
+  "В раунде пять карт. Верные ответы подряд дают 100, 125, 150, 175 и дальше по 200 XP. Ошибка обнуляет серию. Для зачёта нужно 60% верных ответов.": "Each round has five cards. A streak earns 100, 125, 150, 175 and then 200 XP per hit. A miss resets the streak. Pass with 60% correct.",
+  "Ответьте верно хотя бы на три вопроса одной темы с точностью от 75%, чтобы получить специализацию. Повтор ошибок в конце не меняет счёт.": "Get at least three right in one topic with at least 75% accuracy to earn a specialty. Retrying mistakes leaves your score unchanged.",
+  "Показать решение": "Show solution",
+  "Скрыть решение": "Hide solution",
+  "Подсказка без потери очков": "Free hint",
+  "Инфо": "Info",
+  "Как решить задачу": "How to solve it",
+  "Разные темы": "Mixed topics",
+  "Разные уровни": "Mixed levels",
+  "Повторить ошибки ·": "Retry mistakes ·",
+  "Разбор решений": "Review solutions",
+  "Можно разобрать оставшиеся задачи ещё раз.": "Try the remaining problems again.",
+  "Все задачи решены верно!": "All problems solved!",
+  "Повторить ошибки": "Retry mistakes",
+  "Счёт партии сохранён.": "Your game score is saved.",
+  "К выбору задач": "Choose problems",
+  "Утренняя звезда": "Morning star",
+  "Вечерняя звезда": "Evening star",
+  "Бычье поглощение": "Bullish engulfing",
+  "Медвежье поглощение": "Bearish engulfing",
+  "Молот": "Hammer",
+  "Падающая звезда": "Shooting star",
+  "Двойная вершина": "Double top",
+  "Двойное дно": "Double bottom",
+  "Голова и плечи": "Head and shoulders",
+  "Перевёрнутая голова и плечи": "Inverse head and shoulders",
+  "Восходящий треугольник": "Ascending triangle",
+  "Нисходящий треугольник": "Descending triangle",
+  "Симметричный треугольник": "Symmetrical triangle",
+  "Восходящий канал": "Ascending channel",
+  "Нисходящий канал": "Descending channel",
+  "Бычий флаг": "Bull flag",
+  "Медвежий флаг": "Bear flag",
+  "Три солдата": "Three white soldiers",
+  "Три вороны": "Three black crows",
+  "Нисходящий клин": "Falling wedge",
+  "Пробой вверх": "Upside breakout",
+  "Пробой вниз": "Downside breakout"
+ },
+ "tarot": [
+  [
+   "The Fool",
+   "an open door invites you forward",
+   "a step may find no ground beneath it"
+  ],
+  [
+   "The Magician",
+   "the tools are already on your table",
+   "a flourish takes the place of action"
+  ],
+  [
+   "The High Priestess",
+   "silence knows more than noise",
+   "a secret has become a burden"
+  ],
+  [
+   "The Empress",
+   "growth needs room to unfold",
+   "care becomes a grip that cannot let go"
+  ],
+  [
+   "The Emperor",
+   "a rule gives you something to lean on",
+   "the rule becomes a cage"
+  ],
+  [
+   "The Hierophant",
+   "an ancient answer still rings true",
+   "another person’s ritual replaces your own"
+  ],
+  [
+   "The Lovers",
+   "your heart has a voice in the choice",
+   "both paths tempt you"
+  ],
+  [
+   "The Chariot",
+   "you hold your course",
+   "victory blinds you to your surroundings"
+  ],
+  [
+   "Strength",
+   "gentleness can tame the beast",
+   "patience begins to turn to anger"
+  ],
+  [
+   "The Hermit",
+   "your lantern lights your own path",
+   "solitude has lasted too long"
+  ],
+  [
+   "Wheel of Fortune",
+   "the wheel turns of its own accord",
+   "luck cannot carry you forever"
+  ],
+  [
+   "Justice",
+   "the scales still weigh fairly",
+   "someone refuses to hear the reckoning"
+  ],
+  [
+   "The Hanged Man",
+   "a pause offers another perspective",
+   "waiting has ceased to be wise"
+  ],
+  [
+   "Death",
+   "the old makes room for the new",
+   "an ending remains unacknowledged"
+  ],
+  [
+   "Temperance",
+   "drop by drop the blend comes together",
+   "too much mixing dulls the flavor"
+  ],
+  [
+   "The Devil",
+   "seeing the chain means you can remove it",
+   "a sweet habit holds you tight"
+  ],
+  [
+   "The Tower",
+   "what was false falls away",
+   "dust still hangs in the air after the blow"
+  ],
+  [
+   "The Star",
+   "still water follows the storm",
+   "hope alone cannot feed you"
+  ],
+  [
+   "The Moon",
+   "some shapes in the dark are harmless",
+   "fear gives shadows sharper teeth"
+  ],
+  [
+   "The Sun",
+   "the clear day invites you out of hiding",
+   "in this light there is nowhere to hide a lie"
+  ],
+  [
+   "Judgement",
+   "an old calling catches up with you",
+   "awakening makes you long for sleep"
+  ],
+  [
+   "The World",
+   "a cycle comes to a graceful close",
+   "you mistake an ending for a cage"
+  ],
+  [
+   "Ace of Wands",
+   "an idea makes you eager to act",
+   "another person’s doubt can put out the first spark"
+  ],
+  [
+   "Two of Wands",
+   "both paths deserve a closer look",
+   "you can gaze at the horizon and never leave home"
+  ],
+  [
+   "Three of Wands",
+   "your work begins to bear fruit",
+   "some things still need time"
+  ],
+  [
+   "Four of Wands",
+   "you have someone to celebrate a small win with",
+   "celebration distracts you from your next step"
+  ],
+  [
+   "Five of Wands",
+   "debate reveals a strong idea",
+   "wanting to win makes it hard to listen"
+  ],
+  [
+   "Six of Wands",
+   "your efforts finally earn recognition",
+   "applause can become a need"
+  ],
+  [
+   "Seven of Wands",
+   "you have the strength to defend your decision",
+   "some objections need no fight"
+  ],
+  [
+   "Eight of Wands",
+   "news moves things along",
+   "speed overtakes understanding"
+  ],
+  [
+   "Nine of Wands",
+   "the long road has taught you your strength",
+   "fatigue makes you expect trouble"
+  ],
+  [
+   "Ten of Wands",
+   "a big undertaking nears completion",
+   "it is time to share the load"
+  ],
+  [
+   "Page of Wands",
+   "curiosity opens a new pursuit",
+   "the first thrill soon fades"
+  ],
+  [
+   "Knight of Wands",
+   "a brave step changes the scene",
+   "you rush off without asking the way"
+  ],
+  [
+   "Queen of Wands",
+   "your enthusiasm spreads to others",
+   "trying to control everything wears you out"
+  ],
+  [
+   "King of Wands",
+   "you see the goal and inspire others",
+   "other people’s ideas need room too"
+  ],
+  [
+   "Ace of Cups",
+   "there is room for a new feeling",
+   "a hurt heart is slow to open"
+  ],
+  [
+   "Two of Cups",
+   "two people are ready to listen",
+   "expectations obscure the person beside you"
+  ],
+  [
+   "Three of Cups",
+   "friends share your joy",
+   "the noise of the crowd drowns out your needs"
+  ],
+  [
+   "Four of Cups",
+   "a pause helps you see what you want",
+   "habit makes you overlook an invitation"
+  ],
+  [
+   "Five of Cups",
+   "something precious remains after loss",
+   "your eyes linger on what is gone"
+  ],
+  [
+   "Six of Cups",
+   "a warm memory restores your strength",
+   "the past looks brighter than the present"
+  ],
+  [
+   "Seven of Cups",
+   "imagination offers many paths",
+   "a beautiful dream can hide a real choice"
+  ],
+  [
+   "Eight of Cups",
+   "you can leave what no longer brings joy",
+   "leaving may be easier than talking"
+  ],
+  [
+   "Nine of Cups",
+   "you can enjoy what you have",
+   "new desires hide wishes already fulfilled"
+  ],
+  [
+   "Ten of Cups",
+   "loved ones make you feel at home",
+   "a perfect image hinders honest talk"
+  ],
+  [
+   "Page of Cups",
+   "an unexpected confession warms you",
+   "feelings are still hard to put into words"
+  ],
+  [
+   "Knight of Cups",
+   "a sincere gesture brings you closer",
+   "a promise came before a decision"
+  ],
+  [
+   "Queen of Cups",
+   "you sense the moods of loved ones",
+   "their feelings crowd out your own"
+  ],
+  [
+   "King of Cups",
+   "you stay calm amid strong emotions",
+   "your composure makes you hard to read"
+  ],
+  [
+   "Ace of Swords",
+   "the right words finally come",
+   "precise words can cut deeply"
+  ],
+  [
+   "Two of Swords",
+   "there is time to weigh both sides",
+   "silence postpones a hard choice"
+  ],
+  [
+   "Three of Swords",
+   "honesty helps you through pain",
+   "an old hurt colors a new conversation"
+  ],
+  [
+   "Four of Swords",
+   "rest restores clarity",
+   "the pause has gone on too long"
+  ],
+  [
+   "Five of Swords",
+   "leaving an argument saves your energy",
+   "winning costs more than expected"
+  ],
+  [
+   "Six of Swords",
+   "distance reveals a way out",
+   "some things follow you"
+  ],
+  [
+   "Seven of Swords",
+   "ingenuity finds another way",
+   "half-truths erode trust"
+  ],
+  [
+   "Eight of Swords",
+   "you can test which limits are real",
+   "familiar fear narrows your choices"
+  ],
+  [
+   "Nine of Swords",
+   "you can name and discuss your worry",
+   "circling thoughts keep you awake"
+  ],
+  [
+   "Ten of Swords",
+   "a difficult chapter finally closes",
+   "another path seems hard to believe in"
+  ],
+  [
+   "Page of Swords",
+   "one precise question changes the conversation",
+   "suspicion can masquerade as insight"
+  ],
+  [
+   "Knight of Swords",
+   "resolve helps you untangle things quickly",
+   "a hasty conclusion leads to conflict"
+  ],
+  [
+   "Queen of Swords",
+   "you see where your responsibility ends",
+   "candor sounds sharper than intended"
+  ],
+  [
+   "King of Swords",
+   "the evidence leads to a clear decision",
+   "feelings deserve a voice too"
+  ],
+  [
+   "Ace of Pentacles",
+   "a tangible opportunity awaits",
+   "resources lie idle until you take a step"
+  ],
+  [
+   "Two of Pentacles",
+   "you find a rhythm between two tasks",
+   "switching drains your energy"
+  ],
+  [
+   "Three of Pentacles",
+   "different skills serve one goal",
+   "unclear roles hinder cooperation"
+  ],
+  [
+   "Four of Pentacles",
+   "your reserves provide support",
+   "fear of loss keeps you from using your savings"
+  ],
+  [
+   "Five of Pentacles",
+   "help is closer than it seems",
+   "asking for support feels difficult"
+  ],
+  [
+   "Six of Pentacles",
+   "you can give and receive help",
+   "a gift may become an obligation"
+  ],
+  [
+   "Seven of Pentacles",
+   "the first signs of growth appear",
+   "results can take time to show"
+  ],
+  [
+   "Eight of Pentacles",
+   "practice deepens your skill",
+   "perfecting details can obscure the goal"
+  ],
+  [
+   "Nine of Pentacles",
+   "independence brings pleasure",
+   "always going it alone creates distance"
+  ],
+  [
+   "Ten of Pentacles",
+   "your work will benefit others",
+   "their expectations can weigh on you"
+  ],
+  [
+   "Page of Pentacles",
+   "a new skill is worth putting to use",
+   "plans alone are insufficient"
+  ],
+  [
+   "Knight of Pentacles",
+   "a steady pace helps you finish",
+   "order turns into routine"
+  ],
+  [
+   "Queen of Pentacles",
+   "simple acts express care",
+   "you have left no time for yourself"
+  ],
+  [
+   "King of Pentacles",
+   "experience brings confidence in tomorrow",
+   "holding on too tightly prevents change"
+  ]
+ ],
+ "history": [
+  [
+   "Printing press",
+   "Johannes Gutenberg introduced a movable-type press in Europe. Books became more widely available."
+  ],
+  [
+   "Constantinople",
+   "The city fell, bringing a thousand years of Eastern Roman rule to an end."
+  ],
+  [
+   "Ships",
+   "Christopher Columbus crossed the Atlantic and reached islands off the Americas, opening a new route for Europe."
+  ],
+  [
+   "Line on a map",
+   "Spain and Portugal signed the Treaty of Tordesillas, drawing a line across the ocean to divide claims to distant lands."
+  ],
+  [
+   "Indian coast",
+   "Vasco da Gama sailed around Africa to India, opening a direct sea route from Europe."
+  ],
+  [
+   "The door",
+   "Martin Luther challenged the sale of indulgences in his theses. The Reformation split Western Christianity."
+  ],
+  [
+   "City on a lake",
+   "Tenochtitlan, the Aztec capital, fell to the Spanish and their allies."
+  ],
+  [
+   "Around the world",
+   "Victoria returned to Spain after the first voyage around Earth. Magellan began it and Elcano finished it."
+  ],
+  [
+   "Planets",
+   "Nicolaus Copernicus published his argument that Earth travels around the Sun."
+  ],
+  [
+   "Calendar",
+   "Pope Gregory XIII introduced a calendar that kept the year more closely aligned with the seasons."
+  ],
+  [
+   "Armada",
+   "Spain sent a huge fleet against England. Fighting and storms scattered the Armada."
+  ],
+  [
+   "Harbor",
+   "England chartered its East India Company. A Dutch counterpart soon joined the race for trade."
+  ],
+  [
+   "Castle",
+   "Tokugawa Ieyasu became shogun, bringing Japan under a dynasty that later restricted foreign contacts."
+  ],
+  [
+   "Fort",
+   "The English founded Jamestown, their first permanent settlement in North America."
+  ],
+  [
+   "Telescope",
+   "Galileo turned his telescope to the sky. He would see mountains on the Moon and moons around Jupiter."
+  ],
+  [
+   "Empty square",
+   "The Thirty Years’ War began. It devastated Central Europe until 1648."
+  ],
+  [
+   "Circulation",
+   "William Harvey showed how the heart pumps blood around the body in a circuit."
+  ],
+  [
+   "Taj Mahal",
+   "Work began on the mausoleum in Agra. The complex was completed around 1653."
+  ],
+  [
+   "Peace",
+   "The Peace of Westphalia ended the Thirty Years’ War and settled religious disputes among states."
+  ],
+  [
+   "Pendulum",
+   "Christiaan Huygens made a pendulum clock, improving timekeeping."
+  ],
+  [
+   "Society",
+   "Scholars in London founded the Royal Society to exchange scientific ideas regularly."
+  ],
+  [
+   "A drop",
+   "Antonie van Leeuwenhoek discovered living organisms in a drop of water, invisible to the naked eye."
+  ],
+  [
+   "Light speed",
+   "Observing Jupiter’s moons, Ole Rømer showed that light takes time to travel."
+  ],
+  [
+   "Apple",
+   "Isaac Newton published the Principia. One law explained both falling apples and planetary motion."
+  ],
+  [
+   "Bill of Rights",
+   "England’s Bill of Rights limited royal power by law."
+  ],
+  [
+   "Voyage to Europe",
+   "Peter the Great traveled to Europe to study crafts, shipbuilding and government."
+  ],
+  [
+   "Union",
+   "England and Scotland united to form the Kingdom of Great Britain."
+  ],
+  [
+   "Steam engine",
+   "Thomas Newcomen installed a steam engine to pump water out of mines."
+  ],
+  [
+   "Inoculation",
+   "Smallpox inoculation reached England long before Jenner developed his vaccine."
+  ],
+  [
+   "Names of life",
+   "Carl Linnaeus published the first Systema Naturae. His work later established two-part scientific names."
+  ],
+  [
+   "Pompeii",
+   "Excavations began at the city buried by Vesuvius, bringing ancient streets back into view."
+  ],
+  [
+   "Encyclopedia",
+   "Diderot and d’Alembert published the first volume of their Encyclopédie, collecting knowledge for a broad readership."
+  ],
+  [
+   "Kite",
+   "Benjamin Franklin linked lightning to electricity and promoted the lightning rod."
+  ],
+  [
+   "Spinning jenny",
+   "The spinning jenny let one worker spin many threads at once."
+  ],
+  [
+   "Pacific",
+   "James Cook set out on the first of his voyages to chart the Pacific."
+  ],
+  [
+   "Watt’s engine",
+   "James Watt patented a separate condenser that made steam engines more efficient for industry."
+  ],
+  [
+   "Assembly",
+   "Thirteen colonies adopted the Declaration of Independence, founding the United States."
+  ],
+  [
+   "Uranus",
+   "William Herschel discovered a planet beyond the known limits of the solar system."
+  ],
+  [
+   "Balloon",
+   "The Montgolfier brothers’ hot-air balloon carried people aloft for the first time."
+  ],
+  [
+   "Treaty of Paris",
+   "The peace treaty recognized US independence and ended the war."
+  ],
+  [
+   "Revolution",
+   "Parisians stormed the Bastille on July 14, a turning point in the French Revolution."
+  ],
+  [
+   "Meter",
+   "France adopted the metric system, giving traders a common measure of length."
+  ],
+  [
+   "Vaccine",
+   "Edward Jenner demonstrated that inoculation with cowpox could protect against smallpox."
+  ],
+  [
+   "Haiti",
+   "Formerly enslaved people declared independence in Haiti after a successful revolt."
+  ],
+  [
+   "Napoleon",
+   "Napoleon became emperor of the French. The event marks the start of his empire."
+  ],
+  [
+   "Slave trade",
+   "Britain banned the slave trade aboard British ships."
+  ],
+  [
+   "Latin America",
+   "Independence movements spread across Spain’s American colonies, redrawing the map by 1825."
+  ],
+  [
+   "Congress of Vienna",
+   "After Napoleon’s defeat, European powers redrew borders and agreed on a new order."
+  ],
+  [
+   "Rosetta Stone",
+   "Jean-François Champollion deciphered Egyptian hieroglyphs using a stone inscribed in three scripts."
+  ],
+  [
+   "Railway",
+   "The Stockton and Darlington Railway opened to carry passengers and goods."
+  ],
+  [
+   "Abolition",
+   "Britain passed the Slavery Abolition Act covering much of its empire."
+  ],
+  [
+   "Photography",
+   "Louis Daguerre revealed how to preserve a photograph on a metal plate."
+  ],
+  [
+   "Telegraph",
+   "Samuel Morse sent a message by wire from Washington to Baltimore. News could now travel almost instantly."
+  ],
+  [
+   "Neptune",
+   "Astronomers predicted a planet’s position mathematically before observing it through a telescope."
+  ],
+  [
+   "Springtime of the Peoples",
+   "Revolutions swept Europe as people demanded constitutions and national self-determination."
+  ],
+  [
+   "Crystal Palace",
+   "London opened the Great Exhibition in a vast glass hall showcasing the machine age."
+  ],
+  [
+   "Japan",
+   "The Convention of Kanagawa opened Japanese ports to American ships after centuries of restrictions."
+  ],
+  [
+   "Hospital",
+   "Florence Nightingale reorganized care in a military hospital, helping shape modern nursing."
+  ],
+  [
+   "Darwin",
+   "On the Origin of Species appeared, arguing that living things share common ancestors."
+  ],
+  [
+   "Italy",
+   "Several Italian states came together as the Kingdom of Italy."
+  ],
+  [
+   "Pasteur",
+   "Louis Pasteur demonstrated how heating wine could prevent microbial spoilage. The method was later used for milk."
+  ],
+  [
+   "End of slavery",
+   "The United States abolished slavery after the Civil War."
+  ],
+  [
+   "Meiji",
+   "The Meiji Restoration launched sweeping changes in Japanese government, education and industry."
+  ],
+  [
+   "Suez",
+   "A canal linked the Mediterranean and Red seas, shortening the route from Europe to Asia."
+  ],
+  [
+   "Mendeleev",
+   "Dmitri Mendeleev arranged the chemical elements in a periodic table, leaving gaps for undiscovered ones."
+  ],
+  [
+   "Germany",
+   "The German states united in one empire."
+  ],
+  [
+   "Telephone",
+   "Alexander Graham Bell transmitted speech over a wire."
+  ],
+  [
+   "Electric light",
+   "A practical incandescent bulb marked a turning point in electric lighting."
+  ],
+  [
+   "Partition of Africa",
+   "European powers met in Berlin to set rules for claiming African territories without consulting their inhabitants."
+  ],
+  [
+   "Eiffel Tower",
+   "Paris built an iron tower for the World’s Fair. It became a symbol of the machine age."
+  ],
+  [
+   "Women vote",
+   "New Zealand became the first self-governing country to give women the parliamentary vote."
+  ],
+  [
+   "Cinema",
+   "The Lumière brothers held a public screening of moving pictures."
+  ],
+  [
+   "X-rays",
+   "Wilhelm Röntgen revealed bones beneath the skin, giving doctors a new way to see inside the body."
+  ],
+  [
+   "Olympics",
+   "Athens hosted the first modern Olympic Games."
+  ],
+  [
+   "Radium",
+   "Marie and Pierre Curie discovered radium while studying radioactivity."
+  ],
+  [
+   "Radio",
+   "Guglielmo Marconi reported receiving a wireless signal across the Atlantic."
+  ],
+  [
+   "First flight",
+   "The Wright brothers achieved sustained, controlled powered flight."
+  ],
+  [
+   "Miracle year",
+   "Albert Einstein published papers on light, atoms and the relationship between space and time."
+  ],
+  [
+   "Automobile",
+   "Ford introduced the Model T, putting cars within reach of many more families."
+  ],
+  [
+   "South Pole",
+   "Roald Amundsen led the first expedition to reach the South Pole."
+  ],
+  [
+   "Panama",
+   "On August 15 the Ancon crossed the Panama Canal. Ships could avoid sailing around South America."
+  ],
+  [
+   "World War I",
+   "The assassination in Sarajevo triggered a war that drew in dozens of countries. Four empires collapsed in its wake."
+  ],
+  [
+   "Russian revolutions",
+   "Russia’s monarchy fell in February and the Bolsheviks seized power in October, paving the way for the Soviet Union."
+  ],
+  [
+   "British suffrage",
+   "Britain granted the vote to women aged 30 and over who met certain conditions."
+  ],
+  [
+   "League of Nations",
+   "The Covenant of the League of Nations was adopted to resolve disputes and prevent another world war."
+  ],
+  [
+   "US suffrage",
+   "The Nineteenth Amendment barred the denial of voting rights on grounds of sex in the United States."
+  ],
+  [
+   "Tutankhamun",
+   "In November, Howard Carter discovered the pharaoh’s nearly intact tomb, revealing ancient Egyptian life."
+  ],
+  [
+   "Insulin",
+   "A teenager with diabetes received the first successful insulin treatment, a breakthrough for patients."
+  ],
+  [
+   "USSR",
+   "On December 30 four republics united to form the Soviet Union."
+  ],
+  [
+   "Atlantic flight",
+   "Charles Lindbergh flew the Spirit of St. Louis nonstop from New York to Paris on May 20–21."
+  ],
+  [
+   "Penicillin",
+   "Alexander Fleming noticed that a mold inhibited bacteria. This led to penicillin."
+  ],
+  [
+   "Galaxies",
+   "Edwin Hubble linked the distances of galaxies to their recession speeds, evidence for an expanding universe."
+  ],
+  [
+   "Great Depression",
+   "The US stock market crashed and a global economic crisis cost millions their jobs."
+  ],
+  [
+   "Pluto",
+   "Clyde Tombaugh discovered Pluto. Astronomers later reclassified it as a dwarf planet."
+  ],
+  [
+   "Dictatorship",
+   "Adolf Hitler became Germany’s chancellor. Dictatorship and a world war followed."
+  ],
+  [
+   "Television",
+   "The BBC launched a regular high-definition television service in London."
+  ],
+  [
+   "Nuclear fission",
+   "Experiments by Otto Hahn and Fritz Strassmann led Lise Meitner and Otto Frisch to explain how uranium nuclei split."
+  ],
+  [
+   "World War II",
+   "On September 1 Germany invaded Poland, starting World War II in Europe."
+  ],
+  [
+   "Pearl Harbor",
+   "Japan attacked the US base in Hawaii on December 7. The United States entered the war."
+  ],
+  [
+   "Holocaust",
+   "Nazi officials met at Wannsee to coordinate the genocide of Europe’s Jews. The Holocaust claimed about six million Jewish lives."
+  ],
+  [
+   "Stalingrad",
+   "The last encircled German forces surrendered to the Red Army on February 2, marking a turning point on the Eastern Front."
+  ],
+  [
+   "United Nations",
+   "The UN Charter was signed on June 26 and entered into force on October 24."
+  ],
+  [
+   "Hiroshima and Nagasaki",
+   "The United States dropped atomic bombs on two Japanese cities in August. Japan surrendered soon afterward."
+  ],
+  [
+   "Transistor",
+   "Scientists at Bell Labs demonstrated a tiny electronic switch that would transform computers and phones."
+  ],
+  [
+   "India",
+   "British India gained independence and was partitioned into India and Pakistan."
+  ],
+  [
+   "Human rights",
+   "The UN adopted the Universal Declaration of Human Rights on December 10."
+  ],
+  [
+   "WHO",
+   "The World Health Organization began work on April 7 to coordinate international efforts against disease."
+  ],
+  [
+   "China",
+   "Mao Zedong proclaimed the People’s Republic of China in Tiananmen Square on October 1."
+  ],
+  [
+   "NATO",
+   "Western states signed a treaty on April 4 pledging collective defense against an attack on any member."
+  ],
+  [
+   "Korea",
+   "The Korean War began. The peninsula remained divided after the armistice, with no peace treaty."
+  ],
+  [
+   "DNA",
+   "Watson and Crick described the DNA double helix, drawing on crucial X-ray work by Rosalind Franklin and colleagues."
+  ],
+  [
+   "Everest",
+   "Edmund Hillary and Tenzing Norgay made the first confirmed ascent of Earth’s highest peak on May 29."
+  ],
+  [
+   "Polio",
+   "Jonas Salk’s polio vaccine was declared effective. Mass vaccination of children began."
+  ],
+  [
+   "Treaty of Rome",
+   "Six European countries signed the treaty creating a common market, a foundation of the EU."
+  ],
+  [
+   "Sputnik 1",
+   "On October 4 the USSR launched the first artificial satellite, opening the space age."
+  ],
+  [
+   "Laser",
+   "Theodore Maiman operated the first working laser on May 16. It later found uses in medicine, industry and communications."
+  ],
+  [
+   "Year of Africa",
+   "Seventeen African countries gained independence as colonial empires rapidly dissolved."
+  ],
+  [
+   "First human in space",
+   "Yuri Gagarin orbited Earth aboard Vostok 1 in 108 minutes on April 12."
+  ],
+  [
+   "Berlin Wall",
+   "Construction began on August 13, dividing families in Berlin for decades."
+  ],
+  [
+   "Cuban Missile Crisis",
+   "The US and USSR came close to nuclear war over Cuba. Negotiations ended the October crisis."
+  ],
+  [
+   "Civil rights",
+   "The US Civil Rights Act outlawed racial discrimination in public accommodations and employment and helped desegregate schools."
+  ],
+  [
+   "Heart transplant",
+   "Christiaan Barnard performed the first human-to-human heart transplant in Cape Town on December 3."
+  ],
+  [
+   "Moon landing",
+   "On July 20 Neil Armstrong became the first person to walk on the Moon. Buzz Aldrin joined him on Apollo 11."
+  ],
+  [
+   "ARPANET",
+   "On October 29 two California computers exchanged the first ARPANET message, a milestone for the internet."
+  ],
+  [
+   "Wheat",
+   "Norman Borlaug received the Nobel Peace Prize for work on wheat varieties that helped feed millions."
+  ],
+  [
+   "Email",
+   "Ray Tomlinson sent network email and chose the @ sign to separate user and host."
+  ],
+  [
+   "Voyager",
+   "The two Voyager probes left for the outer planets, carrying golden records of sounds from Earth."
+  ],
+  [
+   "IVF",
+   "Louise Brown, the first baby conceived through in vitro fertilization, was born on July 25."
+  ],
+  [
+   "Chinese reforms",
+   "Deng Xiaoping launched market reforms that transformed China’s economy."
+  ],
+  [
+   "Smallpox",
+   "The WHO declared smallpox eradicated, the first human disease eliminated worldwide."
+  ],
+  [
+   "Personal computer",
+   "On August 12 IBM introduced the PC, setting a standard for desktop computers."
+  ],
+  [
+   "Mobile phone",
+   "Motorola’s DynaTAC became the first commercially available handheld cellular phone."
+  ],
+  [
+   "Chernobyl",
+   "On April 26 a reactor exploded at Chernobyl. A radioactive cloud crossed Europe."
+  ],
+  [
+   "Ozone",
+   "The Montreal Protocol was signed on September 16 to phase out ozone-depleting substances."
+  ],
+  [
+   "World Wide Web",
+   "Tim Berners-Lee proposed linking documents with hypertext, laying the foundations of the Web."
+  ],
+  [
+   "Fall of the Wall",
+   "On November 9 Berliners crossed the border and began dismantling the wall."
+  ],
+  [
+   "Mandela",
+   "Nelson Mandela walked free on February 11 after 27 years in prison. He later became South Africa’s president."
+  ],
+  [
+   "Hubble",
+   "The Hubble Space Telescope launched on April 24 to observe distant galaxies above Earth’s atmosphere."
+  ],
+  [
+   "Soviet dissolution",
+   "On December 26 the Soviet Union formally ceased to exist. Independent states took its place."
+  ],
+  [
+   "Linux",
+   "Linus Torvalds released the source code for a kernel now found in phones and servers."
+  ],
+  [
+   "Channel Tunnel",
+   "The Channel Tunnel opened on May 6, connecting Britain and France by rail beneath the sea."
+  ],
+  [
+   "Dolly",
+   "Scientists cloned Dolly the sheep from an adult cell. The news came the following year."
+  ],
+  [
+   "Space station",
+   "Zarya, the first module of the International Space Station, launched on November 20."
+  ],
+  [
+   "Wikipedia",
+   "The free encyclopedia written by its readers opened on January 15."
+  ],
+  [
+   "September 11",
+   "Hijacked planes struck New York and the Pentagon, changing aviation and world politics."
+  ],
+  [
+   "Euro",
+   "On January 1 twelve countries introduced euro notes and coins."
+  ],
+  [
+   "Human genome",
+   "Scientists announced completion of the Human Genome Project, mapping almost all human DNA."
+  ],
+  [
+   "iPhone",
+   "On June 29 Apple released the first iPhone, popularizing touchscreen smartphones."
+  ],
+  [
+   "Collider",
+   "The Large Hadron Collider started up near Geneva. Scientists later discovered the Higgs boson there."
+  ],
+  [
+   "Gene editing",
+   "Jennifer Doudna and Emmanuelle Charpentier described a CRISPR gene-editing method, later earning a Nobel Prize."
+  ],
+  [
+   "Comet landing",
+   "On November 12 Philae made the first soft landing on a comet, 67P."
+  ],
+  [
+   "Pluto up close",
+   "New Horizons made the first close flyby of Pluto on July 14."
+  ],
+  [
+   "Gravitational waves",
+   "On September 14 LIGO detected ripples in spacetime from two merging black holes. The discovery was announced the next year."
+  ],
+  [
+   "Paris Agreement",
+   "On December 12 nations agreed to work together to limit global warming."
+  ],
+  [
+   "Black hole",
+   "On April 10 a global network of telescopes revealed the first image of a black hole’s shadow in galaxy M87."
+  ],
+  [
+   "Pandemic",
+   "On March 11 the WHO characterized COVID-19 as a pandemic."
+  ],
+  [
+   "Vaccines",
+   "The first mRNA vaccines against COVID-19 won authorization in December, less than a year into the outbreak."
+  ],
+  [
+   "James Webb",
+   "The James Webb Space Telescope launched folded up on December 25. Its golden mirror later unfolded to observe early galaxies."
+  ],
+  [
+   "ChatGPT",
+   "ChatGPT opened to the public on November 30, bringing conversational AI to a mass audience."
+  ],
+  [
+   "Orion",
+   "On November 16 Artemis I launched an uncrewed Orion spacecraft on a round trip around the Moon."
+  ]
+ ],
+ "numbers": [
+  [
+   "1 cm = ? mm",
+   "How many millimeters are in one centimeter?",
+   [
+    "10 mm",
+    "100 mm",
+    "0.1 mm",
+    "5 mm"
+   ],
+   "5 cm = 50 mm",
+   "Divide the length in millimeters by the number of centimeters.",
+   "50 ÷ 5 = 10 mm"
+  ],
+  [
+   "2 m 35 cm",
+   "A ribbon measures 2 m 35 cm. How long is it in centimeters?",
+   [
+    "235 cm",
+    "205 cm",
+    "55 cm",
+    "2 035 cm"
+   ],
+   "L (cm) = a (m) × 100 + b (cm)",
+   "Convert the meters first, then add the remaining centimeters.",
+   "2 × 100 + 35 = 235 cm"
+  ],
+  [
+   "1.5 L = ? mL",
+   "How many milliliters are in one and a half liters of juice?",
+   [
+    "1 500 mL",
+    "150 mL",
+    "15 000 mL",
+    "1 050 mL"
+   ],
+   "V (mL) = V (L) × 1 000",
+   "Multiply the number of liters by a thousand.",
+   "1.5 × 1 000 = 1 500 mL"
+  ],
+  [
+   "1 h 45 min",
+   "How many minutes does a film lasting an hour and three quarters run?",
+   [
+    "105 min",
+    "145 min",
+    "75 min",
+    "115 min"
+   ],
+   "t (min) = 60 × t (h)",
+   "Add a full hour to three quarters of an hour in minutes.",
+   "60 + 45 = 105 min"
+  ],
+  [
+   "¾ kg = ? g",
+   "A recipe calls for ¾ kg of flour. How many grams do you need?",
+   [
+    "750 g",
+    "250 g",
+    "340 g",
+    "700 g"
+   ],
+   "m × a/b = (m ÷ b) × a",
+   "Divide a thousand grams into four equal parts and take three.",
+   "1 000 ÷ 4 × 3 = 750 g"
+  ],
+  [
+   "¼ × 28",
+   "A quarter of 28 students rode bikes to school. How many is that?",
+   [
+    "7",
+    "4",
+    "14",
+    "8"
+   ],
+   "n × a/b",
+   "Divide the total into four equal groups.",
+   "28 ÷ 4 = 7"
+  ],
+  [
+   "10% × 350",
+   "A ₾350 backpack is 10% off. How much do you save?",
+   [
+    "35 ₾",
+    "315 ₾",
+    "3.5 ₾",
+    "30 ₾"
+   ],
+   "D = P × p / 100",
+   "Multiply the original price by the discount percentage and divide by 100.",
+   "350 × 10 / 100 = 35 ₾"
+  ],
+  [
+   "18 − 2 × 5",
+   "What do you get using the correct order of operations?",
+   [
+    "8",
+    "80",
+    "16",
+    "10"
+   ],
+   "a − b × c = a − (b × c)",
+   "Multiply before you subtract.",
+   "18 − 10 = 8"
+  ],
+  [
+   "6, 8, 10",
+   "You walked 6, 8 and 10 km over three days. What was your daily average?",
+   [
+    "8 km",
+    "24 km",
+    "6 km",
+    "9 km"
+   ],
+   "x̄ = Σx / n",
+   "Add the distances and divide by the number of days.",
+   "(6 + 8 + 10) / 3 = 8 km"
+  ],
+  [
+   "x + 17 = 41",
+   "What number does x stand for?",
+   [
+    "24",
+    "58",
+    "34",
+    "26"
+   ],
+   "x + a = b  →  x = b − a",
+   "Subtract the same constant from both sides.",
+   "41 − 17 = 24"
+  ],
+  [
+   "a = 6 cm",
+   "What is the perimeter of a square with sides of 6 cm?",
+   [
+    "24 cm",
+    "36 cm",
+    "12 cm",
+    "18 cm"
+   ],
+   "P = 4 × a",
+   "Add the lengths of all four equal sides.",
+   "4 × 6 = 24 cm"
+  ],
+  [
+   "5 m × 4 m",
+   "A rectangular room is 5 m long and 4 m wide. What is the floor area?",
+   [
+    "20 m²",
+    "18 m²",
+    "9 m²",
+    "25 m²"
+   ],
+   "S = a × b",
+   "Multiply length by width.",
+   "5 × 4 = 20 m²"
+  ],
+  [
+   "r = 7 cm",
+   "A round lid has a radius of 7 cm. What is its diameter?",
+   [
+    "14 cm",
+    "3.5 cm",
+    "7 cm",
+    "21 cm"
+   ],
+   "D = 2 × r",
+   "A diameter runs through the center and spans two radii.",
+   "2 × 7 = 14 cm"
+  ],
+  [
+   "∠A + ∠B + ∠C",
+   "What do the interior angles of a triangle in a plane add up to?",
+   [
+    "180°",
+    "90°",
+    "270°",
+    "360°"
+   ],
+   "∠A + ∠B + ∠C = 360° / 2",
+   "A diagonal splits a rectangle into two equal triangles.",
+   "360° ÷ 2 = 180°"
+  ],
+  [
+   "a × a × a",
+   "How many square faces does a cube have?",
+   [
+    "6",
+    "8",
+    "12",
+    "4"
+   ],
+   "□ ↔ □",
+   "Think of a box. Count the opposite pairs, including the top and bottom.",
+   "2 + 2 + 2 = 6"
+  ],
+  [
+   "m = 1 kg",
+   "What volume does 1 kg of water occupy at a density of 1 kg/L?",
+   [
+    "1 L",
+    "0.1 L",
+    "10 L",
+    "0.5 L"
+   ],
+   "V = m / ρ",
+   "Divide mass by density.",
+   "1 kg ÷ 1 kg/L = 1 L"
+  ],
+  [
+   "60 km/h · 2 h",
+   "A car travels at a constant 60 km/h for two hours. How far does it go?",
+   [
+    "120 km",
+    "30 km",
+    "62 km",
+    "180 km"
+   ],
+   "s = v × t",
+   "Multiply speed by travel time.",
+   "60 × 2 = 120 km"
+  ],
+  [
+   "−3 °C + 8 °C",
+   "It was −3 °C this morning. It warmed up by 8 degrees. What is the temperature now?",
+   [
+    "5 °C",
+    "11 °C",
+    "−5 °C",
+    "−11 °C"
+   ],
+   "T₂ = T₁ + ΔT",
+   "Start below zero and move up by the temperature change.",
+   "−3 + 8 = 5 °C"
+  ],
+  [
+   "🌍 · 24 h",
+   "Which motion of Earth causes day and night?",
+   [
+    "Axial rotation",
+    "Orbiting the Sun",
+    "Orbiting the Moon",
+    "Changing orbit"
+   ],
+   "☀ → 🌍",
+   "Imagine a lamp lighting half a globe. How could one spot move into light and back into shadow each day?",
+   "Earth spins on its axis. A place faces the Sun by day and turns away at night."
+  ],
+  [
+   "12 km / 3 h",
+   "A hiker covers 12 km in 3 hours. What is the average speed?",
+   [
+    "4 km/h",
+    "36 km/h",
+    "9 km/h",
+    "6 km/h"
+   ],
+   "v = s / t",
+   "Divide distance by total time.",
+   "12 ÷ 3 = 4 km/h"
+  ],
+  [
+   "1″ = ? cm",
+   "Exactly how many centimeters are in an inch?",
+   [
+    "2.54 cm",
+    "2.45 cm",
+    "25.4 cm",
+    "0.254 cm"
+   ],
+   "L (cm) = L (mm) / 10",
+   "An inch is 25.4 mm. Convert millimeters to centimeters.",
+   "25.4 ÷ 10 = 2.54 cm"
+  ],
+  [
+   "1 m ≈ ? ft",
+   "How many international feet are in one meter, to two decimal places?",
+   [
+    "3.28",
+    "0.30",
+    "2.54",
+    "3.05"
+   ],
+   "L (ft) = L (m) / 0.3048",
+   "Divide the length in meters by the length of a foot in meters.",
+   "1 ÷ 0.3048 ≈ 3.28 ft"
+  ],
+  [
+   "1 km ≈ ? mi",
+   "How many statute miles are in a kilometer, to two decimal places?",
+   [
+    "0.62",
+    "1.61",
+    "0.54",
+    "1.85"
+   ],
+   "L (mi) = L (km) / 1.609344",
+   "Divide the distance by the number of kilometers per mile.",
+   "1 ÷ 1.609344 ≈ 0.62 mi"
+  ],
+  [
+   "1 m³ = ? L",
+   "How many liters of water fit in a cubic tank measuring 1 m on each inside edge?",
+   [
+    "1 000 L",
+    "100 L",
+    "10 L",
+    "10 000 L"
+   ],
+   "V = a³",
+   "Use decimeters for the edge. Each cubic decimeter holds one liter.",
+   "10³ dm³ = 1 000 L"
+  ],
+  [
+   "1 ha = ? m²",
+   "How many square meters are in a hectare?",
+   [
+    "10 000 m²",
+    "100 m²",
+    "1 000 m²",
+    "100 000 m²"
+   ],
+   "S = a²",
+   "Picture a square field with sides of 100 m.",
+   "100 × 100 = 10 000 m²"
+  ],
+  [
+   "120 ₾ · −25%",
+   "A jacket costs ₾120. How much will you pay after a 25% discount?",
+   [
+    "90 ₾",
+    "30 ₾",
+    "95 ₾",
+    "100 ₾"
+   ],
+   "P₂ = P₁ × (1 − p / 100)",
+   "Multiply the price by the fraction left after the discount.",
+   "120 × 0.75 = 90 ₾"
+  ],
+  [
+   "3x − 7 = 14",
+   "Solve for x.",
+   [
+    "7",
+    "3",
+    "21",
+    "9"
+   ],
+   "ax − b = c  →  x = (c + b) / a",
+   "Add the constant to both sides, then divide by the coefficient of x.",
+   "(14 + 7) ÷ 3 = 7"
+  ],
+  [
+   "2 : 3",
+   "Nuts and raisins are mixed in a 2 to 3 ratio by weight. How many grams of nuts are in 500 g?",
+   [
+    "200 g",
+    "300 g",
+    "250 g",
+    "100 g"
+   ],
+   "m₁ = m × a / (a + b)",
+   "Divide the mass by the total number of parts, then take the nut portion.",
+   "500 × 2 / (2 + 3) = 200 g"
+  ],
+  [
+   "2, 6, 18, 54, …",
+   "Each term is multiplied by the same factor. What comes next?",
+   [
+    "162",
+    "108",
+    "72",
+    "216"
+   ],
+   "aₙ₊₁ = aₙ × q",
+   "Divide a term by the one before it. Multiply the last term by that ratio.",
+   "54 × (6 ÷ 2) = 162"
+  ],
+  [
+   "√144",
+   "What is the principal square root of 144?",
+   [
+    "12",
+    "−12",
+    "14",
+    "72"
+   ],
+   "√a = x ⇔ x² = a, x ≥ 0",
+   "Find a nonnegative number whose square is 144.",
+   "12² = 144 → √144 = 12"
+  ],
+  [
+   "3 m · 4 m",
+   "A right triangle has legs of 3 m and 4 m. How long is its hypotenuse?",
+   [
+    "5 m",
+    "7 m",
+    "6 m",
+    "25 m"
+   ],
+   "c = √(a² + b²)",
+   "Add the squares of the legs, then take the square root.",
+   "√(3² + 4²) = √25 = 5 m"
+  ],
+  [
+   "π ≈ ?",
+   "What is π rounded to two decimal places?",
+   [
+    "3.14",
+    "3.41",
+    "3.15",
+    "2.72"
+   ],
+   "π = L / D",
+   "Divide a circle’s circumference by its diameter. Try 22 divided by 7 as an approximation.",
+   "π = 3.14159… ≈ 3.14"
+  ],
+  [
+   "b = 8, h = 5",
+   "A triangle has an 8 cm base and a 5 cm height. What is its area?",
+   [
+    "20 cm²",
+    "40 cm²",
+    "13 cm²",
+    "26 cm²"
+   ],
+   "S = b × h / 2",
+   "Multiply the base by the perpendicular height and halve the result.",
+   "8 × 5 / 2 = 20 cm²"
+  ],
+  [
+   "a = 3 cm",
+   "What is the volume of a cube with 3 cm edges?",
+   [
+    "27 cm³",
+    "9 cm³",
+    "18 cm³",
+    "54 cm³"
+   ],
+   "V = a³",
+   "Multiply the edge length by itself three times in total.",
+   "3³ = 27 cm³"
+  ],
+  [
+   "1 : 50 000",
+   "A trail measures 4 cm on a map at a scale of 1 to 50,000. How long is the trail?",
+   [
+    "2 km",
+    "20 km",
+    "200 m",
+    "500 m"
+   ],
+   "L = l × n",
+   "Multiply by the scale factor, then convert centimeters to kilometers.",
+   "4 × 50 000 = 200 000 cm = 2 km"
+  ],
+  [
+   "ρ = 0.8 kg/L",
+   "What volume does 1 kg of oil occupy at a density of 0.8 kg/L?",
+   [
+    "1.25 L",
+    "0.8 L",
+    "1 L",
+    "1.8 L"
+   ],
+   "V = m / ρ",
+   "Divide the mass in kilograms by the density in kilograms per liter.",
+   "1 ÷ 0.8 = 1.25 L"
+  ],
+  [
+   "g ≈ ?",
+   "What is the approximate acceleration of free fall near Earth’s surface?",
+   [
+    "9.8 m/s²",
+    "1.6 m/s²",
+    "98 m/s²",
+    "3.6 m/s²"
+   ],
+   "g = 2h / t²",
+   "An object dropped from rest falls about 4.9 m in its first second. Ignore air resistance.",
+   "h ≈ 4.9 m, t = 1 s → 2 × 4.9 / 1² = 9.8 m/s²"
+  ],
+  [
+   "m = 5 kg",
+   "What gravitational force acts on a 5 kg backpack if g = 9.8 m/s²?",
+   [
+    "49 N",
+    "5 N",
+    "14.8 N",
+    "0.51 N"
+   ],
+   "F = m × g",
+   "Multiply the mass by gravitational acceleration.",
+   "5 × 9.8 = 49 N"
+  ],
+  [
+   "72 km/h",
+   "What is 72 km/h in meters per second?",
+   [
+    "20 m/s",
+    "26 m/s",
+    "7.2 m/s",
+    "36 m/s"
+   ],
+   "v (m/s) = v (km/h) / 3.6",
+   "Convert kilometers to meters and hours to seconds, or divide by 3.6.",
+   "72 ÷ 3.6 = 20 m/s"
+  ],
+  [
+   "U = 12 V",
+   "A 4 Ω resistor has 12 V across it. What current flows through it?",
+   [
+    "3 A",
+    "48 A",
+    "8 A",
+    "0.33 A"
+   ],
+   "I = U / R",
+   "Use Ohm’s law. Divide voltage by resistance.",
+   "12 ÷ 4 = 3 A"
+  ],
+  [
+   "55″ ≈ ? cm",
+   "A TV measures 55 inches diagonally. How many centimeters is that, to one decimal place?",
+   [
+    "139.7 cm",
+    "125.4 cm",
+    "135.5 cm",
+    "152.4 cm"
+   ],
+   "L (cm) = L (in) × 2.54",
+   "Multiply the diagonal in inches by the centimeters per inch.",
+   "55 × 2.54 = 139.7 cm"
+  ],
+  [
+   "90 km/h ≈ ? mph",
+   "A speedometer reads 90 km/h. What is this in miles per hour to the nearest whole number?",
+   [
+    "56",
+    "145",
+    "48",
+    "62"
+   ],
+   "v (mph) = v (km/h) / 1.609344",
+   "Divide by the number of kilometers per mile.",
+   "90 ÷ 1.609344 ≈ 56 mph"
+  ],
+  [
+   "68 °F = ? °C",
+   "What is 68 °F in degrees Celsius?",
+   [
+    "20 °C",
+    "36 °C",
+    "25 °C",
+    "17 °C"
+   ],
+   "°C = (°F − 32) × 5 / 9",
+   "Subtract the offset first, then multiply by five ninths.",
+   "(68 − 32) × 5 / 9 = 20 °C"
+  ],
+  [
+   "0.75 g/cm³",
+   "Convert a density of 0.75 g/cm³ to kilograms per cubic meter.",
+   [
+    "750 kg/m³",
+    "75 kg/m³",
+    "7 500 kg/m³",
+    "0.75 kg/m³"
+   ],
+   "ρ (kg/m³) = ρ (g/cm³) × 1 000",
+   "A cubic meter contains a million cubic centimeters. A kilogram contains a thousand grams.",
+   "0.75 × 1 000 = 750 kg/m³"
+  ],
+  [
+   "1 ms = ? μs",
+   "How many microseconds are in a millisecond?",
+   [
+    "1 000",
+    "100",
+    "1 000 000",
+    "0.001"
+   ],
+   "1 ms = 10⁻³ s, 1 μs = 10⁻⁶ s",
+   "Express both units in seconds and divide the first by the second.",
+   "10⁻³ ÷ 10⁻⁶ = 1 000"
+  ],
+  [
+   "x² − 5x + 6 = 0",
+   "What is the larger root of this equation?",
+   [
+    "3",
+    "2",
+    "5",
+    "6"
+   ],
+   "x² − (a + b)x + ab = 0",
+   "Find two numbers whose sum is 5 and whose product is 6.",
+   "(x − 2)(x − 3) = 0 → max(2, 3) = 3"
+  ],
+  [
+   "+20% → −20%",
+   "A price rises by 20%, then drops by 20%. How does it compare with the original price?",
+   [
+    "−4%",
+    "0%",
+    "+4%",
+    "−8%"
+   ],
+   "P₂ = P₁ × (1 + p/100) × (1 − p/100)",
+   "Apply each percentage to the price at that step. Try starting at 100.",
+   "1.2 × 0.8 − 1 = −0.04 = −4%"
+  ],
+  [
+   "log₂ 32",
+   "What is the base-2 logarithm of 32?",
+   [
+    "5",
+    "4",
+    "6",
+    "16"
+   ],
+   "logₐ b = x ⇔ aˣ = b",
+   "Find the exponent that turns 2 into 32.",
+   "2⁵ = 32 → log₂ 32 = 5"
+  ],
+  [
+   "2 × 🪙",
+   "Two fair coins are flipped independently. What is the probability of exactly one head?",
+   [
+    "1/2",
+    "1/4",
+    "3/4",
+    "1/3"
+   ],
+   "P = n / N",
+   "List all ordered outcomes and count those with one head.",
+   "2 / 4 = 1/2"
+  ],
+  [
+   "y = 2x − 3",
+   "At what value of x does this line cross the x-axis?",
+   [
+    "1.5",
+    "−3",
+    "3",
+    "−1.5"
+   ],
+   "y = kx + b, y = 0 → x = −b/k",
+   "Set y to zero and solve for x.",
+   "2x − 3 = 0 → x = 3/2 = 1.5"
+  ],
+  [
+   "D = 10 cm",
+   "A wheel 10 cm across rolls without slipping. How far does it travel in one turn? Use π ≈ 3.14.",
+   [
+    "31.4 cm",
+    "62.8 cm",
+    "78.5 cm",
+    "15.7 cm"
+   ],
+   "L = π × D",
+   "One turn covers the circumference.",
+   "3.14 × 10 = 31.4 cm"
+  ],
+  [
+   "r = 4 m",
+   "What is the area of a circle of radius 4 m? Leave π in your answer.",
+   [
+    "16π m²",
+    "8π m²",
+    "4π m²",
+    "32π m²"
+   ],
+   "S = πr²",
+   "Square the radius and multiply by π.",
+   "π × 4² = 16π m²"
+  ],
+  [
+   "⬡ · n = 6",
+   "How many degrees are in one interior angle of a regular hexagon?",
+   [
+    "120°",
+    "60°",
+    "108°",
+    "135°"
+   ],
+   "α = (n − 2) × 180° / n",
+   "Split the polygon into triangles from one vertex and divide the angle sum equally.",
+   "(6 − 2) × 180° / 6 = 120°"
+  ],
+  [
+   "sin 30°",
+   "What is the sine of 30°?",
+   [
+    "1/2",
+    "√3 / 2",
+    "√2 / 2",
+    "1"
+   ],
+   "sin α = a / c",
+   "Bisect an equilateral triangle. Divide the side opposite 30° by the hypotenuse.",
+   "sin 30° = (a/2) / a = 1/2"
+  ],
+  [
+   "a = 2 cm",
+   "How much material covers all faces of a cube with 2 cm edges without overlap?",
+   [
+    "24 cm²",
+    "8 cm²",
+    "12 cm²",
+    "16 cm²"
+   ],
+   "S = 6a²",
+   "Find the area of one face and multiply by the number of faces.",
+   "6 × 2² = 24 cm²"
+  ],
+  [
+   "f = 5 Hz",
+   "A pendulum completes five swings per second. How long is one complete cycle?",
+   [
+    "0.2 s",
+    "5 s",
+    "0.5 s",
+    "2 s"
+   ],
+   "T = 1 / f",
+   "The period is the reciprocal of the frequency.",
+   "1 ÷ 5 = 0.2 s"
+  ],
+  [
+   "100 W · 3 h",
+   "A 100 W lamp runs for three hours. How much electricity does it use?",
+   [
+    "0.3 kW·h",
+    "3 kW·h",
+    "30 kW·h",
+    "0.03 kW·h"
+   ],
+   "E = P × t",
+   "Convert watts to kilowatts, then multiply by hours.",
+   "0.1 × 3 = 0.3 kW·h"
+  ],
+  [
+   "m = 2 kg, v = 3 m/s",
+   "What is the kinetic energy of a 2 kg cart moving at 3 m/s?",
+   [
+    "9 J",
+    "6 J",
+    "18 J",
+    "3 J"
+   ],
+   "Eₖ = m × v² / 2",
+   "Square the speed, multiply by mass and divide by two.",
+   "2 × 3² / 2 = 9 J"
+  ],
+  [
+   "h = 20 m",
+   "A stone falls from rest through 20 m. How long does it take at g = 10 m/s² without air resistance?",
+   [
+    "2 s",
+    "4 s",
+    "1 s",
+    "10 s"
+   ],
+   "t = √(2h / g)",
+   "Double the height, divide by g, then take the square root.",
+   "√(2 × 20 / 10) = 2 s"
+  ],
+  [
+   "ΔT = 10 °C",
+   "How much energy heats 1 kg of water by 10 °C without losses? Use c = 4,200 J/(kg·°C).",
+   [
+    "42 kJ",
+    "4.2 kJ",
+    "420 kJ",
+    "0.42 kJ"
+   ],
+   "Q = c × m × ΔT",
+   "Multiply specific heat capacity by mass and temperature change. Convert joules to kilojoules.",
+   "4 200 × 1 × 10 = 42 000 J = 42 kJ"
+  ],
+  [
+   "25 °C = ? K",
+   "What is a room temperature of 25 °C in kelvins?",
+   [
+    "298.15 K",
+    "248.15 K",
+    "273.15 K",
+    "300.15 K"
+   ],
+   "T (K) = t (°C) + 273.15",
+   "Add the offset between the temperature scales.",
+   "25 + 273.15 = 298.15 K"
+  ],
+  [
+   "1 kW·h = ? MJ",
+   "How many megajoules are in one kilowatt-hour?",
+   [
+    "3.6 MJ",
+    "0.36 MJ",
+    "36 MJ",
+    "1 MJ"
+   ],
+   "E = P × t",
+   "Multiply watts by seconds and divide the result in joules by a million.",
+   "1 000 W × 3 600 s = 3.6 MJ"
+  ],
+  [
+   "150° = ? rad",
+   "Express 150 degrees in radians.",
+   [
+    "5π / 6",
+    "3π / 4",
+    "2π / 3",
+    "π / 6"
+   ],
+   "α (rad) = α (°) × π / 180",
+   "Half a turn is π radians. Scale it by the fraction of a half turn.",
+   "150 × π / 180 = 5π / 6"
+  ],
+  [
+   "1 N/cm² = ? Pa",
+   "What pressure in pascals does a force of 1 N exert perpendicular to an area of 1 cm²?",
+   [
+    "10 000 Pa",
+    "100 Pa",
+    "1 000 Pa",
+    "0.01 Pa"
+   ],
+   "p = F / S",
+   "Convert square centimeters to square meters before dividing force by area.",
+   "1 N / 0.0001 m² = 10 000 Pa"
+  ],
+  [
+   "3.2 GHz",
+   "How many cycles per second does a 3.2 GHz processor run?",
+   [
+    "3 200 × 10⁶",
+    "320 × 10⁶",
+    "32 × 10⁶",
+    "3.2 × 10⁶"
+   ],
+   "1 GHz = 10⁹ Hz",
+   "A megahertz is a million cycles per second. Convert gigahertz to megahertz first.",
+   "3.2 × 10⁹ = 3 200 × 10⁶ Hz"
+  ],
+  [
+   "f(x) = x³",
+   "Find the derivative at x = 2.",
+   [
+    "12",
+    "8",
+    "6",
+    "4"
+   ],
+   "(xⁿ)′ = n × xⁿ⁻¹",
+   "Bring down the power, decrease it by one, then substitute x.",
+   "3 × 2² = 12"
+  ],
+  [
+   "∫₀² x dx",
+   "What is the area under y = x from 0 to 2?",
+   [
+    "2",
+    "1",
+    "4",
+    "8"
+   ],
+   "S = ½ × b × h",
+   "The graph and the axes of the interval form a right triangle.",
+   "2 × 2 / 2 = 2"
+  ],
+  [
+   "C(5, 2)",
+   "How many different pairs can you choose from five people if order does not matter?",
+   [
+    "10",
+    "20",
+    "25",
+    "5"
+   ],
+   "C(n, 2) = n × (n − 1) / 2",
+   "Count ordered selections and divide by two to remove duplicates.",
+   "5 × 4 / 2 = 10"
+  ],
+  [
+   "i² = −1",
+   "What is the sixth power of the imaginary unit i?",
+   [
+    "−1",
+    "1",
+    "i",
+    "−i"
+   ],
+   "i⁽²ⁿ⁾ = (i²)ⁿ",
+   "Group the factors into pairs and replace each pair by −1.",
+   "(i²)³ = (−1)³ = −1"
+  ],
+  [
+   "2, 3, 4, 5, 96",
+   "What is the median of this data set?",
+   [
+    "4",
+    "22",
+    "5",
+    "3"
+   ],
+   "k = (n + 1) / 2",
+   "Arrange the numbers in order and choose the middle value.",
+   "(5 + 1) / 2 = 3 → x₃ = 4"
+  ],
+  [
+   "r = 3 cm",
+   "What is the volume of a sphere of radius 3 cm?",
+   [
+    "36π cm³",
+    "27π cm³",
+    "12π cm³",
+    "9π cm³"
+   ],
+   "V = 4πr³ / 3",
+   "Cube the radius and multiply by four thirds of π.",
+   "4π × 3³ / 3 = 36π cm³"
+  ],
+  [
+   "r = 3, h = 4",
+   "Find the volume of a cone with base radius 3 cm and height 4 cm.",
+   [
+    "12π cm³",
+    "36π cm³",
+    "9π cm³",
+    "24π cm³"
+   ],
+   "V = πr²h / 3",
+   "Multiply the area of the base by the height and divide by three.",
+   "π × 3² × 4 / 3 = 12π cm³"
+  ],
+  [
+   "u = (3, 4)",
+   "What is the magnitude of the Cartesian vector (3, 4)?",
+   [
+    "5",
+    "7",
+    "25",
+    "√7"
+   ],
+   "‖u‖ = √(x² + y²)",
+   "Take the square root of the sum of the squared components.",
+   "√(3² + 4²) = 5"
+  ],
+  [
+   "r = 6, α = 60°",
+   "An arc has radius 6 cm and central angle 60°. What is its length?",
+   [
+    "2π cm",
+    "6π cm",
+    "π cm",
+    "3π cm"
+   ],
+   "L = 2πr × α / 360°",
+   "Multiply the circumference by the fraction of a full turn.",
+   "2π × 6 × 60 / 360 = 2π cm"
+  ],
+  [
+   "A(−2, 3), B(4, 7)",
+   "Where is the midpoint of segment AB?",
+   [
+    "(1, 5)",
+    "(2, 4)",
+    "(3, 2)",
+    "(1, 4)"
+   ],
+   "M = ((x₁ + x₂)/2, (y₁ + y₂)/2)",
+   "Average the x-coordinates and the y-coordinates separately.",
+   "((−2 + 4)/2, (3 + 7)/2) = (1, 5)"
+  ],
+  [
+   "v = 340 m/s",
+   "A 170 Hz sound travels at 340 m/s. What is its wavelength?",
+   [
+    "2 m",
+    "0.5 m",
+    "170 m",
+    "20 m"
+   ],
+   "λ = v / f",
+   "Divide wave speed by frequency.",
+   "340 ÷ 170 = 2 m"
+  ],
+  [
+   "R₁ = R₂ = 6 Ω",
+   "What is the equivalent resistance of two 6 Ω resistors in parallel?",
+   [
+    "3 Ω",
+    "12 Ω",
+    "6 Ω",
+    "1.5 Ω"
+   ],
+   "R = R₁ × R₂ / (R₁ + R₂)",
+   "Divide the product of the two resistances by their sum.",
+   "6 × 6 / (6 + 6) = 3 Ω"
+  ],
+  [
+   "F = 40 N, s = 5 m",
+   "A sled is pulled 5 m by a force of 40 N at 60° to its motion. How much work does this force do?",
+   [
+    "100 J",
+    "200 J",
+    "20 J",
+    "400 J"
+   ],
+   "A = F × s × cos α",
+   "Multiply the force component along the motion by the distance.",
+   "40 × 5 × 0.5 = 100 J"
+  ],
+  [
+   "h = 3 m",
+   "How much higher is the pressure 3 m underwater than at the surface? Use ρ = 1,000 kg/m³ and g = 10 m/s².",
+   [
+    "30 kPa",
+    "3 kPa",
+    "300 kPa",
+    "130 kPa"
+   ],
+   "Δp = ρ × g × h",
+   "Multiply density by g and depth, then convert pascals to kilopascals.",
+   "1 000 × 10 × 3 = 30 000 Pa = 30 kPa"
+  ],
+  [
+   "r → 2r",
+   "What happens to the gravitational force between two point masses if their separation doubles?",
+   [
+    "F / 4",
+    "F / 2",
+    "4F",
+    "F"
+   ],
+   "F₂ / F₁ = (r₁ / r₂)²",
+   "Force varies inversely with the square of the distance.",
+   "F × (1/2)² = F / 4"
+  ],
+  [
+   "λ = 550 nm",
+   "Express a wavelength of 550 nanometers in meters.",
+   [
+    "5.5 × 10⁻⁷ m",
+    "5.5 × 10⁻⁹ m",
+    "5.5 × 10⁻⁵ m",
+    "5.5 × 10⁻⁶ m"
+   ],
+   "λ (m) = λ (nm) × 10⁻⁹",
+   "Multiply by the factor for the prefix nano and use scientific notation.",
+   "550 × 10⁻⁹ = 5.5 × 10⁻⁷ m"
+  ],
+  [
+   "2.4 L/min",
+   "What is a flow of 2.4 liters per minute in cubic meters per second?",
+   [
+    "4 × 10⁻⁵",
+    "4 × 10⁻³",
+    "1.44 × 10⁻¹",
+    "4 × 10⁻²"
+   ],
+   "Q (m³/s) = Q (L/min) / 1 000 / 60",
+   "Convert liters to cubic meters, then divide by the seconds per minute.",
+   "2.4 ÷ 1 000 ÷ 60 = 4 × 10⁻⁵ m³/s"
+  ],
+  [
+   "1 800 rpm",
+   "A shaft turns at 1,800 rpm. What is its angular speed in radians per second?",
+   [
+    "60π rad/s",
+    "30π rad/s",
+    "120π rad/s",
+    "1 800π rad/s"
+   ],
+   "ω = 2π × n / 60",
+   "Convert to turns per second and multiply by the radians per turn.",
+   "2π × 1 800 / 60 = 60π rad/s"
+  ],
+  [
+   "5 mA × 2 h",
+   "A current of 5 mA flows for two hours. How much charge passes through the conductor?",
+   [
+    "36 C",
+    "10 C",
+    "3.6 C",
+    "0.01 C"
+   ],
+   "Q = I × t",
+   "Multiply current in amperes by time in seconds.",
+   "0.005 × 7 200 = 36 C"
+  ],
+  [
+   "2.7 g/cm³",
+   "An aluminum sheet has area 2 m² and thickness 1 mm. What is its mass at 2.7 g/cm³?",
+   [
+    "5.4 kg",
+    "54 kg",
+    "0.54 kg",
+    "2.7 kg"
+   ],
+   "m = ρ × S × h",
+   "Use density in kg/m³ and thickness in meters. Multiply the density by the volume.",
+   "2 700 × 2 × 0.001 = 5.4 kg"
+  ],
+  [
+   "f(x) = exp(2x)",
+   "Find the derivative of exp(2x) at x = 0.",
+   [
+    "2",
+    "1",
+    "0",
+    "4"
+   ],
+   "(exp u)′ = exp(u) × u′",
+   "Multiply the exponential by the derivative of its exponent, then substitute x.",
+   "2 × exp(0) = 2"
+  ],
+  [
+   "∫₀¹ 3x² dx",
+   "Evaluate the definite integral of 3x² from 0 to 1.",
+   [
+    "1",
+    "3",
+    "1/3",
+    "1/2"
+   ],
+   "∫ₐᵇ f(x) dx = F(b) − F(a)",
+   "Find an antiderivative and subtract its lower endpoint value from its upper one.",
+   "1³ − 0³ = 1"
+  ],
+  [
+   "P = 0.2",
+   "Each of three independent trials has a 0.2 probability of success. What is the chance of at least one success?",
+   [
+    "48.8%",
+    "60%",
+    "51.2%",
+    "0.8%"
+   ],
+   "P = 1 − (1 − p)ⁿ",
+   "Subtract the probability of three failures from one.",
+   "1 − 0.8³ = 0.488 = 48.8%"
+  ],
+  [
+   "1 + ½ + ¼ + …",
+   "What is the sum of the infinite geometric series with first term 1 and common ratio ½?",
+   [
+    "2",
+    "1.5",
+    "4",
+    "∞"
+   ],
+   "S = a₁ / (1 − q)",
+   "For a ratio of magnitude below one, divide the first term by one minus the ratio.",
+   "1 / (1 − 1/2) = 2"
+  ],
+  [
+   "X = 1, 3, 5",
+   "A random variable takes values 1, 3 and 5 with equal probability. What is its variance?",
+   [
+    "8/3",
+    "4",
+    "2",
+    "8"
+   ],
+   "D(X) = Σ(xᵢ − x̄)² / n",
+   "Average the squared deviations from the mean.",
+   "[(1 − 3)² + 0² + (5 − 3)²] / 3 = 8/3"
+  ],
+  [
+   "u(1, 2), v(4, −2)",
+   "What is the angle between vectors (1, 2) and (4, −2)?",
+   [
+    "90°",
+    "45°",
+    "60°",
+    "180°"
+   ],
+   "u · v = x₁ × x₂ + y₁ × y₂",
+   "Compute the dot product and relate it to the cosine of the angle.",
+   "1 × 4 + 2 × (−2) = 0 → 90°"
+  ],
+  [
+   "a = 5, b = 8",
+   "Two sides of a triangle measure 5 cm and 8 cm with a 30° angle between them. What is its area?",
+   [
+    "10 cm²",
+    "20 cm²",
+    "40 cm²",
+    "5 cm²"
+   ],
+   "S = a × b × sin α / 2",
+   "Multiply both lengths by the sine of the included angle and halve the result.",
+   "5 × 8 × 0.5 / 2 = 10 cm²"
+  ],
+  [
+   "V → 8V",
+   "A sphere’s volume increases eightfold. By what factor does its surface area grow?",
+   [
+    "×4",
+    "×8",
+    "×2",
+    "×16"
+   ],
+   "V₂ / V₁ = k³, S₂ / S₁ = k²",
+   "Take the cube root of the volume ratio, then square it.",
+   "∛8 = 2 → 2² = 4"
+  ],
+  [
+   "a = 5, b = 3",
+   "An ellipse has semiaxes of 5 cm and 3 cm. What is its area?",
+   [
+    "15π cm²",
+    "8π cm²",
+    "25π cm²",
+    "30π cm²"
+   ],
+   "S = π × a × b",
+   "Multiply the two semiaxes by π.",
+   "π × 5 × 3 = 15π cm²"
+  ],
+  [
+   "a = 4 cm",
+   "What is the length of the space diagonal of a cube with 4 cm edges?",
+   [
+    "4√3 cm",
+    "4√2 cm",
+    "8 cm",
+    "12 cm"
+   ],
+   "d = √(a² + a² + a²)",
+   "Apply the Pythagorean theorem across a face and then through the cube.",
+   "√(3 × 4²) = 4√3 cm"
+  ],
+  [
+   "R → 4R",
+   "A satellite’s circular orbital radius quadruples around the same planet. How does its period change?",
+   [
+    "8T",
+    "4T",
+    "2T",
+    "16T"
+   ],
+   "T₂ / T₁ = √((R₂ / R₁)³)",
+   "Kepler’s third law relates the square of the period to the cube of the radius.",
+   "T × √(4³) = 8T"
+  ],
+  [
+   "m → 4m",
+   "A mass on a spring quadruples. How does the period of small oscillations change at the same stiffness?",
+   [
+    "2T",
+    "T / 2",
+    "4T",
+    "T"
+   ],
+   "T = 2π√(m / k)",
+   "The period is proportional to the square root of the mass.",
+   "T × √4 = 2T"
+  ],
+  [
+   "V → V/3",
+   "A fixed amount of ideal gas is compressed to a third of its volume at constant temperature. What happens to pressure?",
+   [
+    "3p",
+    "p / 3",
+    "9p",
+    "p"
+   ],
+   "p₁V₁ = p₂V₂",
+   "The product of pressure and volume stays constant.",
+   "pV / (V/3) = 3p"
+  ],
+  [
+   "C = 2 μF, U = 10 V",
+   "A 2 μF capacitor is charged to 10 V. How much energy does it store?",
+   [
+    "100 μJ",
+    "20 μJ",
+    "200 μJ",
+    "10 μJ"
+   ],
+   "E = C × U² / 2",
+   "Square the voltage, multiply by capacitance and halve the result. Microfarads give microjoules.",
+   "2 × 10² / 2 = 100 μJ"
+  ],
+  [
+   "Δt = 8 min 20 s",
+   "Sunlight reaches Earth in 8 minutes 20 seconds. How far does it travel at 300,000 km/s?",
+   [
+    "150 × 10⁶ km",
+    "24 × 10⁶ km",
+    "15 × 10⁶ km",
+    "300 × 10⁶ km"
+   ],
+   "s = c × t",
+   "Convert the entire time to seconds and multiply by the speed of light.",
+   "300 000 × (8 × 60 + 20) = 150 × 10⁶ km"
+  ]
+ ]
+}

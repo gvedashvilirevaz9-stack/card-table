@@ -9,10 +9,10 @@ function installLayoutControl(){
  const container=document.createElement('div');
  container.className='historyViews';
  container.setAttribute('role','group');
- container.setAttribute('aria-label',layoutDeck==='numbers'?'Вид Numbers':'Вид History');
+ container.setAttribute('aria-label',layoutDeck==='numbers'?tr("Вид Numbers"):tr("Вид History"));
  const items=[
-  ['table','Стол','M3 4h18v13H3z M8 21h8 M12 17v4'],
-  ['card','Телефон','M6 3Q6 2 7 2H17Q18 2 18 3V21Q18 22 17 22H7Q6 22 6 21Z M11 19h2']
+  ['table',tr("Стол"),'M3 4h18v13H3z M8 21h8 M12 17v4'],
+  ['card',tr("Телефон"),'M6 3Q6 2 7 2H17Q18 2 18 3V21Q18 22 17 22H7Q6 22 6 21Z M11 19h2']
  ];
  container.innerHTML=items.map(([id,title,path])=>`<button data-viewmode="${id}" aria-pressed="${id===layoutRoot.dataset[viewKey]}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>${title}</button>`).join('');
  container.onclick=e=>{
@@ -42,15 +42,15 @@ function coveredQuestion(){
  q.locked=true;
  q.covered=true;
  const boundary=q.at>0&&q.at%5===0;
- const caption=boundary?`Раунд ${q.at/5} завершён · ${q.answers.slice(-5).reduce((a,b)=>a+b,0)} из 5`:mode==='figures'?'Фигуры':'Уровни';
+ const caption=boundary?`${tr("Раунд")} ${q.at/5} ${tr("завершён ·")} ${q.answers.slice(-5).reduce((a,b)=>a+b,0)} ${tr("из 5")}`:mode==='figures'?tr("Фигуры"):tr("Уровни");
  change('quiz',`${quizHeader(q)}
  <div class="quizRow covered">
- <button class="illustration tradeBack" aria-label="Перевернуть карту"><img draggable="false" src="${futureBack}" alt=""></button>
+ <button class="illustration tradeBack" aria-label="${tr("Перевернуть карту")}"><img draggable="false" src="${futureBack}" alt=""></button>
  <section class="qa panel">
  <div class="genre">${icon('cards',19)}${caption}</div>
- <h1>Карта ${q.at+1} из ${q.list.length}</h1>
- <p>${mode==='figures'?'Откройте график и выберите направление цены.':'Откройте график и определите, как цена отреагировала на уровень.'}</p>
- <button id="openChart" class="primary">${icon('cards',21)}Открыть карту</button>
+ <h1>${tr("Карта")} ${q.at+1} ${tr("из")} ${q.list.length}</h1>
+ <p>${mode==='figures'?tr("Откройте график и выберите направление цены."):tr("Откройте график и определите, как цена отреагировала на уровень.")}</p>
+ <button id="openChart" class="primary">${icon('cards',21)}${tr("Открыть карту")}</button>
  </section></div>`);
  // Download the chart in the background without showing the answer or firing any countdown.
  new Image().src=q.list[q.at].src;
@@ -103,7 +103,7 @@ function reviewFuture(q){
  const controls=document.createElement('div');
  controls.className='reviewControls';
  controls.setAttribute('aria-live','off');
- controls.innerHTML=`<div class="reviewLabel"><span>До следующей карты <b>4</b> с</span><button type="button" aria-pressed="false">Пауза</button></div><div class="reviewBar"><i></i></div>`;
+ controls.innerHTML=`<div class="reviewLabel"><span>${tr("До следующей карты")} <b>4</b> ${tr("с")}</span><button type="button" aria-pressed="false">${tr("Пауза")}</button></div><div class="reviewBar"><i></i></div>`;
  const next=$('#next');
  next.before(controls);
  const toggle=controls.querySelector('button'),bar=controls.querySelector('i'),value=controls.querySelector('b');
@@ -113,7 +113,7 @@ function reviewFuture(q){
  toggle.onclick=()=>{
   local.paused=!local.paused;
   local.last=performance.now();
-  toggle.textContent=local.paused?'Продолжить':'Пауза';
+  toggle.textContent=local.paused?tr("Продолжить"):tr("Пауза");
   toggle.setAttribute('aria-pressed',String(local.paused));
  };
  function tick(now){

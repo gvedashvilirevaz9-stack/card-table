@@ -24,8 +24,8 @@ const editions = (() => {
   document.dispatchEvent(new Event('editionchanged'));
  }
  function control(){
-  return `<div class="editions" role="group" aria-label="Версия оформления">
-   ${['1','2'].map(v=>`<button data-version="${v}" aria-pressed="${current===v}" title="Версия ${v}">V${v}</button>`).join('')}
+  return `<div class="editions" role="group" aria-label="${tr("Версия оформления")}">
+   ${['1','2'].map(v=>`<button data-version="${v}" aria-pressed="${current===v}" title="${tr("Версия")} ${v}">V${v}</button>`).join('')}
   </div>`;
  }
  document.addEventListener('click',e=>{

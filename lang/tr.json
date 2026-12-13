@@ -1,0 +1,2647 @@
+{
+ "ui": {
+  "Язык": "Dil",
+  "Смена языка": "Dili değiştir",
+  "Начатая партия будет прервана. Сменить язык?": "Dili değiştirirsen bu tur sona erecek. Devam edilsin mi?",
+  "Сменить язык": "Dili değiştir",
+  "Отмена": "Vazgeç",
+  "Таро": "Tarot",
+  "Destiny Score": "Kader puanı",
+  "Вытяните три карты Таро и откройте свой расклад на сегодня.": "Bugünkü açılımın için üç tarot kartı çek.",
+  "Викторина": "Bilgi yarışması",
+  "History Knowledge Score": "Tarih bilgisi puanı",
+  "Угадайте год события из истории открытий, изобретений и перемен.": "Keşiflerin, icatların ve dönüm noktalarının yılını tahmin et.",
+  "Трейдинг": "Alım satım",
+  "Trading Score": "Alım satım puanı",
+  "Изучите биржевой график и угадайте, куда пойдёт цена.": "Grafiği incele ve fiyatın hangi yönde ilerleyeceğini tahmin et.",
+  "Практикум": "Alıştırma",
+  "Numbers Score": "Sayılar puanı",
+  "От дюймов до орбит. Проверьте себя и разберите решения.": "İnçlerden yörüngelere kadar bilgini sına, çözümleri incele.",
+  "Память браузера недоступна. Данные останутся до закрытия окна.": "Tarayıcıda kayıt yapılamıyor. Bu pencereyi kapattığında ilerlemen silinecek.",
+  "Путник": "Yolcu",
+  "Ученик": "Öğrenci",
+  "Практик": "Uygulayıcı",
+  "Знаток": "Uzman",
+  "Мастер формул": "Formül Ustası",
+  "Виртуоз чисел": "Sayı Dehası",
+  "Тишина": "Dinginlik",
+  "Поиск": "Keşif",
+  "Равновесие": "Denge",
+  "Решимость": "Kararlılık",
+  "Сияние": "Işıltı",
+  "Путешественник": "Kâşif",
+  "Летописец": "Vakanüvis",
+  "Исследователь": "Araştırmacı",
+  "Хранитель эпох": "Çağların Bekçisi",
+  "Повелитель времени": "Zaman Ustası",
+  "Наблюдатель": "Gözlemci",
+  "Стажёр биржи": "Acemi Yatırımcı",
+  "Аналитик": "Analist",
+  "Стратег": "Stratejist",
+  "Мастер рынка": "Piyasa Ustası",
+  "Профиль": "Profil",
+  "Выключить звук": "Sesi kapat",
+  "Включить звук": "Sesi aç",
+  "Закрыть": "Kapat",
+  "Портрет": "Portre",
+  "Выберите портрет для наград.": "Ödüllerinde görünecek bir portre seç.",
+  "Ваше имя": "Adın",
+  "Сохранить": "Kaydet",
+  "Версия": "Sürüm",
+  "Версия оформления": "Tasarım sürümü",
+  "Каталог": "Katalog",
+  "Избранное": "Favoriler",
+  "Результаты": "Sonuçlar",
+  "Выберите колоду": "Deste seç",
+  "Мои результаты": "Sonuçlarım",
+  "На этом устройстве": "Bu cihazda",
+  "Поиск колод": "Deste ara",
+  "история": "tarih",
+  "рынок трейд": "borsa piyasa alım satım yatırım",
+  "числа математика величины единицы измерения физика геометрия алгебра π пи обучение": "sayılar matematik birimler ölçüler fizik geometri cebir π pi öğrenme",
+  "судьба": "kader",
+  "Убрать из избранного": "Favorilerden çıkar",
+  "В избранное": "Favorilere ekle",
+  "Последняя ступень дня": "Bugünkü son seviye",
+  "Лучший результат сегодня": "Günün en iyisi",
+  "карт": "kart",
+  "Открыть": "Aç",
+  "Ничего не найдено": "Deste bulunamadı",
+  "Здесь будут любимые колоды": "Favori destelerin burada görünecek",
+  "Попробуйте другое название.": "Başka bir ad dene.",
+  "Нажмите на сердце на обложке, чтобы добавить колоду.": "Desteyi kaydetmek için kapaktaki kalbe dokun.",
+  "Все колоды": "Tüm desteler",
+  "Ступень сегодня": "Bugünkü seviye",
+  "Лучший счёт сегодня": "Günün en iyisi",
+  "Дней с раскладами": "Açılım yapılan günler",
+  "Всего опыта": "Toplam deneyim",
+  "Раскладов": "Açılımlar",
+  "Партий": "Oyunlar",
+  "Дневник раскладов": "Açılım günlüğü",
+  "Таблица рекордов": "En yüksek puanlar",
+  "Последний расклад определяет ступень дня.": "Bugünkü seviyeni son açılımın belirler.",
+  "100 XP за верный ответ. Каждый следующий подряд даёт ещё 25 XP, до 200 XP за карту.": "Her doğru yanıt 100 XP kazandırır. Üst üste her doğruda ödül 25 XP artar ve kart başına en fazla 200 XP olur.",
+  "Здесь появится первый результат.": "İlk sonucun burada görünecek.",
+  "Все эпохи": "Tüm dönemler",
+  "Все фигуры": "Tüm formasyonlar",
+  "Свечи": "Mumlar",
+  "Развороты": "Dönüşler",
+  "Треугольники": "Üçgenler",
+  "Каналы": "Kanallar",
+  "Флаги": "Bayraklar",
+  "Клинья": "Takozlar",
+  "Вверх": "Yukarı",
+  "Вниз": "Aşağı",
+  "Вбок": "Yatay",
+  "Отбой": "Tepki",
+  "Пробой": "Kırılma",
+  "Ложный пробой": "Sahte kırılma",
+  "Прошлое": "Geçmiş",
+  "Настоящее": "Şimdi",
+  "Будущее": "Gelecek",
+  "Колоды": "Desteler",
+  "Выйти из колоды?": "Desteden çıkılsın mı?",
+  "Незавершённая партия не попадёт в результаты.": "Yarım kalan bu oyun sonuçlarına eklenmeyecek.",
+  "Продолжить": "Devam et",
+  "Выйти в каталог": "Kataloğa dön",
+  "Вернуться к раскладу дня": "Bugünkü açılıma dön",
+  "Голос оракула": "Kâhinin sesi",
+  "Спросить шар": "Küreye sor",
+  "Хрустальный шар": "Kristal küre",
+  "Три карты дня": "Bugün için üç kart",
+  "Задумайте вопрос. Выберите три карты, чтобы увидеть прошлое, настоящее и возможное будущее.": "Aklından bir soru geçir. Geçmişini, bugününü ve olası geleceğini keşfetmek için üç kart çek.",
+  "Перемешать 78 карт": "78 kartı karıştır",
+  "Игра для размышления": "Bir an durup düşün",
+  "Задайте свой вопрос.": "Sorunu sor.",
+  "Что из прошлого стоит взять с собой?": "Geçmişinden geleceğe ne taşımak istersin?",
+  "Какой выбор перед вами сегодня?": "Bugün hangi seçimle karşı karşıyasın?",
+  "Каким вы видите следующий шаг?": "Bir sonraki adımını nasıl hayal ediyorsun?",
+  "Случайно": "Rastgele",
+  "По годам": "Yıla göre",
+  "Эпоха": "Dönem",
+  "Порядок событий": "Olay sırası",
+  "Фигуры": "Formasyonlar",
+  "Уровни": "Seviyeler",
+  "Тип фигуры": "Formasyon türü",
+  "Спринт · 10": "Sprint · 10",
+  "Марафон ·": "Maraton ·",
+  "карта": "kart",
+  "В каком году?": "Hangi yıl?",
+  "Куда пойдёт цена?": "Fiyat ne yöne gider?",
+  "Что за уровень?": "Bu seviyede ne olur?",
+  "Прочитайте описание события и выберите год из четырёх вариантов.": "Olayı oku ve dört yıldan birini seç.",
+  "Последние шесть свечей скрыты. Предскажите движение цены по первым шестнадцати.": "Son altı mum gizli. İlk on altı muma bakarak fiyatın yönünü tahmin et.",
+  "Рассмотрите весь график. Определите, отскочила ли цена от линии или пробила её.": "Grafiği incele. Fiyat çizgiden döndü mü, çizgiyi kırdı mı?",
+  "Длина партии": "Oyun uzunluğu",
+  "Начать игру": "Oyuna başla",
+  "Как начисляются очки": "Puanlama",
+  "Звание специалиста даётся за три верных ответа об одной эпохе.": "Aynı dönemden üç doğru yanıtla uzman unvanı kazanırsın.",
+  "Фигуры и уровни взяты из исторических графиков. Игра не даёт торговых рекомендаций.": "Formasyonlar ve seviyeler geçmiş piyasa grafiklerinden alınmıştır. Oyun yatırım tavsiyesi vermez.",
+  "Правила игры": "Kurallar",
+  "Раунд состоит из 5 карт. Первый верный ответ приносит 100 XP. За серию вы получаете 125, 150, 175 и затем 200 XP за каждый следующий верный ответ. Ошибка прерывает серию. Уже набранные очки сохраняются.": "Her turda beş kart var. İlk doğru yanıt 100 XP kazandırır. Seri devam ettikçe yanıt başına sırasıyla 125, 150, 175 ve 200 XP kazanırsın. Yanlış yanıt seriyi bitirir. Kazandığın puanlar sende kalır.",
+  "Ступень зависит от доли верных ответов. Пороги пяти ступеней — 0%, 40%, 60%, 80% и 100%. Для прохождения нужно 60%.": "Seviyeni doğru yanıt oranın belirler. Beş seviyenin eşikleri %0, %40, %60, %80 ve %100. Geçmek için %60 yeterli.",
+  "Выберите карту прошлого.": "Geçmiş için bir kart seç.",
+  "Выберите карту прошлого": "Geçmiş için bir kart seç",
+  "Выбрать карту": "Kart seç",
+  "из": "/",
+  "Другие карты": "Daha fazla kart",
+  "Рассмотреть ·": "İncele ·",
+  "Карта рубашкой вверх": "Kapalı kart",
+  "Повторить": "Tekrar dene",
+  "Повторить загрузку карты": "Kartı yeniden yükle",
+  "Выберите карту настоящего": "Bugün için bir kart seç",
+  "Выберите карту будущего": "Gelecek için bir kart seç",
+  "Ваши карты открыты": "Kartların açıldı",
+  "Нажмите на карту, чтобы прочесть её значение.": "Anlamını öğrenmek için karta dokun.",
+  "Узнать ступень дня": "Bugünkü seviyeni gör",
+  "На весь экран": "Tam ekran",
+  "Светлая сторона —": "Aydınlık —",
+  "Теневая сторона —": "Gölge —",
+  "Только карта": "Yalnızca kart",
+  "График": "Grafik",
+  "Практика": "Alıştırma",
+  "Раунд": "Tur",
+  "Карта": "Kart",
+  "16 свечей открыто": "16 mum görünüyor",
+  "Определите тип движения": "Hareketi belirle",
+  "Иллюстрация события": "Olayın görseli",
+  "Увеличить изображение": "Görseli büyüt",
+  "Загрузить картинку ещё раз": "Görseli yeniden yükle",
+  "ваш ответ, верно": "yanıtın doğru",
+  "ваш ответ, ошибка": "yanıtın yanlış",
+  "верный ответ": "doğru yanıt",
+  "Верно!": "Doğru!",
+  "Верно! +": "Doğru! +",
+  "Ошибка": "Yanlış",
+  "Посмотреть результат": "Sonuçları gör",
+  "Завершить раунд": "Turu bitir",
+  "Следующая карта": "Sonraki kart",
+  "завершён": "tamamlandı",
+  "из 5": "/ 5",
+  "XP за игру · Серия": "XP bu oyunda · Seri",
+  "Начать раунд": "Tura başla",
+  "Открываем колоду…": "Deste açılıyor…",
+  "Не удалось открыть результат. Начните новую игру.": "Bu sonuç açılamadı. Yeni bir oyuna başla.",
+  "Повторить загрузку": "Tekrar dene",
+  "Специалист эпохи": "Dönem Uzmanı",
+  "Эксперт по уровням": "Seviye Uzmanı",
+  "Эксперт по фигурам": "Formasyon Uzmanı",
+  "подряд": "üst üste",
+  "чувствам": "duygular",
+  "действию": "eylem",
+  "мыслям и решениям": "düşünceler ve kararlar",
+  "практическим делам": "gündelik işler",
+  "В раскладе преобладают старшие арканы. Какое большое решение стоит за вашим вопросом?": "Bu açılımda Büyük Arkana ağırlıkta. Sorunun ardında hangi büyük karar yatıyor?",
+  "Все три карты одной масти. Сегодня стоит присмотреться к": "Üç kart da aynı seriden. Bugünün ana teması",
+  "От тени к свету. Что раньше мешало, а теперь может стать опорой?": "Gölgeden aydınlığa. Bir zamanlar sana engel olan şey bugün sana nasıl destek olabilir?",
+  "Последняя карта предлагает замедлиться. Что стоит обдумать, прежде чем действовать?": "Son kart seni yavaşlamaya çağırıyor. Harekete geçmeden önce neyi düşünmelisin?",
+  "Карты открывают разные стороны вопроса. Какой небольшой шаг вы готовы сделать сегодня?": "Kartlar sorunun farklı yönlerini gösteriyor. Bugün hangi küçük adımı atabilirsin?",
+  "Ваш расклад": "Açılımın",
+  "Без единой ошибки": "Tam puan",
+  "Испытание пройдено": "Başardın",
+  "Попробуйте ещё раз": "Tekrar dene",
+  "Как определяется ступень": "Seviyen nasıl belirlenir?",
+  "От равновесия на третьей ступени светлая карта поднимает на одну, тёмная опускает на одну, смешанная оставляет на месте. Это символ дня, а не оценка удачи.": "Üçüncü seviyeden başlarsın. Aydınlık kart seviyeni bir artırır, karanlık kart bir azaltır. Karma kart seviyeni değiştirmez. Seviye günün simgesidir, şansını ölçmez.",
+  "Всего в колоде": "Deste toplamı",
+  "Угаданные годы": "Doğru tahmin edilen yıllar",
+  "Разбор партии": "Oyunu incele",
+  "Верных ответов": "Doğru yanıtlar",
+  "Лучшая серия": "En uzun seri",
+  "За игру": "Bu oyun",
+  "XP за ответы +": "XP yanıtlardan +",
+  "XP за серии.": "XP serilerden.",
+  "Сохранённый результат": "Kayıtlı sonuç",
+  "Новый расклад": "Yeni açılım",
+  "Новая игра": "Yeni oyun",
+  "Поделиться": "Paylaş",
+  "Не удалось собрать картинку. Можно поделиться ссылкой.": "Görsel oluşturulamadı. Bağlantıyı yine de paylaşabilirsin.",
+  "Ступень": "Seviye",
+  "Лучшая серия  ·": "En uzun seri ·",
+  "Поделиться с устройства": "Cihazdan paylaş",
+  "Скачать PNG": "PNG olarak kaydet",
+  "QR-код откроет эту карточку с именем и результатом.": "QR kodu bu kartı adın ve sonucunla birlikte açar.",
+  "QR-код результата": "Sonuç QR kodu",
+  "Копировать ссылку": "Bağlantıyı kopyala",
+  "Ссылка скопирована": "Bağlantı kopyalandı",
+  "Можно сохранить картинку или скопировать ссылку.": "Görseli kaydet veya bağlantıyı kopyala.",
+  "Вид Numbers": "Sayılar görünümü",
+  "Вид History": "Tarih görünümü",
+  "Стол": "Masa",
+  "Телефон": "Telefon",
+  "завершён ·": "tamamlandı ·",
+  "Откройте график и выберите направление цены.": "Grafiği aç ve fiyatın yönünü seç.",
+  "Откройте график и определите, как цена отреагировала на уровень.": "Grafiği aç ve fiyatın seviyede nasıl tepki verdiğini belirle.",
+  "Перевернуть карту": "Kartı çevir",
+  "Открыть карту": "Kartı aç",
+  "До следующей карты": "Sonraki karta",
+  "с": "sn",
+  "Пауза": "Duraklat",
+  "Величины": "Birimler",
+  "Математика": "Matematik",
+  "Геометрия": "Geometri",
+  "Физика": "Fizik",
+  "Все уровни": "Tüm seviyeler",
+  "5–6 классы": "5–6. sınıf",
+  "7–8 классы": "7–8. sınıf",
+  "9–11 классы": "9–11. sınıf",
+  "Первый курс": "Üniversite 1. sınıf",
+  "Вуз": "Üniversite",
+  "Мастер измерений": "Ölçüm Ustası",
+  "Знаток математики": "Matematik Uzmanı",
+  "Знаток геометрии": "Geometri Uzmanı",
+  "Знаток физики": "Fizik Uzmanı",
+  "Все": "Tümü",
+  "По нарастающей": "Artan zorluk",
+  "Вразброс": "Karıştır",
+  "Числа": "Sayılar",
+  "вокруг нас": "çevremizde",
+  "100 задач &nbsp; ✦ &nbsp; 5 ступеней": "100 soru ✦ 5 seviye",
+  "Numbers · 100 карт": "Sayılar · 100 kart",
+  "Числа вокруг нас": "Çevremizdeki sayılar",
+  "Выберите один из четырёх ответов. «Инфо» подскажет ход решения без потери очков.": "Dört yanıttan birini seç. Puan kaybetmeden ipucu almak için Bilgi’ye dokun.",
+  "Тема": "Konu",
+  "Сложность": "Zorluk",
+  "Порядок": "Sıralama",
+  "Карты за партию": "Oyundaki kart sayısı",
+  "Уровни и очки": "Seviyeler ve puanlar",
+  "Начать ·": "Başla ·",
+  "Как проходить колоду": "Nasıl oynanır?",
+  "Классы и курсы подсказывают примерную сложность. В каждой из четырёх тем по пять задач на каждую ступень.": "Sınıflar yaklaşık zorluk düzeyini gösterir. Dört konunun her birinde seviye başına beş soru var.",
+  "«По нарастающей» ведёт от школьных задач к университетским. «Вразброс» перемешивает весь выбор. На одной ступени карты всегда перемешаны.": "Artan zorlukta okuldan üniversiteye ilerlersin. Karıştır seçeneği seçtiğin soruları karışık sırada sunar. Tek seviye seçersen sorular her zaman karıştırılır.",
+  "Нажмите «Инфо» рядом с уровнем, чтобы вспомнить формулу или правило. Это не влияет на очки. После ошибки появится разбор с числами из задачи.": "Formül veya kuralı görmek için seviyenin yanındaki Bilgi’ye dokun. İpucu puan kaybettirmez. Yanlış yanıttan sonra adım adım çözümü görebilirsin.",
+  "В раунде пять карт. Верные ответы подряд дают 100, 125, 150, 175 и дальше по 200 XP. Ошибка обнуляет серию. Для зачёта нужно 60% верных ответов.": "Her turda beş kart var. Üst üste doğru yanıtlar sırasıyla 100, 125, 150, 175 ve 200 XP kazandırır. Yanlış yanıt seriyi sıfırlar. Geçmek için %60 doğru yanıt gerekir.",
+  "Ответьте верно хотя бы на три вопроса одной темы с точностью от 75%, чтобы получить специализацию. Повтор ошибок в конце не меняет счёт.": "Uzmanlık için bir konuda en az üç doğru yanıt ver ve en az %75 başarıya ulaş. Yanlışlarını tekrar denemek puanını değiştirmez.",
+  "Показать решение": "Çözümü göster",
+  "Скрыть решение": "Çözümü gizle",
+  "Подсказка без потери очков": "Ücretsiz ipucu",
+  "Инфо": "Bilgi",
+  "Как решить задачу": "Nasıl çözülür?",
+  "Разные темы": "Karışık konular",
+  "Разные уровни": "Karışık seviyeler",
+  "Повторить ошибки ·": "Yanlışları tekrar dene ·",
+  "Разбор решений": "Çözümleri incele",
+  "Можно разобрать оставшиеся задачи ещё раз.": "Kalan soruları tekrar dene.",
+  "Все задачи решены верно!": "Tüm soruları çözdün!",
+  "Повторить ошибки": "Yanlışları tekrar dene",
+  "Счёт партии сохранён.": "Oyun puanın kaydedildi.",
+  "К выбору задач": "Soruları seç",
+  "Утренняя звезда": "Sabah yıldızı",
+  "Вечерняя звезда": "Akşam yıldızı",
+  "Бычье поглощение": "Yutan boğa",
+  "Медвежье поглощение": "Yutan ayı",
+  "Молот": "Çekiç",
+  "Падающая звезда": "Kayan yıldız",
+  "Двойная вершина": "İkili tepe",
+  "Двойное дно": "İkili dip",
+  "Голова и плечи": "Omuz baş omuz",
+  "Перевёрнутая голова и плечи": "Ters omuz baş omuz",
+  "Восходящий треугольник": "Yükselen üçgen",
+  "Нисходящий треугольник": "Alçalan üçgen",
+  "Симметричный треугольник": "Simetrik üçgen",
+  "Восходящий канал": "Yükselen kanal",
+  "Нисходящий канал": "Alçalan kanal",
+  "Бычий флаг": "Boğa bayrağı",
+  "Медвежий флаг": "Ayı bayrağı",
+  "Три солдата": "Üç beyaz asker",
+  "Три вороны": "Üç siyah karga",
+  "Нисходящий клин": "Düşen takoz",
+  "Пробой вверх": "Yukarı kırılım",
+  "Пробой вниз": "Aşağı kırılım"
+ },
+ "tarot": [
+  [
+   "Deli",
+   "açık bir kapı seni ileri çağırıyor",
+   "adımını boşluğa atabilirsin"
+  ],
+  [
+   "Büyücü",
+   "gereken araçlar zaten masanda",
+   "gösteriş eylemin yerini alıyor"
+  ],
+  [
+   "Başrahibe",
+   "sessizlik gürültüden fazlasını bilir",
+   "bir sır yük oldu"
+  ],
+  [
+   "İmparatoriçe",
+   "büyümek için alan gerek",
+   "şefkatin bırakmayı bilmeyen bir ele dönüşüyor"
+  ],
+  [
+   "İmparator",
+   "bir kural sana dayanak oluyor",
+   "kural kafese dönüşüyor"
+  ],
+  [
+   "Başrahip",
+   "kadim bir yanıt hâlâ doğru geliyor",
+   "başkasının ritüeli seninkinin yerini alıyor"
+  ],
+  [
+   "Âşıklar",
+   "seçiminde kalbinin de söz hakkı var",
+   "iki yol da seni cezbediyor"
+  ],
+  [
+   "Savaş Arabası",
+   "rotandan şaşmıyorsun",
+   "zafer gözünü kamaştırıyor, çevreni göremiyorsun"
+  ],
+  [
+   "Güç",
+   "şefkat vahşi bir hayvanı bile ehlileştirebilir",
+   "sabrın öfkeye dönüşmeye başlıyor"
+  ],
+  [
+   "Ermiş",
+   "fenerin kendi yolunu aydınlatıyor",
+   "yalnızlık fazla uzadı"
+  ],
+  [
+   "Kader Çarkı",
+   "çark kendiliğinden dönüyor",
+   "şans seni sonsuza dek taşıyamaz"
+  ],
+  [
+   "Adalet",
+   "terazi hâlâ doğru tartıyor",
+   "biri hesaplaşmanın sonucunu duymak istemiyor"
+  ],
+  [
+   "Asılan Adam",
+   "duraklamak bakış açını değiştiriyor",
+   "beklemek artık akıllıca değil"
+  ],
+  [
+   "Ölüm",
+   "eski, yeniye yer açıyor",
+   "bir şeyin bittiği hâlâ kabul edilmiyor"
+  ],
+  [
+   "Denge",
+   "damlalar birer birer karışıp kaynaşıyor",
+   "fazla karıştırınca tadı kaçıyor"
+  ],
+  [
+   "Şeytan",
+   "zinciri gördüğüne göre onu çözebilirsin",
+   "tatlı bir alışkanlık seni sımsıkı tutuyor"
+  ],
+  [
+   "Kule",
+   "sahte olan yıkılıp gidiyor",
+   "darbenin kaldırdığı toz henüz dinmedi"
+  ],
+  [
+   "Yıldız",
+   "fırtınanın ardından sular duruluyor",
+   "umut tek başına karnını doyurmaz"
+  ],
+  [
+   "Ay",
+   "karanlıktaki bazı şekiller zararsız",
+   "korku gölgelerin dişlerini sivriltiyor"
+  ],
+  [
+   "Güneş",
+   "aydınlık gün seni saklandığın yerden çağırıyor",
+   "bu ışıkta yalanı saklayacak yer yok"
+  ],
+  [
+   "Yargı",
+   "eski bir çağrı sana yeniden ulaşıyor",
+   "uyanmak sana uykuyu özletiyor"
+  ],
+  [
+   "Dünya",
+   "bir döngü zarafetle tamamlanıyor",
+   "bir sonu kafes sanıyorsun"
+  ],
+  [
+   "Değnek Ası",
+   "bir fikir seni harekete geçmek için heveslendiriyor",
+   "başkasının kuşkusu ilk kıvılcımı söndürebilir"
+  ],
+  [
+   "Değnek İkilisi",
+   "her iki yola da yakından bakmaya değer",
+   "ufka bakıp hiç yola çıkmayabilirsin"
+  ],
+  [
+   "Değnek Üçlüsü",
+   "emeğin meyve vermeye başlıyor",
+   "bazı şeyler için hâlâ zaman gerek"
+  ],
+  [
+   "Değnek Dörtlüsü",
+   "küçük bir zaferi kutlayabileceğin biri var",
+   "kutlama sana bir sonraki adımı unutturuyor"
+  ],
+  [
+   "Değnek Beşlisi",
+   "tartışmadan güçlü bir fikir doğuyor",
+   "kazanma arzusu dinlemeyi zorlaştırıyor"
+  ],
+  [
+   "Değnek Altılısı",
+   "çabaların sonunda takdir görüyor",
+   "alkış bir ihtiyaca dönüşebilir"
+  ],
+  [
+   "Değnek Yedilisi",
+   "kararını savunacak gücün var",
+   "her itiraz için mücadele etmeye değmez"
+  ],
+  [
+   "Değnek Sekizlisi",
+   "bir haber işleri hızlandırıyor",
+   "anlamaya vakit kalmadan ilerliyorsun"
+  ],
+  [
+   "Değnek Dokuzlusu",
+   "uzun yol sana kendi gücünü öğretti",
+   "yorgunluktan her an bir sorun bekliyorsun"
+  ],
+  [
+   "Değnek Onlusu",
+   "büyük bir iş bitmek üzere",
+   "yükü paylaşma zamanı geldi"
+  ],
+  [
+   "Değnek Prensi",
+   "merakın seni yeni bir uğraşa yöneltiyor",
+   "ilk heyecan çabuk sönüyor"
+  ],
+  [
+   "Değnek Şövalyesi",
+   "cesur bir adım her şeyi değiştiriyor",
+   "yol sormadan aceleyle yola çıkıyorsun"
+  ],
+  [
+   "Değnek Kraliçesi",
+   "coşkun başkalarına da bulaşıyor",
+   "her şeyi denetlemeye çalışmak seni tüketiyor"
+  ],
+  [
+   "Değnek Kralı",
+   "hedefi görüyor ve başkalarına ilham veriyorsun",
+   "başkalarının fikirlerine de yer gerek"
+  ],
+  [
+   "Kupa Ası",
+   "yeni bir duyguya yer var",
+   "kırık bir kalbin açılması zaman alır"
+  ],
+  [
+   "Kupa İkilisi",
+   "iki kişi birbirini dinlemeye hazır",
+   "beklentilerin yanındaki kişiyi görmeni engelliyor"
+  ],
+  [
+   "Kupa Üçlüsü",
+   "dostların sevincini paylaşıyor",
+   "kalabalığın gürültüsünde kendi ihtiyaçlarını duyamıyorsun"
+  ],
+  [
+   "Kupa Dörtlüsü",
+   "biraz durunca ne istediğini görüyorsun",
+   "alışkanlıktan bir daveti gözden kaçırıyorsun"
+  ],
+  [
+   "Kupa Beşlisi",
+   "kaybın ardından değerli bir şey hâlâ sende",
+   "gözün gidende kalıyor"
+  ],
+  [
+   "Kupa Altılısı",
+   "sıcak bir anı sana yeniden güç veriyor",
+   "geçmiş bugünden parlak görünüyor"
+  ],
+  [
+   "Kupa Yedilisi",
+   "hayal gücün sana pek çok yol sunuyor",
+   "güzel bir düş gerçek bir seçeneği gizleyebilir"
+  ],
+  [
+   "Kupa Sekizlisi",
+   "artık sana sevinç vermeyeni bırakabilirsin",
+   "gitmek konuşmaktan kolay gelebilir"
+  ],
+  [
+   "Kupa Dokuzlusu",
+   "elindekilerin tadını çıkarabilirsin",
+   "yeni arzuların gerçekleşen dileklerini gölgeliyor"
+  ],
+  [
+   "Kupa Onlusu",
+   "sevdiklerinle kendini evinde hissediyorsun",
+   "kusursuz görünme çabası açıkça konuşmayı zorlaştırıyor"
+  ],
+  [
+   "Kupa Prensi",
+   "beklenmedik bir itiraf içini ısıtıyor",
+   "duygularını söze dökmek hâlâ zor"
+  ],
+  [
+   "Kupa Şövalyesi",
+   "içten bir jest sizi yakınlaştırıyor",
+   "karar verilmeden söz verildi"
+  ],
+  [
+   "Kupa Kraliçesi",
+   "sevdiklerinin ruh hâlini seziyorsun",
+   "onların duyguları seninkilere yer bırakmıyor"
+  ],
+  [
+   "Kupa Kralı",
+   "yoğun duygular içinde sakin kalıyorsun",
+   "soğukkanlılığın yüzünden ne hissettiğin anlaşılmıyor"
+  ],
+  [
+   "Kılıç Ası",
+   "doğru sözleri sonunda buluyorsun",
+   "isabetli sözler derin yaralar açabilir"
+  ],
+  [
+   "Kılıç İkilisi",
+   "iki tarafı da tartacak zamanın var",
+   "susarak zor bir seçimi erteliyorsun"
+  ],
+  [
+   "Kılıç Üçlüsü",
+   "dürüstlük acıyı aşmana yardım ediyor",
+   "eski bir yara yeni bir konuşmayı etkiliyor"
+  ],
+  [
+   "Kılıç Dörtlüsü",
+   "dinlenince zihnin berraklaşıyor",
+   "mola fazla uzadı"
+  ],
+  [
+   "Kılıç Beşlisi",
+   "tartışmadan çekilerek gücünü koruyorsun",
+   "kazanmanın bedeli beklediğinden ağır"
+  ],
+  [
+   "Kılıç Altılısı",
+   "uzaktan bakınca çıkış yolu beliriyor",
+   "bazı şeyler peşinden geliyor"
+  ],
+  [
+   "Kılıç Yedilisi",
+   "yaratıcılığın başka bir yol buluyor",
+   "yarım gerçekler güveni aşındırıyor"
+  ],
+  [
+   "Kılıç Sekizlisi",
+   "hangi sınırların gerçek olduğunu sınayabilirsin",
+   "tanıdık bir korku seçeneklerini azaltıyor"
+  ],
+  [
+   "Kılıç Dokuzlusu",
+   "kaygına ad koyup onu konuşabilirsin",
+   "aynı düşünceler zihninde dönüp uykunu kaçırıyor"
+  ],
+  [
+   "Kılıç Onlusu",
+   "zor bir dönem sonunda kapanıyor",
+   "başka bir yol olduğuna inanmak zor geliyor"
+  ],
+  [
+   "Kılıç Prensi",
+   "yerinde bir soru konuşmanın seyrini değiştiriyor",
+   "kuşkuyu sezgi sanabilirsin"
+  ],
+  [
+   "Kılıç Şövalyesi",
+   "kararlılığın düğümü çabucak çözmeni sağlıyor",
+   "aceleyle vardığın sonuç çatışmaya yol açıyor"
+  ],
+  [
+   "Kılıç Kraliçesi",
+   "sorumluluğunun nerede bittiğini görüyorsun",
+   "açık sözlülüğün amaçladığından sert duyuluyor"
+  ],
+  [
+   "Kılıç Kralı",
+   "kanıtlar seni net bir karara götürüyor",
+   "duyguların da söz hakkı var"
+  ],
+  [
+   "Tılsım Ası",
+   "somut bir fırsat seni bekliyor",
+   "sen adım atana dek kaynakların boşta kalıyor"
+  ],
+  [
+   "Tılsım İkilisi",
+   "iki işi bir arada yürütmenin ritmini buluyorsun",
+   "bir işten diğerine geçmek enerjini tüketiyor"
+  ],
+  [
+   "Tılsım Üçlüsü",
+   "farklı beceriler tek bir amaca hizmet ediyor",
+   "belirsiz görevler iş birliğini zorlaştırıyor"
+  ],
+  [
+   "Tılsım Dörtlüsü",
+   "birikimlerin sana destek oluyor",
+   "kaybetme korkusu birikimlerini kullanmanı engelliyor"
+  ],
+  [
+   "Tılsım Beşlisi",
+   "yardım sandığından daha yakın",
+   "destek istemek zor geliyor"
+  ],
+  [
+   "Tılsım Altılısı",
+   "hem yardım edebilir hem yardım alabilirsin",
+   "bir armağan yükümlülüğe dönüşebilir"
+  ],
+  [
+   "Tılsım Yedilisi",
+   "büyümenin ilk işaretleri beliriyor",
+   "sonuçları görmek zaman alabilir"
+  ],
+  [
+   "Tılsım Sekizlisi",
+   "alıştırma yaptıkça ustalaşıyorsun",
+   "ayrıntıları kusursuzlaştırırken hedefi gözden kaçırabilirsin"
+  ],
+  [
+   "Tılsım Dokuzlusu",
+   "bağımsızlık sana keyif veriyor",
+   "her işi tek başına yapmak araya mesafe koyuyor"
+  ],
+  [
+   "Tılsım Onlusu",
+   "emeğin başkalarına da yarayacak",
+   "onların beklentileri sana ağır gelebilir"
+  ],
+  [
+   "Tılsım Prensi",
+   "yeni bir beceriyi kullanmaya değer",
+   "plan yapmak tek başına yetmez"
+  ],
+  [
+   "Tılsım Şövalyesi",
+   "düzenli bir tempoyla işi tamamlayabiliyorsun",
+   "düzen tekdüzeliğe dönüşüyor"
+  ],
+  [
+   "Tılsım Kraliçesi",
+   "küçük davranışlarınla özenini gösteriyorsun",
+   "kendine hiç zaman bırakmadın"
+  ],
+  [
+   "Tılsım Kralı",
+   "deneyimin yarına güvenle bakmanı sağlıyor",
+   "fazla sıkı tutunmak değişimi engelliyor"
+  ]
+ ],
+ "history": [
+  [
+   "Matbaa",
+   "Johannes Gutenberg Avrupa’da hareketli harflerle baskı yapan matbaayı tanıttı. Kitaplara erişim yaygınlaştı."
+  ],
+  [
+   "İstanbul",
+   "İstanbul’un fethiyle bin yıllık Doğu Roma egemenliği sona erdi."
+  ],
+  [
+   "Gemiler",
+   "Kristof Kolomb Atlas Okyanusu’nu aşarak Amerika açıklarındaki adalara ulaştı. Avrupalılar için yeni bir yol açıldı."
+  ],
+  [
+   "Haritada bir çizgi",
+   "İspanya ve Portekiz, Tordesillas Antlaşması’yla okyanusta bir sınır çizip uzak topraklar üzerindeki hak iddialarını paylaştı."
+  ],
+  [
+   "Hindistan kıyıları",
+   "Vasco da Gama, Afrika’yı dolaşıp Hindistan’a ulaşarak Avrupa’dan doğrudan bir deniz yolu açtı."
+  ],
+  [
+   "Kapı",
+   "Martin Luther tezlerinde endüljans satışına karşı çıktı. Reform hareketi Batı Hristiyanlığını böldü."
+  ],
+  [
+   "Göldeki şehir",
+   "Aztek başkenti Tenochtitlan, İspanyolların ve müttefiklerinin eline geçti."
+  ],
+  [
+   "Dünya turu",
+   "Victoria gemisi dünyanın çevresini dolaşan ilk seferden İspanya’ya döndü. Seferi Macellan başlatmış, Elcano tamamlamıştı."
+  ],
+  [
+   "Gezegenler",
+   "Nikolaus Kopernik, Dünya’nın Güneş çevresinde döndüğünü savunan eserini yayımladı."
+  ],
+  [
+   "Takvim",
+   "Papa XIII. Gregorius, takvim yılını mevsimlerle daha uyumlu hâle getiren yeni takvimi yürürlüğe koydu."
+  ],
+  [
+   "Armada",
+   "İspanya İngiltere’ye karşı dev bir donanma gönderdi. Çatışmalar ve fırtınalar Armada’yı dağıttı."
+  ],
+  [
+   "Liman",
+   "İngiltere, Doğu Hindistan Şirketi’ne imtiyaz verdi. Çok geçmeden Hollandalılar da benzer bir şirketle ticaret yarışına katıldı."
+  ],
+  [
+   "Kale",
+   "Tokugawa Ieyasu şogun oldu. Japonya’da daha sonra dış ilişkileri kısıtlayacak bir hanedan iktidara geldi."
+  ],
+  [
+   "Hisar",
+   "İngilizler Kuzey Amerika’daki ilk kalıcı yerleşimleri Jamestown’ı kurdu."
+  ],
+  [
+   "Teleskop",
+   "Galileo teleskobunu gökyüzüne çevirdi. Ardından Ay’daki dağları ve Jüpiter’in uydularını görecekti."
+  ],
+  [
+   "Boş meydan",
+   "Orta Avrupa’yı 1648’e kadar harap edecek Otuz Yıl Savaşı başladı."
+  ],
+  [
+   "Kan dolaşımı",
+   "William Harvey, kalbin kanı nasıl pompaladığını ve kanın vücutta bir döngü içinde dolaştığını gösterdi."
+  ],
+  [
+   "Tac Mahal",
+   "Agra’daki anıt mezarın inşası başladı. Yapı topluluğu 1653 dolaylarında tamamlandı."
+  ],
+  [
+   "Barış",
+   "Vestfalya Barışı Otuz Yıl Savaşı’nı bitirdi ve devletler arasındaki dinî anlaşmazlıkları çözdü."
+  ],
+  [
+   "Sarkaç",
+   "Christiaan Huygens, sarkaçlı saat yaparak zamanın daha hassas ölçülmesini sağladı."
+  ],
+  [
+   "Bilim topluluğu",
+   "Londra’daki bilim insanları düzenli fikir alışverişi için Royal Society’yi kurdu."
+  ],
+  [
+   "Bir damla",
+   "Antonie van Leeuwenhoek bir damla suda çıplak gözle görülemeyen canlılar keşfetti."
+  ],
+  [
+   "Işık hızı",
+   "Ole Rømer, Jüpiter’in uydularını gözlemleyerek ışığın yol almasının zaman gerektirdiğini gösterdi."
+  ],
+  [
+   "Elma",
+   "Isaac Newton, Principia’yı yayımladı. Tek bir yasa hem elmaların düşüşünü hem gezegenlerin hareketini açıklıyordu."
+  ],
+  [
+   "Haklar Bildirgesi",
+   "İngiltere’de Haklar Bildirgesi, hükümdarın yetkilerini yasayla sınırladı."
+  ],
+  [
+   "Avrupa yolculuğu",
+   "Büyük Petro zanaatları, gemi yapımını ve devlet yönetimini incelemek için Avrupa’ya gitti."
+  ],
+  [
+   "Birlik",
+   "İngiltere ve İskoçya birleşerek Büyük Britanya Krallığı’nı kurdu."
+  ],
+  [
+   "Buhar makinesi",
+   "Thomas Newcomen madenlerdeki suyu dışarı pompalamak için bir buhar makinesi kurdu."
+  ],
+  [
+   "Çiçekleme",
+   "Jenner aşısını geliştirmeden çok önce, çiçek hastalığına karşı çiçekleme yöntemi İngiltere’ye ulaştı."
+  ],
+  [
+   "Canlıların adları",
+   "Carl Linnaeus, Systema Naturae’nin ilk baskısını yayımladı. Çalışmaları daha sonra ikili bilimsel adlandırmayı yerleştirdi."
+  ],
+  [
+   "Pompeii",
+   "Vezüv’ün külleri altında kalan kentte kazılar başladı. Antik sokaklar yeniden gün yüzüne çıktı."
+  ],
+  [
+   "Ansiklopedi",
+   "Diderot ve d’Alembert, geniş bir okur kitlesi için bilgi derledikleri Encyclopédie’nin ilk cildini yayımladı."
+  ],
+  [
+   "Uçurtma",
+   "Benjamin Franklin yıldırımla elektrik arasındaki bağı ortaya koydu ve paratonerin kullanımını teşvik etti."
+  ],
+  [
+   "İplik eğirme makinesi",
+   "Spinning Jenny sayesinde tek işçi aynı anda çok sayıda iplik eğirebilir oldu."
+  ],
+  [
+   "Büyük Okyanus",
+   "James Cook, Büyük Okyanus’un haritasını çıkarmak üzere ilk seferine çıktı."
+  ],
+  [
+   "Watt’ın makinesi",
+   "James Watt, buhar makinelerinin sanayideki verimini artıran ayrı bir yoğuşturucunun patentini aldı."
+  ],
+  [
+   "Meclis",
+   "On üç koloni Bağımsızlık Bildirgesi’ni kabul ederek Amerika Birleşik Devletleri’ni kurdu."
+  ],
+  [
+   "Uranüs",
+   "William Herschel, Güneş Sistemi’nin o zaman bilinen sınırlarının ötesinde bir gezegen keşfetti."
+  ],
+  [
+   "Balon",
+   "Montgolfier kardeşlerin sıcak hava balonu ilk kez insanları havaya taşıdı."
+  ],
+  [
+   "Paris Antlaşması",
+   "Barış antlaşmasıyla ABD’nin bağımsızlığı tanındı ve savaş sona erdi."
+  ],
+  [
+   "Devrim",
+   "Parisliler 14 Temmuz’da Bastille’i bastı. Bu olay Fransız Devrimi’nde bir dönüm noktası oldu."
+  ],
+  [
+   "Metre",
+   "Fransa metrik sistemi kabul etti. Tüccarlar ortak bir uzunluk ölçüsüne kavuştu."
+  ],
+  [
+   "Aşı",
+   "Edward Jenner, sığır çiçeğiyle aşılamanın çiçek hastalığından koruyabildiğini gösterdi."
+  ],
+  [
+   "Haiti",
+   "Köleleştirilmiş insanlar başarılı bir ayaklanmanın ardından Haiti’de bağımsızlık ilan etti."
+  ],
+  [
+   "Napolyon",
+   "Napolyon Fransızların imparatoru oldu. Böylece imparatorluk dönemi başladı."
+  ],
+  [
+   "Köle ticareti",
+   "Britanya, kendi bayrağını taşıyan gemilerde köle ticaretini yasakladı."
+  ],
+  [
+   "Latin Amerika",
+   "Bağımsızlık hareketleri İspanya’nın Amerika’daki sömürgelerine yayıldı. 1825’e gelindiğinde harita değişmişti."
+  ],
+  [
+   "Viyana Kongresi",
+   "Napolyon’un yenilgisinden sonra Avrupa devletleri sınırları yeniden çizdi ve yeni bir düzen üzerinde anlaştı."
+  ],
+  [
+   "Rosetta Taşı",
+   "Jean-François Champollion, üç yazı sistemiyle işlenmiş bir taştan yararlanarak Mısır hiyerogliflerini çözdü."
+  ],
+  [
+   "Demir yolu",
+   "Stockton ile Darlington arasındaki demir yolu yolcu ve yük taşımacılığına açıldı."
+  ],
+  [
+   "Köleliğin kaldırılması",
+   "Britanya, imparatorluğun büyük bölümünde köleliği kaldıran yasayı kabul etti."
+  ],
+  [
+   "Fotoğraf",
+   "Louis Daguerre bir fotoğrafı metal levha üzerinde kalıcı hâle getirme yöntemini açıkladı."
+  ],
+  [
+   "Telgraf",
+   "Samuel Morse Washington’dan Baltimore’a tel üzerinden mesaj gönderdi. Haberler artık neredeyse anında iletilebiliyordu."
+  ],
+  [
+   "Neptün",
+   "Gök bilimciler bir gezegeni teleskopla gözlemlemeden önce konumunu matematiksel olarak hesapladı."
+  ],
+  [
+   "Halkların Baharı",
+   "Anayasa ve ulusların kendi kaderini tayin hakkı talepleriyle Avrupa’yı bir devrim dalgası sardı."
+  ],
+  [
+   "Kristal Saray",
+   "Londra’da makine çağının ürünlerini sergileyen Büyük Sergi dev bir cam salonda açıldı."
+  ],
+  [
+   "Japonya",
+   "Yüzyıllar süren kısıtlamaların ardından Kanagawa Antlaşması Japon limanlarını Amerikan gemilerine açtı."
+  ],
+  [
+   "Hastane",
+   "Florence Nightingale askerî bir hastanede hasta bakımını yeniden düzenleyerek modern hemşireliğin temellerini attı."
+  ],
+  [
+   "Darwin",
+   "Canlıların ortak atalardan geldiğini savunan Türlerin Kökeni yayımlandı."
+  ],
+  [
+   "İtalya",
+   "Birçok İtalyan devleti birleşerek İtalya Krallığı’nı kurdu."
+  ],
+  [
+   "Pasteur",
+   "Louis Pasteur, şarabı ısıtarak mikropların yol açtığı bozulmanın önlenebildiğini gösterdi. Yöntem daha sonra süte de uygulandı."
+  ],
+  [
+   "Köleliğin sonu",
+   "ABD İç Savaş’ın ardından köleliği kaldırdı."
+  ],
+  [
+   "Meiji",
+   "Meiji Restorasyonu Japonya’da yönetim, eğitim ve sanayide köklü değişimler başlattı."
+  ],
+  [
+   "Süveyş",
+   "Akdeniz ile Kızıldeniz’i birleştiren kanal Avrupa’dan Asya’ya giden yolu kısalttı."
+  ],
+  [
+   "Mendeleyev",
+   "Dmitri Mendeleyev elementleri periyodik tabloda sıraladı. Henüz keşfedilmeyenlere yer bıraktı."
+  ],
+  [
+   "Almanya",
+   "Alman devletleri tek bir imparatorluk altında birleşti."
+  ],
+  [
+   "Telefon",
+   "Alexander Graham Bell insan sesini tel üzerinden iletti."
+  ],
+  [
+   "Elektrik ışığı",
+   "Günlük kullanıma uygun akkor ampul elektrikli aydınlatmada dönüm noktası oldu."
+  ],
+  [
+   "Afrika’nın paylaşımı",
+   "Avrupa devletleri Afrikalılara danışmadan kıtadaki toprak taleplerinin kurallarını belirlemek üzere Berlin’de toplandı."
+  ],
+  [
+   "Eyfel Kulesi",
+   "Paris’te Dünya Fuarı için demir bir kule inşa edildi. Kule makine çağının simgesi oldu."
+  ],
+  [
+   "Kadınlara oy hakkı",
+   "Yeni Zelanda, kadınlara parlamento seçimlerinde oy hakkı tanıyan ilk özerk ülke oldu."
+  ],
+  [
+   "Sinema",
+   "Lumière kardeşler halka açık bir film gösterimi düzenledi."
+  ],
+  [
+   "X ışınları",
+   "Wilhelm Röntgen deri altındaki kemikleri görünür kılarak hekimlere vücudun içini incelemek için yeni bir yöntem sundu."
+  ],
+  [
+   "Olimpiyatlar",
+   "Atina ilk modern Olimpiyat Oyunları’na ev sahipliği yaptı."
+  ],
+  [
+   "Radyum",
+   "Marie ve Pierre Curie radyoaktiviteyi incelerken radyumu keşfetti."
+  ],
+  [
+   "Radyo",
+   "Guglielmo Marconi, Atlas Okyanusu’nun öte yakasından telsiz sinyali aldığını bildirdi."
+  ],
+  [
+   "İlk uçuş",
+   "Wright kardeşler motorlu bir uçakla kontrollü ve kesintisiz uçuş gerçekleştirdi."
+  ],
+  [
+   "Mucize yıl",
+   "Albert Einstein ışık, atomlar ve uzay ile zaman arasındaki ilişki üzerine makaleler yayımladı."
+  ],
+  [
+   "Otomobil",
+   "Ford, Model T’yi tanıttı. Böylece çok daha fazla aile otomobil alabilir oldu."
+  ],
+  [
+   "Güney Kutbu",
+   "Güney Kutbu’na ulaşan ilk keşif ekibine Roald Amundsen önderlik etti."
+  ],
+  [
+   "Panama",
+   "Ancon gemisi 15 Ağustos’ta Panama Kanalı’ndan geçti. Gemiler artık Güney Amerika’yı dolaşmak zorunda değildi."
+  ],
+  [
+   "I. Dünya Savaşı",
+   "Saraybosna’daki suikast onlarca ülkeyi içine alan bir savaşı tetikledi. Savaşın sonucunda dört imparatorluk yıkıldı."
+  ],
+  [
+   "Rus devrimleri",
+   "Rusya’da şubatta monarşi yıkıldı, ekimde Bolşevikler iktidarı ele geçirdi. Sovyetler Birliği’nin yolu açıldı."
+  ],
+  [
+   "Britanya’da oy hakkı",
+   "Britanya, belirli koşulları karşılayan 30 yaş ve üzeri kadınlara oy hakkı verdi."
+  ],
+  [
+   "Milletler Cemiyeti",
+   "Anlaşmazlıkları çözmek ve yeni bir dünya savaşını önlemek için Milletler Cemiyeti Misakı kabul edildi."
+  ],
+  [
+   "ABD’de oy hakkı",
+   "ABD Anayasası’nın 19. değişikliğiyle cinsiyet gerekçesiyle oy hakkının engellenmesi yasaklandı."
+  ],
+  [
+   "Tutankamon",
+   "Howard Carter kasım ayında firavunun neredeyse bozulmamış mezarını keşfetti. Mezar Antik Mısır yaşamına ışık tuttu."
+  ],
+  [
+   "İnsülin",
+   "İlk başarılı insülin tedavisi diyabetli bir gence uygulandı. Bu, hastalar için büyük bir gelişmeydi."
+  ],
+  [
+   "SSCB",
+   "30 Aralık’ta dört cumhuriyet birleşerek Sovyetler Birliği’ni kurdu."
+  ],
+  [
+   "Atlantik uçuşu",
+   "Charles Lindbergh, 20–21 Mayıs’ta Spirit of St. Louis uçağıyla New York’tan Paris’e durmaksızın uçtu."
+  ],
+  [
+   "Penisilin",
+   "Alexander Fleming bir küfün bakteri gelişimini engellediğini fark etti. Bu gözlem penisilinin keşfini sağladı."
+  ],
+  [
+   "Galaksiler",
+   "Edwin Hubble galaksilerin uzaklıklarıyla bizden uzaklaşma hızları arasındaki ilişkiyi gösterdi. Bu, evrenin genişlediğine kanıttı."
+  ],
+  [
+   "Büyük Buhran",
+   "ABD borsası çöktü. Küresel ekonomik kriz milyonlarca insanı işsiz bıraktı."
+  ],
+  [
+   "Plüton",
+   "Clyde Tombaugh, Plüton’u keşfetti. Gök bilimciler daha sonra onu cüce gezegen olarak sınıflandırdı."
+  ],
+  [
+   "Diktatörlük",
+   "Adolf Hitler Almanya şansölyesi oldu. Ardından diktatörlük ve dünya savaşı geldi."
+  ],
+  [
+   "Televizyon",
+   "BBC Londra’da düzenli yüksek çözünürlüklü televizyon yayınlarına başladı."
+  ],
+  [
+   "Nükleer fisyon",
+   "Otto Hahn ve Fritz Strassmann’ın deneyleri sayesinde Lise Meitner ve Otto Frisch uranyum çekirdeklerinin nasıl bölündüğünü açıkladı."
+  ],
+  [
+   "II. Dünya Savaşı",
+   "Almanya 1 Eylül’de Polonya’yı işgal etti. Avrupa’da II. Dünya Savaşı başladı."
+  ],
+  [
+   "Pearl Harbor",
+   "Japonya 7 Aralık’ta Hawaii’deki Amerikan üssüne saldırdı. ABD savaşa girdi."
+  ],
+  [
+   "Holokost",
+   "Nazi yetkilileri Avrupa Yahudilerine yönelik soykırımı koordine etmek için Wannsee’de toplandı. Holokost’ta yaklaşık altı milyon Yahudi öldürüldü."
+  ],
+  [
+   "Stalingrad",
+   "Kuşatma altındaki son Alman birlikleri 2 Şubat’ta Kızıl Ordu’ya teslim oldu. Bu, Doğu Cephesi’nde bir dönüm noktasıydı."
+  ],
+  [
+   "Birleşmiş Milletler",
+   "BM Antlaşması 26 Haziran’da imzalandı ve 24 Ekim’de yürürlüğe girdi."
+  ],
+  [
+   "Hiroşima ve Nagazaki",
+   "ABD ağustosta iki Japon kentine atom bombası attı. Japonya kısa süre sonra teslim oldu."
+  ],
+  [
+   "Transistör",
+   "Bell Labs araştırmacıları bilgisayarları ve telefonları dönüştürecek küçük bir elektronik anahtarı tanıttı."
+  ],
+  [
+   "Hindistan",
+   "Britanya Hindistanı bağımsızlığını kazandı ve Hindistan ile Pakistan’a bölündü."
+  ],
+  [
+   "İnsan hakları",
+   "BM, 10 Aralık’ta İnsan Hakları Evrensel Bildirgesi’ni kabul etti."
+  ],
+  [
+   "DSÖ",
+   "Dünya Sağlık Örgütü, hastalıklarla uluslararası mücadeleyi koordine etmek için 7 Nisan’da çalışmaya başladı."
+  ],
+  [
+   "Çin",
+   "Mao Zedong, 1 Ekim’de Tiananmen Meydanı’nda Çin Halk Cumhuriyeti’ni ilan etti."
+  ],
+  [
+   "NATO",
+   "Batılı ülkeler 4 Nisan’da herhangi bir üyeye yönelik saldırıya karşı ortak savunma taahhüdü içeren antlaşmayı imzaladı."
+  ],
+  [
+   "Kore",
+   "Kore Savaşı başladı. Ateşkesin ardından barış antlaşması imzalanmadı, yarımada bölünmüş kaldı."
+  ],
+  [
+   "DNA",
+   "Watson ve Crick, Rosalind Franklin ve ekibinin önemli X ışını çalışmalarından yararlanarak DNA’nın çift sarmal yapısını açıkladı."
+  ],
+  [
+   "Everest",
+   "Edmund Hillary ile Tenzing Norgay 29 Mayıs’ta dünyanın en yüksek zirvesine doğrulanmış ilk tırmanışı gerçekleştirdi."
+  ],
+  [
+   "Çocuk felci",
+   "Jonas Salk’ın çocuk felci aşısının etkili olduğu açıklandı. Çocuklar için toplu aşılama başladı."
+  ],
+  [
+   "Roma Antlaşması",
+   "Altı Avrupa ülkesi ortak pazar kuran antlaşmayı imzaladı. Böylece AB’nin temellerinden biri atıldı."
+  ],
+  [
+   "Sputnik 1",
+   "SSCB 4 Ekim’de ilk yapay uyduyu fırlatarak uzay çağını başlattı."
+  ],
+  [
+   "Lazer",
+   "Theodore Maiman 16 Mayıs’ta ilk lazeri çalıştırdı. Lazer daha sonra tıp, sanayi ve iletişimde kullanıldı."
+  ],
+  [
+   "Afrika Yılı",
+   "Sömürge imparatorlukları hızla dağılırken 17 Afrika ülkesi bağımsızlığını kazandı."
+  ],
+  [
+   "Uzayda ilk insan",
+   "Yuri Gagarin 12 Nisan’da Vostok 1 ile Dünya çevresindeki turunu 108 dakikada tamamladı."
+  ],
+  [
+   "Berlin Duvarı",
+   "13 Ağustos’ta yapımına başlanan duvar Berlin’de aileleri onlarca yıl birbirinden ayırdı."
+  ],
+  [
+   "Küba Füze Krizi",
+   "ABD ve SSCB Küba yüzünden nükleer savaşın eşiğine geldi. Ekim ayındaki kriz görüşmelerle sona erdi."
+  ],
+  [
+   "Medeni haklar",
+   "ABD Medeni Haklar Yasası halka açık yerlerde ve istihdamda ırk ayrımcılığını yasakladı, okullardaki ayrımın kaldırılmasına katkı sağladı."
+  ],
+  [
+   "Kalp nakli",
+   "Christiaan Barnard 3 Aralık’ta Cape Town’da insandan insana ilk kalp naklini gerçekleştirdi."
+  ],
+  [
+   "Ay’a iniş",
+   "Neil Armstrong 20 Temmuz’da Ay’da yürüyen ilk insan oldu. Apollo 11 görevinde Buzz Aldrin de ona katıldı."
+  ],
+  [
+   "ARPANET",
+   "29 Ekim’de Kaliforniya’daki iki bilgisayar arasında ilk ARPANET mesajı iletildi. Bu, internet tarihinde bir dönüm noktasıydı."
+  ],
+  [
+   "Buğday",
+   "Norman Borlaug milyonların beslenmesine katkı sağlayan buğday çeşitleri üzerindeki çalışmalarıyla Nobel Barış Ödülü’nü aldı."
+  ],
+  [
+   "E-posta",
+   "Ray Tomlinson ağ üzerinden e-posta gönderdi. Kullanıcı adını bilgisayar adından ayırmak için @ işaretini seçti."
+  ],
+  [
+   "Voyager",
+   "İki Voyager sondası dış gezegenlere doğru yola çıktı. Yanlarında Dünya’dan sesler içeren altın plaklar vardı."
+  ],
+  [
+   "Tüp bebek",
+   "Dünyanın ilk tüp bebeği Louise Brown 25 Temmuz’da doğdu."
+  ],
+  [
+   "Çin’de reformlar",
+   "Deng Xiaoping Çin ekonomisini dönüştüren piyasa reformlarını başlattı."
+  ],
+  [
+   "Çiçek hastalığı",
+   "DSÖ çiçek hastalığının kökünün kazındığını açıkladı. Dünya çapında yok edilen ilk insan hastalığı oldu."
+  ],
+  [
+   "Kişisel bilgisayar",
+   "IBM 12 Ağustos’ta PC’yi tanıtarak masaüstü bilgisayarlar için bir standart belirledi."
+  ],
+  [
+   "Cep telefonu",
+   "Motorola’nın DynaTAC modeli satışa sunulan ilk elde taşınabilir cep telefonu oldu."
+  ],
+  [
+   "Çernobil",
+   "26 Nisan’da Çernobil’de bir reaktör patladı. Radyoaktif bir bulut Avrupa’yı katetti."
+  ],
+  [
+   "Ozon",
+   "Ozon tabakasına zarar veren maddelerin kullanımına aşamalı olarak son vermek için 16 Eylül’de Montreal Protokolü imzalandı."
+  ],
+  [
+   "World Wide Web",
+   "Tim Berners-Lee belgeleri hipermetinle birbirine bağlamayı önererek Web’in temellerini attı."
+  ],
+  [
+   "Duvarın yıkılışı",
+   "9 Kasım’da Berlinliler sınırı geçip duvarı sökmeye başladı."
+  ],
+  [
+   "Mandela",
+   "Nelson Mandela 27 yıl hapis yattıktan sonra 11 Şubat’ta serbest kaldı. Daha sonra Güney Afrika cumhurbaşkanı oldu."
+  ],
+  [
+   "Hubble",
+   "Hubble Uzay Teleskobu uzak galaksileri atmosferin dışından gözlemlemek üzere 24 Nisan’da fırlatıldı."
+  ],
+  [
+   "SSCB’nin dağılması",
+   "26 Aralık’ta Sovyetler Birliği resmen sona erdi. Yerini bağımsız devletler aldı."
+  ],
+  [
+   "Linux",
+   "Linus Torvalds bugün telefonlarda ve sunucularda kullanılan işletim sistemi çekirdeğinin kaynak kodunu yayımladı."
+  ],
+  [
+   "Manş Tüneli",
+   "Britanya ve Fransa’yı deniz altından demir yoluyla birbirine bağlayan Manş Tüneli 6 Mayıs’ta açıldı."
+  ],
+  [
+   "Dolly",
+   "Bilim insanları yetişkin bir hayvanın hücresinden Dolly adlı koyunu klonladı. Haber ertesi yıl duyuruldu."
+  ],
+  [
+   "Uzay istasyonu",
+   "Uluslararası Uzay İstasyonu’nun ilk modülü Zarya 20 Kasım’da fırlatıldı."
+  ],
+  [
+   "Vikipedi",
+   "Okurlarının yazdığı özgür ansiklopedi 15 Ocak’ta açıldı."
+  ],
+  [
+   "11 Eylül",
+   "Kaçırılan uçaklar New York’taki binalara ve Pentagon’a çarptı. Saldırılar havacılığı ve dünya siyasetini değiştirdi."
+  ],
+  [
+   "Avro",
+   "1 Ocak’ta on iki ülke avro banknot ve madeni paralarını dolaşıma soktu."
+  ],
+  [
+   "İnsan genomu",
+   "Bilim insanları insan DNA’sının neredeyse tamamının haritasını çıkaran İnsan Genomu Projesi’nin tamamlandığını duyurdu."
+  ],
+  [
+   "iPhone",
+   "Apple 29 Haziran’da ilk iPhone’u satışa sunarak dokunmatik ekranlı akıllı telefonları yaygınlaştırdı."
+  ],
+  [
+   "Çarpıştırıcı",
+   "Cenevre yakınlarında Büyük Hadron Çarpıştırıcısı çalışmaya başladı. Bilim insanları daha sonra Higgs bozonunu burada keşfetti."
+  ],
+  [
+   "Gen düzenleme",
+   "Jennifer Doudna ve Emmanuelle Charpentier daha sonra Nobel Ödülü kazanacakları CRISPR gen düzenleme yöntemini açıkladı."
+  ],
+  [
+   "Kuyruklu yıldıza iniş",
+   "Philae 12 Kasım’da 67P’ye konarak bir kuyruklu yıldıza ilk yumuşak inişi gerçekleştirdi."
+  ],
+  [
+   "Yakından Plüton",
+   "New Horizons 14 Temmuz’da Plüton’un yakınından geçen ilk uzay aracı oldu."
+  ],
+  [
+   "Kütle çekim dalgaları",
+   "LIGO 14 Eylül’de iki kara deliğin birleşmesinden doğan uzay-zaman dalgalanmalarını saptadı. Keşif ertesi yıl duyuruldu."
+  ],
+  [
+   "Paris Anlaşması",
+   "12 Aralık’ta ülkeler küresel ısınmayı sınırlamak için birlikte çalışma konusunda anlaştı."
+  ],
+  [
+   "Kara delik",
+   "Küresel bir teleskop ağı 10 Nisan’da bir kara deliğin gölgesinin ilk görüntüsünü yayımladı. Kara delik M87 galaksisindeydi."
+  ],
+  [
+   "Pandemi",
+   "DSÖ 11 Mart’ta COVID-19’u pandemi olarak nitelendirdi."
+  ],
+  [
+   "Aşılar",
+   "COVID-19’a karşı ilk mRNA aşılarına salgının başlamasından bir yıl bile geçmeden aralık ayında izin verildi."
+  ],
+  [
+   "James Webb",
+   "James Webb Uzay Teleskobu 25 Aralık’ta katlı hâlde fırlatıldı. Altın kaplı aynası ilk galaksileri gözlemlemek üzere daha sonra açıldı."
+  ],
+  [
+   "ChatGPT",
+   "ChatGPT 30 Kasım’da herkese açıldı. Geniş kitleler yapay zekâyla sohbet etme olanağına kavuştu."
+  ],
+  [
+   "Orion",
+   "Artemis I görevi kapsamında insansız Orion uzay aracı 16 Kasım’da Ay’ın çevresini dolaşıp dönmek üzere fırlatıldı."
+  ]
+ ],
+ "numbers": [
+  [
+   "1 cm = ? mm",
+   "Bir santimetre kaç milimetredir?",
+   [
+    "10 mm",
+    "100 mm",
+    "0,1 mm",
+    "5 mm"
+   ],
+   "5 cm = 50 mm",
+   "Milimetre cinsinden uzunluğu santimetre sayısına böl.",
+   "50 ÷ 5 = 10 mm"
+  ],
+  [
+   "2 m 35 cm",
+   "2 m 35 cm uzunluğundaki kurdele kaç santimetredir?",
+   [
+    "235 cm",
+    "205 cm",
+    "55 cm",
+    "2 035 cm"
+   ],
+   "L (cm) = a (m) × 100 + b (cm)",
+   "Önce metreyi santimetreye çevir, sonra kalan santimetreleri ekle.",
+   "2 × 100 + 35 = 235 cm"
+  ],
+  [
+   "1,5 L = ? mL",
+   "Bir buçuk litre meyve suyu kaç mililitredir?",
+   [
+    "1 500 mL",
+    "150 mL",
+    "15 000 mL",
+    "1 050 mL"
+   ],
+   "V (mL) = V (L) × 1 000",
+   "Litre sayısını binle çarp.",
+   "1,5 × 1 000 = 1 500 mL"
+  ],
+  [
+   "1 h 45 min",
+   "Bir saat 45 dakika süren film toplam kaç dakikadır?",
+   [
+    "105 min",
+    "145 min",
+    "75 min",
+    "115 min"
+   ],
+   "t (min) = 60 × t (h)",
+   "Bir saati dakikaya çevirip kalan süreyi ekle.",
+   "60 + 45 = 105 min"
+  ],
+  [
+   "¾ kg = ? g",
+   "Bir tarif için ¾ kg un gerekiyor. Kaç gram un kullanmalısın?",
+   [
+    "750 g",
+    "250 g",
+    "340 g",
+    "700 g"
+   ],
+   "m × a/b = (m ÷ b) × a",
+   "Bin gramı dört eşit parçaya böl, üçünü al.",
+   "1 000 ÷ 4 × 3 = 750 g"
+  ],
+  [
+   "¼ × 28",
+   "28 öğrencinin dörtte biri okula bisikletle geldi. Bu kaç kişi eder?",
+   [
+    "7",
+    "4",
+    "14",
+    "8"
+   ],
+   "n × a/b",
+   "Toplam öğrenci sayısını dört eşit gruba ayır.",
+   "28 ÷ 4 = 7"
+  ],
+  [
+   "%10 × 350",
+   "350 ₾ değerindeki sırt çantasına %10 indirim yapılırsa kaç lari tasarruf edersin?",
+   [
+    "35 ₾",
+    "315 ₾",
+    "3,5 ₾",
+    "30 ₾"
+   ],
+   "D = P × p / 100",
+   "İlk fiyatı indirim yüzdesiyle çarpıp 100’e böl.",
+   "350 × 10 / 100 = 35 ₾"
+  ],
+  [
+   "18 − 2 × 5",
+   "İşlem önceliğine göre sonuç kaçtır?",
+   [
+    "8",
+    "80",
+    "16",
+    "10"
+   ],
+   "a − b × c = a − (b × c)",
+   "Çıkarmadan önce çarpma işlemini yap.",
+   "18 − 10 = 8"
+  ],
+  [
+   "6, 8, 10",
+   "Üç günde sırasıyla 6, 8 ve 10 km yürüdün. Günlük ortalaman kaç kilometre?",
+   [
+    "8 km",
+    "24 km",
+    "6 km",
+    "9 km"
+   ],
+   "x̄ = Σx / n",
+   "Mesafeleri toplayıp gün sayısına böl.",
+   "(6 + 8 + 10) / 3 = 8 km"
+  ],
+  [
+   "x + 17 = 41",
+   "x hangi sayıyı temsil ediyor?",
+   [
+    "24",
+    "58",
+    "34",
+    "26"
+   ],
+   "x + a = b  →  x = b − a",
+   "Her iki taraftan da aynı sabiti çıkar.",
+   "41 − 17 = 24"
+  ],
+  [
+   "a = 6 cm",
+   "Bir kenarı 6 cm olan karenin çevresi kaç santimetredir?",
+   [
+    "24 cm",
+    "36 cm",
+    "12 cm",
+    "18 cm"
+   ],
+   "P = 4 × a",
+   "Dört eşit kenarın uzunluklarını topla.",
+   "4 × 6 = 24 cm"
+  ],
+  [
+   "5 m × 4 m",
+   "Dikdörtgen bir odanın boyu 5 m, eni 4 m. Taban alanı kaç metrekaredir?",
+   [
+    "20 m²",
+    "18 m²",
+    "9 m²",
+    "25 m²"
+   ],
+   "S = a × b",
+   "Boyu enle çarp.",
+   "5 × 4 = 20 m²"
+  ],
+  [
+   "r = 7 cm",
+   "Yarıçapı 7 cm olan dairesel kapağın çapı kaç santimetredir?",
+   [
+    "14 cm",
+    "3,5 cm",
+    "7 cm",
+    "21 cm"
+   ],
+   "D = 2 × r",
+   "Çap merkezden geçer ve iki yarıçap uzunluğundadır.",
+   "2 × 7 = 14 cm"
+  ],
+  [
+   "∠A + ∠B + ∠C",
+   "Düzlemde bir üçgenin iç açıları toplamı kaç derecedir?",
+   [
+    "180°",
+    "90°",
+    "270°",
+    "360°"
+   ],
+   "∠A + ∠B + ∠C = 360° / 2",
+   "Bir köşegen dikdörtgeni iki eş üçgene ayırır.",
+   "360° ÷ 2 = 180°"
+  ],
+  [
+   "a × a × a",
+   "Küpün kaç kare yüzü vardır?",
+   [
+    "6",
+    "8",
+    "12",
+    "4"
+   ],
+   "□ ↔ □",
+   "Bir kutu düşün. Alt ve üst dâhil karşılıklı yüz çiftlerini say.",
+   "2 + 2 + 2 = 6"
+  ],
+  [
+   "m = 1 kg",
+   "Yoğunluğu 1 kg/L olan 1 kg su kaç litre yer kaplar?",
+   [
+    "1 L",
+    "0,1 L",
+    "10 L",
+    "0,5 L"
+   ],
+   "V = m / ρ",
+   "Kütleyi yoğunluğa böl.",
+   "1 kg ÷ 1 kg/L = 1 L"
+  ],
+  [
+   "60 km/h · 2 h",
+   "Bir otomobil iki saat boyunca sabit 60 km/h hızla giderse kaç kilometre yol alır?",
+   [
+    "120 km",
+    "30 km",
+    "62 km",
+    "180 km"
+   ],
+   "s = v × t",
+   "Hızı yolculuk süresiyle çarp.",
+   "60 × 2 = 120 km"
+  ],
+  [
+   "−3 °C + 8 °C",
+   "Sabah hava −3 °C idi. Sıcaklık 8 derece arttı. Şimdi kaç derece?",
+   [
+    "5 °C",
+    "11 °C",
+    "−5 °C",
+    "−11 °C"
+   ],
+   "T₂ = T₁ + ΔT",
+   "Sıfırın altındaki başlangıç değerinden artış kadar yukarı çık.",
+   "−3 + 8 = 5 °C"
+  ],
+  [
+   "🌍 · 24 h",
+   "Dünya’nın hangi hareketi gece ve gündüzü oluşturur?",
+   [
+    "Kendi ekseninde dönmesi",
+    "Güneş çevresinde dolanması",
+    "Ay çevresinde dolanması",
+    "Yörünge değiştirmesi"
+   ],
+   "☀ → 🌍",
+   "Bir kürenin yarısını aydınlatan bir lamba düşün. Küredeki bir nokta her gün nasıl aydınlığa çıkıp yeniden karanlığa döner?",
+   "Dünya kendi ekseninde döner. Bir nokta Güneş’e dönükken gündüz, Güneş’i görmediğinde gece yaşanır."
+  ],
+  [
+   "12 km / 3 h",
+   "Bir yürüyüşçü 3 saatte 12 km yol alıyor. Ortalama sürati nedir?",
+   [
+    "4 km/h",
+    "36 km/h",
+    "9 km/h",
+    "6 km/h"
+   ],
+   "v = s / t",
+   "Alınan yolu toplam süreye böl.",
+   "12 ÷ 3 = 4 km/h"
+  ],
+  [
+   "1″ = ? cm",
+   "Bir inç tam olarak kaç santimetredir?",
+   [
+    "2,54 cm",
+    "2,45 cm",
+    "25,4 cm",
+    "0,254 cm"
+   ],
+   "L (cm) = L (mm) / 10",
+   "Bir inç 25,4 mm’dir. Milimetreyi santimetreye çevir.",
+   "25,4 ÷ 10 = 2,54 cm"
+  ],
+  [
+   "1 m ≈ ? ft",
+   "Bir metre uluslararası ölçüye göre kaç fit eder? İki ondalık basamağa yuvarla.",
+   [
+    "3,28",
+    "0,30",
+    "2,54",
+    "3,05"
+   ],
+   "L (ft) = L (m) / 0,3048",
+   "Metre cinsinden uzunluğu bir fitin metre karşılığına böl.",
+   "1 ÷ 0,3048 ≈ 3,28 ft"
+  ],
+  [
+   "1 km ≈ ? mi",
+   "Bir kilometre kaç kara milidir? İki ondalık basamağa yuvarla.",
+   [
+    "0,62",
+    "1,61",
+    "0,54",
+    "1,85"
+   ],
+   "L (mi) = L (km) / 1,609344",
+   "Mesafeyi bir milin kilometre karşılığına böl.",
+   "1 ÷ 1,609344 ≈ 0,62 mi"
+  ],
+  [
+   "1 m³ = ? L",
+   "İç ayrıtları 1 m olan küp biçimli bir depo kaç litre su alır?",
+   [
+    "1 000 L",
+    "100 L",
+    "10 L",
+    "10 000 L"
+   ],
+   "V = a³",
+   "Ayrıtı desimetreye çevir. Her desimetreküp bir litre alır.",
+   "10³ dm³ = 1 000 L"
+  ],
+  [
+   "1 ha = ? m²",
+   "Bir hektar kaç metrekaredir?",
+   [
+    "10 000 m²",
+    "100 m²",
+    "1 000 m²",
+    "100 000 m²"
+   ],
+   "S = a²",
+   "Kenarları 100 m olan kare biçiminde bir tarla düşün.",
+   "100 × 100 = 10 000 m²"
+  ],
+  [
+   "120 ₾ · −%25",
+   "120 ₾ değerindeki ceket için %25 indirimden sonra ne kadar ödersin?",
+   [
+    "90 ₾",
+    "30 ₾",
+    "95 ₾",
+    "100 ₾"
+   ],
+   "P₂ = P₁ × (1 − p / 100)",
+   "Fiyatı indirimden sonra ödenecek oranla çarp.",
+   "120 × 0,75 = 90 ₾"
+  ],
+  [
+   "3x − 7 = 14",
+   "x kaçtır?",
+   [
+    "7",
+    "3",
+    "21",
+    "9"
+   ],
+   "ax − b = c  →  x = (c + b) / a",
+   "İki tarafa da aynı sabiti ekle, sonra x’in katsayısına böl.",
+   "(14 + 7) ÷ 3 = 7"
+  ],
+  [
+   "2 : 3",
+   "Kuru yemiş ve kuru üzüm kütlece 2’ye 3 oranında karıştırılıyor. 500 g karışımda kaç gram kuru yemiş vardır?",
+   [
+    "200 g",
+    "300 g",
+    "250 g",
+    "100 g"
+   ],
+   "m₁ = m × a / (a + b)",
+   "Kütleyi toplam pay sayısına bölüp kuru yemişin payıyla çarp.",
+   "500 × 2 / (2 + 3) = 200 g"
+  ],
+  [
+   "2, 6, 18, 54, …",
+   "Her terim aynı sayıyla çarpılıyor. Sıradaki terim kaçtır?",
+   [
+    "162",
+    "108",
+    "72",
+    "216"
+   ],
+   "aₙ₊₁ = aₙ × q",
+   "Bir terimi öncekine böl. Son terimi bulduğun oranla çarp.",
+   "54 × (6 ÷ 2) = 162"
+  ],
+  [
+   "√144",
+   "144’ün esas karekökü kaçtır?",
+   [
+    "12",
+    "−12",
+    "14",
+    "72"
+   ],
+   "√a = x ⇔ x² = a, x ≥ 0",
+   "Karesi 144 olan, negatif olmayan sayıyı bul.",
+   "12² = 144 → √144 = 12"
+  ],
+  [
+   "3 m · 4 m",
+   "Dik kenarları 3 m ve 4 m olan bir dik üçgenin hipotenüsü kaç metredir?",
+   [
+    "5 m",
+    "7 m",
+    "6 m",
+    "25 m"
+   ],
+   "c = √(a² + b²)",
+   "Dik kenarların karelerini toplayıp karekökünü al.",
+   "√(3² + 4²) = √25 = 5 m"
+  ],
+  [
+   "π ≈ ?",
+   "π sayısı iki ondalık basamağa yuvarlanınca kaç olur?",
+   [
+    "3,14",
+    "3,41",
+    "3,15",
+    "2,72"
+   ],
+   "π = L / D",
+   "Çemberin uzunluğunu çapına böl. Yaklaşık değer için 22’yi 7’ye bölmeyi dene.",
+   "π = 3,14159… ≈ 3,14"
+  ],
+  [
+   "b = 8, h = 5",
+   "Tabanı 8 cm, yüksekliği 5 cm olan üçgenin alanı kaç santimetrekaredir?",
+   [
+    "20 cm²",
+    "40 cm²",
+    "13 cm²",
+    "26 cm²"
+   ],
+   "S = b × h / 2",
+   "Tabanla ona dik yüksekliği çarpıp ikiye böl.",
+   "8 × 5 / 2 = 20 cm²"
+  ],
+  [
+   "a = 3 cm",
+   "Ayrıtı 3 cm olan küpün hacmi nedir?",
+   [
+    "27 cm³",
+    "9 cm³",
+    "18 cm³",
+    "54 cm³"
+   ],
+   "V = a³",
+   "Ayrıt uzunluğunun küpünü al.",
+   "3³ = 27 cm³"
+  ],
+  [
+   "1 : 50 000",
+   "1/50 000 ölçekli haritada bir patika 4 cm. Gerçekte kaç kilometredir?",
+   [
+    "2 km",
+    "20 km",
+    "200 m",
+    "500 m"
+   ],
+   "L = l × n",
+   "Haritadaki uzunluğu ölçeğin paydasıyla çarp, sonra santimetreyi kilometreye çevir.",
+   "4 × 50 000 = 200 000 cm = 2 km"
+  ],
+  [
+   "ρ = 0,8 kg/L",
+   "Yoğunluğu 0,8 kg/L olan 1 kg yağ kaç litre yer kaplar?",
+   [
+    "1,25 L",
+    "0,8 L",
+    "1 L",
+    "1,8 L"
+   ],
+   "V = m / ρ",
+   "Kilogram cinsinden kütleyi kg/L cinsinden yoğunluğa böl.",
+   "1 ÷ 0,8 = 1,25 L"
+  ],
+  [
+   "g ≈ ?",
+   "Dünya yüzeyine yakın serbest düşme ivmesi yaklaşık kaçtır?",
+   [
+    "9,8 m/s²",
+    "1,6 m/s²",
+    "98 m/s²",
+    "3,6 m/s²"
+   ],
+   "g = 2h / t²",
+   "İlk hızsız bırakılan cisim ilk saniyede yaklaşık 4,9 m düşer. Hava direncini yok say.",
+   "h ≈ 4,9 m, t = 1 s → 2 × 4,9 / 1² = 9,8 m/s²"
+  ],
+  [
+   "m = 5 kg",
+   "g = 9,8 m/s² ise 5 kg kütleli sırt çantasına etki eden yer çekimi kuvveti nedir?",
+   [
+    "49 N",
+    "5 N",
+    "14,8 N",
+    "0,51 N"
+   ],
+   "F = m × g",
+   "Kütleyi yer çekimi ivmesiyle çarp.",
+   "5 × 9,8 = 49 N"
+  ],
+  [
+   "72 km/h",
+   "72 km/h kaç m/s eder?",
+   [
+    "20 m/s",
+    "26 m/s",
+    "7,2 m/s",
+    "36 m/s"
+   ],
+   "v (m/s) = v (km/h) / 3,6",
+   "Kilometreyi metreye, saati saniyeye çevir veya hızı 3,6’ya böl.",
+   "72 ÷ 3,6 = 20 m/s"
+  ],
+  [
+   "U = 12 V",
+   "Uçları arasında 12 V gerilim olan 4 Ω dirençten kaç amper akım geçer?",
+   [
+    "3 A",
+    "48 A",
+    "8 A",
+    "0,33 A"
+   ],
+   "I = U / R",
+   "Ohm yasasına göre gerilimi dirence böl.",
+   "12 ÷ 4 = 3 A"
+  ],
+  [
+   "55″ ≈ ? cm",
+   "55 inçlik televizyonun ekran köşegeni kaç santimetredir? Bir ondalık basamağa yuvarla.",
+   [
+    "139,7 cm",
+    "125,4 cm",
+    "135,5 cm",
+    "152,4 cm"
+   ],
+   "L (cm) = L (in) × 2,54",
+   "İnç cinsinden köşegeni bir inçin santimetre karşılığıyla çarp.",
+   "55 × 2,54 = 139,7 cm"
+  ],
+  [
+   "90 km/h ≈ ? mph",
+   "Hız göstergesi 90 km/h gösteriyor. En yakın tam sayıya yuvarlayınca saatte kaç mil eder?",
+   [
+    "56",
+    "145",
+    "48",
+    "62"
+   ],
+   "v (mph) = v (km/h) / 1,609344",
+   "Hızı bir milin kilometre karşılığına böl.",
+   "90 ÷ 1,609344 ≈ 56 mph"
+  ],
+  [
+   "68 °F = ? °C",
+   "68 °F kaç santigrat derecedir?",
+   [
+    "20 °C",
+    "36 °C",
+    "25 °C",
+    "17 °C"
+   ],
+   "°C = (°F − 32) × 5 / 9",
+   "Önce ölçek farkını çıkar, sonra 5/9 ile çarp.",
+   "(68 − 32) × 5 / 9 = 20 °C"
+  ],
+  [
+   "0,75 g/cm³",
+   "0,75 g/cm³ yoğunluk kaç kg/m³ eder?",
+   [
+    "750 kg/m³",
+    "75 kg/m³",
+    "7 500 kg/m³",
+    "0,75 kg/m³"
+   ],
+   "ρ (kg/m³) = ρ (g/cm³) × 1 000",
+   "Bir metreküpte bir milyon santimetreküp, bir kilogramda bin gram vardır.",
+   "0,75 × 1 000 = 750 kg/m³"
+  ],
+  [
+   "1 ms = ? μs",
+   "Bir milisaniye kaç mikrosaniyedir?",
+   [
+    "1 000",
+    "100",
+    "1 000 000",
+    "0,001"
+   ],
+   "1 ms = 10⁻³ s, 1 μs = 10⁻⁶ s",
+   "İki birimi de saniye olarak yazıp ilkini ikinciye böl.",
+   "10⁻³ ÷ 10⁻⁶ = 1 000"
+  ],
+  [
+   "x² − 5x + 6 = 0",
+   "Bu denklemin büyük kökü kaçtır?",
+   [
+    "3",
+    "2",
+    "5",
+    "6"
+   ],
+   "x² − (a + b)x + ab = 0",
+   "Toplamı 5, çarpımı 6 olan iki sayı bul.",
+   "(x − 2)(x − 3) = 0 → max(2, 3) = 3"
+  ],
+  [
+   "+%20 → −%20",
+   "Bir fiyat önce %20 artıp sonra %20 azalıyor. İlk fiyata göre değişim nedir?",
+   [
+    "−%4",
+    "%0",
+    "+%4",
+    "−%8"
+   ],
+   "P₂ = P₁ × (1 + p/100) × (1 − p/100)",
+   "Her yüzdeyi o anki fiyata uygula. 100 ile başlamayı dene.",
+   "1,2 × 0,8 − 1 = −0,04 = −%4"
+  ],
+  [
+   "log₂ 32",
+   "32’nin 2 tabanında logaritması kaçtır?",
+   [
+    "5",
+    "4",
+    "6",
+    "16"
+   ],
+   "logₐ b = x ⇔ aˣ = b",
+   "2’nin hangi kuvvetinin 32 olduğunu bul.",
+   "2⁵ = 32 → log₂ 32 = 5"
+  ],
+  [
+   "2 × 🪙",
+   "İki dengeli madeni para bağımsız olarak atılıyor. Yalnızca birinin yazı gelme olasılığı nedir?",
+   [
+    "1/2",
+    "1/4",
+    "3/4",
+    "1/3"
+   ],
+   "P = n / N",
+   "Tüm sıralı sonuçları yazıp tek yazı içerenleri say.",
+   "2 / 4 = 1/2"
+  ],
+  [
+   "y = 2x − 3",
+   "Doğru, x eksenini hangi x değerinde keser?",
+   [
+    "1,5",
+    "−3",
+    "3",
+    "−1,5"
+   ],
+   "y = kx + b, y = 0 → x = −b/k",
+   "y yerine sıfır koyup x’i bul.",
+   "2x − 3 = 0 → x = 3/2 = 1,5"
+  ],
+  [
+   "D = 10 cm",
+   "Çapı 10 cm olan tekerlek kaymadan dönüyor. Bir turda kaç santimetre gider? π ≈ 3,14 al.",
+   [
+    "31,4 cm",
+    "62,8 cm",
+    "78,5 cm",
+    "15,7 cm"
+   ],
+   "L = π × D",
+   "Bir turda alınan yol tekerleğin çevresi kadardır.",
+   "3,14 × 10 = 31,4 cm"
+  ],
+  [
+   "r = 4 m",
+   "Yarıçapı 4 m olan dairenin alanı π cinsinden nedir?",
+   [
+    "16π m²",
+    "8π m²",
+    "4π m²",
+    "32π m²"
+   ],
+   "S = πr²",
+   "Yarıçapın karesini π ile çarp.",
+   "π × 4² = 16π m²"
+  ],
+  [
+   "⬡ · n = 6",
+   "Düzgün altıgenin bir iç açısı kaç derecedir?",
+   [
+    "120°",
+    "60°",
+    "108°",
+    "135°"
+   ],
+   "α = (n − 2) × 180° / n",
+   "Bir köşeden köşegenler çizip çokgeni üçgenlere ayır. İç açıların toplamını köşe sayısına böl.",
+   "(6 − 2) × 180° / 6 = 120°"
+  ],
+  [
+   "sin 30°",
+   "30° açının sinüsü kaçtır?",
+   [
+    "1/2",
+    "√3 / 2",
+    "√2 / 2",
+    "1"
+   ],
+   "sin α = a / c",
+   "Eşkenar üçgeni yükseklikle ikiye böl. 30° karşısındaki kenarı hipotenüse böl.",
+   "sin 30° = (a/2) / a = 1/2"
+  ],
+  [
+   "a = 2 cm",
+   "Ayrıtı 2 cm olan küpün tüm yüzlerini üst üste bindirmeden kaplamak için kaç santimetrekare malzeme gerekir?",
+   [
+    "24 cm²",
+    "8 cm²",
+    "12 cm²",
+    "16 cm²"
+   ],
+   "S = 6a²",
+   "Bir yüzün alanını yüz sayısıyla çarp.",
+   "6 × 2² = 24 cm²"
+  ],
+  [
+   "f = 5 Hz",
+   "Bir sarkaç saniyede beş tam salınım yapıyor. Bir salınım ne kadar sürer?",
+   [
+    "0,2 s",
+    "5 s",
+    "0,5 s",
+    "2 s"
+   ],
+   "T = 1 / f",
+   "Periyot, frekansın çarpmaya göre tersidir.",
+   "1 ÷ 5 = 0,2 s"
+  ],
+  [
+   "100 W · 3 h",
+   "100 W gücünde bir lamba üç saatte ne kadar elektrik enerjisi tüketir?",
+   [
+    "0,3 kW·h",
+    "3 kW·h",
+    "30 kW·h",
+    "0,03 kW·h"
+   ],
+   "E = P × t",
+   "Wattı kilovata çevirip saat cinsinden süreyle çarp.",
+   "0,1 × 3 = 0,3 kW·h"
+  ],
+  [
+   "m = 2 kg, v = 3 m/s",
+   "3 m/s hızla giden 2 kg kütleli arabanın kinetik enerjisi nedir?",
+   [
+    "9 J",
+    "6 J",
+    "18 J",
+    "3 J"
+   ],
+   "Eₖ = m × v² / 2",
+   "Hızın karesini kütleyle çarpıp ikiye böl.",
+   "2 × 3² / 2 = 9 J"
+  ],
+  [
+   "h = 20 m",
+   "20 m yükseklikten serbest bırakılan taş kaç saniyede düşer? g = 10 m/s² al, hava direncini ihmal et.",
+   [
+    "2 s",
+    "4 s",
+    "1 s",
+    "10 s"
+   ],
+   "t = √(2h / g)",
+   "Yüksekliğin iki katını g’ye bölüp karekökünü al.",
+   "√(2 × 20 / 10) = 2 s"
+  ],
+  [
+   "ΔT = 10 °C",
+   "Isı kaybı yoksa 1 kg suyu 10 °C ısıtmak için ne kadar enerji gerekir? c = 4 200 J/(kg·°C) al.",
+   [
+    "42 kJ",
+    "4,2 kJ",
+    "420 kJ",
+    "0,42 kJ"
+   ],
+   "Q = c × m × ΔT",
+   "Öz ısıyı kütle ve sıcaklık değişimiyle çarp. Julü kilojule çevir.",
+   "4 200 × 1 × 10 = 42 000 J = 42 kJ"
+  ],
+  [
+   "25 °C = ? K",
+   "25 °C oda sıcaklığı kaç kelvindir?",
+   [
+    "298,15 K",
+    "248,15 K",
+    "273,15 K",
+    "300,15 K"
+   ],
+   "T (K) = t (°C) + 273,15",
+   "İki sıcaklık ölçeğinin sıfır noktaları arasındaki farkı ekle.",
+   "25 + 273,15 = 298,15 K"
+  ],
+  [
+   "1 kW·h = ? MJ",
+   "Bir kilovatsaat kaç megajuldür?",
+   [
+    "3,6 MJ",
+    "0,36 MJ",
+    "36 MJ",
+    "1 MJ"
+   ],
+   "E = P × t",
+   "Watt cinsinden gücü saniye cinsinden süreyle çarp. Jul olarak bulduğun sonucu bir milyona böl.",
+   "1 000 W × 3 600 s = 3,6 MJ"
+  ],
+  [
+   "150° = ? rad",
+   "150 derece kaç radyandır?",
+   [
+    "5π / 6",
+    "3π / 4",
+    "2π / 3",
+    "π / 6"
+   ],
+   "α (rad) = α (°) × π / 180",
+   "Yarım tur π radyandır. Açının yarım tura oranını π ile çarp.",
+   "150 × π / 180 = 5π / 6"
+  ],
+  [
+   "1 N/cm² = ? Pa",
+   "1 cm² alana dik uygulanan 1 N kuvvet kaç paskal basınç oluşturur?",
+   [
+    "10 000 Pa",
+    "100 Pa",
+    "1 000 Pa",
+    "0,01 Pa"
+   ],
+   "p = F / S",
+   "Kuvveti alana bölmeden önce santimetrekareyi metrekareye çevir.",
+   "1 N / 0,0001 m² = 10 000 Pa"
+  ],
+  [
+   "3,2 GHz",
+   "3,2 GHz hızındaki işlemci saniyede kaç çevrim yapar?",
+   [
+    "3 200 × 10⁶",
+    "320 × 10⁶",
+    "32 × 10⁶",
+    "3,2 × 10⁶"
+   ],
+   "1 GHz = 10⁹ Hz",
+   "Bir megahertz saniyede bir milyon çevrimdir. Önce gigahertzi megahertze çevir.",
+   "3,2 × 10⁹ = 3 200 × 10⁶ Hz"
+  ],
+  [
+   "f(x) = x³",
+   "x = 2 noktasında türev kaçtır?",
+   [
+    "12",
+    "8",
+    "6",
+    "4"
+   ],
+   "(xⁿ)′ = n × xⁿ⁻¹",
+   "Üssü katsayı yap, üssü bir azalt ve x değerini yerine koy.",
+   "3 × 2² = 12"
+  ],
+  [
+   "∫₀² x dx",
+   "0 ile 2 arasında y = x doğrusunun altında kalan alan kaç birimkaredir?",
+   [
+    "2",
+    "1",
+    "4",
+    "8"
+   ],
+   "S = ½ × b × h",
+   "Doğru, x ekseni ve aralığın sağ sınırı bir dik üçgen oluşturur.",
+   "2 × 2 / 2 = 2"
+  ],
+  [
+   "C(5, 2)",
+   "Sıra önemsizse beş kişiden kaç farklı ikili seçilebilir?",
+   [
+    "10",
+    "20",
+    "25",
+    "5"
+   ],
+   "C(n, 2) = n × (n − 1) / 2",
+   "Sıralı seçimleri sayıp tekrarları elemek için ikiye böl.",
+   "5 × 4 / 2 = 10"
+  ],
+  [
+   "i² = −1",
+   "Sanal birim i’nin altıncı kuvveti kaçtır?",
+   [
+    "−1",
+    "1",
+    "i",
+    "−i"
+   ],
+   "i⁽²ⁿ⁾ = (i²)ⁿ",
+   "Çarpanları ikişer grupla. Her çiftin yerine −1 yaz.",
+   "(i²)³ = (−1)³ = −1"
+  ],
+  [
+   "2, 3, 4, 5, 96",
+   "Bu veri kümesinin medyanı kaçtır?",
+   [
+    "4",
+    "22",
+    "5",
+    "3"
+   ],
+   "k = (n + 1) / 2",
+   "Sayıları sıralayıp ortadaki değeri seç.",
+   "(5 + 1) / 2 = 3 → x₃ = 4"
+  ],
+  [
+   "r = 3 cm",
+   "Yarıçapı 3 cm olan kürenin hacmi nedir?",
+   [
+    "36π cm³",
+    "27π cm³",
+    "12π cm³",
+    "9π cm³"
+   ],
+   "V = 4πr³ / 3",
+   "Yarıçapın küpünü 4π/3 ile çarp.",
+   "4π × 3³ / 3 = 36π cm³"
+  ],
+  [
+   "r = 3, h = 4",
+   "Taban yarıçapı 3 cm, yüksekliği 4 cm olan koninin hacmi nedir?",
+   [
+    "12π cm³",
+    "36π cm³",
+    "9π cm³",
+    "24π cm³"
+   ],
+   "V = πr²h / 3",
+   "Taban alanını yükseklikle çarpıp üçe böl.",
+   "π × 3² × 4 / 3 = 12π cm³"
+  ],
+  [
+   "u = (3, 4)",
+   "Kartezyen düzlemde (3, 4) vektörünün büyüklüğü nedir?",
+   [
+    "5",
+    "7",
+    "25",
+    "√7"
+   ],
+   "‖u‖ = √(x² + y²)",
+   "Bileşenlerin kareleri toplamının karekökünü al.",
+   "√(3² + 4²) = 5"
+  ],
+  [
+   "r = 6, α = 60°",
+   "Yarıçapı 6 cm, merkez açısı 60° olan yayın uzunluğu nedir?",
+   [
+    "2π cm",
+    "6π cm",
+    "π cm",
+    "3π cm"
+   ],
+   "L = 2πr × α / 360°",
+   "Çemberin uzunluğunu merkez açının tam açıya oranıyla çarp.",
+   "2π × 6 × 60 / 360 = 2π cm"
+  ],
+  [
+   "A(−2, 3), B(4, 7)",
+   "AB doğru parçasının orta noktası neresidir?",
+   [
+    "(1, 5)",
+    "(2, 4)",
+    "(3, 2)",
+    "(1, 4)"
+   ],
+   "M = ((x₁ + x₂)/2, (y₁ + y₂)/2)",
+   "x ve y koordinatlarının ortalamalarını ayrı ayrı al.",
+   "((−2 + 4)/2, (3 + 7)/2) = (1, 5)"
+  ],
+  [
+   "v = 340 m/s",
+   "170 Hz frekanslı ses 340 m/s hızla yayılıyor. Dalga boyu nedir?",
+   [
+    "2 m",
+    "0,5 m",
+    "170 m",
+    "20 m"
+   ],
+   "λ = v / f",
+   "Dalga hızını frekansa böl.",
+   "340 ÷ 170 = 2 m"
+  ],
+  [
+   "R₁ = R₂ = 6 Ω",
+   "Paralel bağlı iki 6 Ω direncin eş değer direnci nedir?",
+   [
+    "3 Ω",
+    "12 Ω",
+    "6 Ω",
+    "1,5 Ω"
+   ],
+   "R = R₁ × R₂ / (R₁ + R₂)",
+   "İki direncin çarpımını toplamlarına böl.",
+   "6 × 6 / (6 + 6) = 3 Ω"
+  ],
+  [
+   "F = 40 N, s = 5 m",
+   "Bir kızağı hareket yönüyle 60° açı yapan 40 N kuvvetle 5 m çekiyorsun. Kuvvetin yaptığı iş nedir?",
+   [
+    "100 J",
+    "200 J",
+    "20 J",
+    "400 J"
+   ],
+   "A = F × s × cos α",
+   "Kuvvetin hareket yönündeki bileşenini alınan yolla çarp.",
+   "40 × 5 × 0,5 = 100 J"
+  ],
+  [
+   "h = 3 m",
+   "Suyun 3 m altında basınç yüzeydekinden ne kadar fazladır? ρ = 1 000 kg/m³ ve g = 10 m/s² al.",
+   [
+    "30 kPa",
+    "3 kPa",
+    "300 kPa",
+    "130 kPa"
+   ],
+   "Δp = ρ × g × h",
+   "Yoğunluğu g ve derinlikle çarp. Paskalı kilopaskala çevir.",
+   "1 000 × 10 × 3 = 30 000 Pa = 30 kPa"
+  ],
+  [
+   "r → 2r",
+   "İki noktasal kütle arasındaki uzaklık iki katına çıkarsa çekim kuvveti nasıl değişir?",
+   [
+    "F / 4",
+    "F / 2",
+    "4F",
+    "F"
+   ],
+   "F₂ / F₁ = (r₁ / r₂)²",
+   "Kuvvet uzaklığın karesiyle ters orantılıdır.",
+   "F × (1/2)² = F / 4"
+  ],
+  [
+   "λ = 550 nm",
+   "550 nanometre dalga boyu kaç metredir?",
+   [
+    "5,5 × 10⁻⁷ m",
+    "5,5 × 10⁻⁹ m",
+    "5,5 × 10⁻⁵ m",
+    "5,5 × 10⁻⁶ m"
+   ],
+   "λ (m) = λ (nm) × 10⁻⁹",
+   "Nano ön ekinin karşılığıyla çarpıp bilimsel gösterimle yaz.",
+   "550 × 10⁻⁹ = 5,5 × 10⁻⁷ m"
+  ],
+  [
+   "2,4 L/min",
+   "Dakikada 2,4 litre debi saniyede kaç metreküptür?",
+   [
+    "4 × 10⁻⁵",
+    "4 × 10⁻³",
+    "1,44 × 10⁻¹",
+    "4 × 10⁻²"
+   ],
+   "Q (m³/s) = Q (L/min) / 1 000 / 60",
+   "Litreyi metreküpe çevirip bir dakikadaki saniye sayısına böl.",
+   "2,4 ÷ 1 000 ÷ 60 = 4 × 10⁻⁵ m³/s"
+  ],
+  [
+   "1 800 rpm",
+   "Dakikada 1 800 devir yapan milin açısal hızı saniyede kaç radyandır?",
+   [
+    "60π rad/s",
+    "30π rad/s",
+    "120π rad/s",
+    "1 800π rad/s"
+   ],
+   "ω = 2π × n / 60",
+   "Saniyedeki devir sayısını bulup bir turun radyan karşılığıyla çarp.",
+   "2π × 1 800 / 60 = 60π rad/s"
+  ],
+  [
+   "5 mA × 2 h",
+   "Bir iletkenden iki saat boyunca 5 mA akım geçiyor. Geçen toplam yük nedir?",
+   [
+    "36 C",
+    "10 C",
+    "3,6 C",
+    "0,01 C"
+   ],
+   "Q = I × t",
+   "Amper cinsinden akımı saniye cinsinden süreyle çarp.",
+   "0,005 × 7 200 = 36 C"
+  ],
+  [
+   "2,7 g/cm³",
+   "Alanı 2 m², kalınlığı 1 mm ve yoğunluğu 2,7 g/cm³ olan alüminyum levhanın kütlesi nedir?",
+   [
+    "5,4 kg",
+    "54 kg",
+    "0,54 kg",
+    "2,7 kg"
+   ],
+   "m = ρ × S × h",
+   "Yoğunluğu kg/m³, kalınlığı metre cinsinden yaz. Yoğunluğu hacimle çarp.",
+   "2 700 × 2 × 0,001 = 5,4 kg"
+  ],
+  [
+   "f(x) = exp(2x)",
+   "exp(2x) fonksiyonunun x = 0 noktasındaki türevi kaçtır?",
+   [
+    "2",
+    "1",
+    "0",
+    "4"
+   ],
+   "(exp u)′ = exp(u) × u′",
+   "Üstel fonksiyonu üssün türeviyle çarpıp x değerini yerine koy.",
+   "2 × exp(0) = 2"
+  ],
+  [
+   "∫₀¹ 3x² dx",
+   "3x² fonksiyonunun 0’dan 1’e belirli integrali kaçtır?",
+   [
+    "1",
+    "3",
+    "1/3",
+    "1/2"
+   ],
+   "∫ₐᵇ f(x) dx = F(b) − F(a)",
+   "Bir ilkel fonksiyon bul. Üst sınırdaki değerinden alt sınırdaki değerini çıkar.",
+   "1³ − 0³ = 1"
+  ],
+  [
+   "P = 0,2",
+   "Üç bağımsız denemenin her birinde başarı olasılığı 0,2. En az bir başarı olasılığı nedir?",
+   [
+    "%48,8",
+    "%60",
+    "%51,2",
+    "%0,8"
+   ],
+   "P = 1 − (1 − p)ⁿ",
+   "Üç denemenin de başarısız olma olasılığını birden çıkar.",
+   "1 − 0,8³ = 0,488 = %48,8"
+  ],
+  [
+   "1 + ½ + ¼ + …",
+   "İlk terimi 1, ortak oranı ½ olan sonsuz geometrik serinin toplamı kaçtır?",
+   [
+    "2",
+    "1,5",
+    "4",
+    "∞"
+   ],
+   "S = a₁ / (1 − q)",
+   "Oranın mutlak değeri birden küçükse ilk terimi bir ile ortak oranın farkına böl.",
+   "1 / (1 − 1/2) = 2"
+  ],
+  [
+   "X = 1, 3, 5",
+   "Bir rassal değişken 1, 3 ve 5 değerlerini eşit olasılıkla alıyor. Varyansı kaçtır?",
+   [
+    "8/3",
+    "4",
+    "2",
+    "8"
+   ],
+   "D(X) = Σ(xᵢ − x̄)² / n",
+   "Ortalamadan sapmaların karelerinin ortalamasını al.",
+   "[(1 − 3)² + 0² + (5 − 3)²] / 3 = 8/3"
+  ],
+  [
+   "u(1, 2), v(4, −2)",
+   "(1, 2) ve (4, −2) vektörleri arasındaki açı kaç derecedir?",
+   [
+    "90°",
+    "45°",
+    "60°",
+    "180°"
+   ],
+   "u · v = x₁ × x₂ + y₁ × y₂",
+   "Skaler çarpımı hesaplayıp açının kosinüsüyle ilişkisini kullan.",
+   "1 × 4 + 2 × (−2) = 0 → 90°"
+  ],
+  [
+   "a = 5, b = 8",
+   "İki kenarı 5 cm ve 8 cm, aralarındaki açı 30° olan üçgenin alanı nedir?",
+   [
+    "10 cm²",
+    "20 cm²",
+    "40 cm²",
+    "5 cm²"
+   ],
+   "S = a × b × sin α / 2",
+   "İki kenarın çarpımını aradaki açının sinüsüyle çarpıp ikiye böl.",
+   "5 × 8 × 0,5 / 2 = 10 cm²"
+  ],
+  [
+   "V → 8V",
+   "Kürenin hacmi sekiz katına çıkarsa yüzey alanı kaç katına çıkar?",
+   [
+    "×4",
+    "×8",
+    "×2",
+    "×16"
+   ],
+   "V₂ / V₁ = k³, S₂ / S₁ = k²",
+   "Hacim oranının küpkökünü alıp karesini bul.",
+   "∛8 = 2 → 2² = 4"
+  ],
+  [
+   "a = 5, b = 3",
+   "Yarı eksenleri 5 cm ve 3 cm olan elipsin alanı nedir?",
+   [
+    "15π cm²",
+    "8π cm²",
+    "25π cm²",
+    "30π cm²"
+   ],
+   "S = π × a × b",
+   "Yarı eksen uzunluklarının çarpımını π ile çarp.",
+   "π × 5 × 3 = 15π cm²"
+  ],
+  [
+   "a = 4 cm",
+   "Ayrıtı 4 cm olan küpün cisim köşegeni ne kadar uzundur?",
+   [
+    "4√3 cm",
+    "4√2 cm",
+    "8 cm",
+    "12 cm"
+   ],
+   "d = √(a² + a² + a²)",
+   "Pisagor teoremini önce bir yüzde, sonra küpün içinde uygula.",
+   "√(3 × 4²) = 4√3 cm"
+  ],
+  [
+   "R → 4R",
+   "Aynı gezegen çevresinde dönen uydunun dairesel yörünge yarıçapı dört katına çıkarsa periyodu nasıl değişir?",
+   [
+    "8T",
+    "4T",
+    "2T",
+    "16T"
+   ],
+   "T₂ / T₁ = √((R₂ / R₁)³)",
+   "Kepler’in üçüncü yasasına göre periyodun karesi yarıçapın küpüyle orantılıdır.",
+   "T × √(4³) = 8T"
+  ],
+  [
+   "m → 4m",
+   "Yaya bağlı kütle dört katına çıkıyor. Yay sabiti değişmezse küçük salınımların periyodu nasıl değişir?",
+   [
+    "2T",
+    "T / 2",
+    "4T",
+    "T"
+   ],
+   "T = 2π√(m / k)",
+   "Periyot kütlenin kareköküyle orantılıdır.",
+   "T × √4 = 2T"
+  ],
+  [
+   "V → V/3",
+   "Sabit miktarda ideal gaz sabit sıcaklıkta ilk hacminin üçte birine sıkıştırılıyor. Basınç nasıl değişir?",
+   [
+    "3p",
+    "p / 3",
+    "9p",
+    "p"
+   ],
+   "p₁V₁ = p₂V₂",
+   "Basınç ile hacmin çarpımı sabit kalır.",
+   "pV / (V/3) = 3p"
+  ],
+  [
+   "C = 2 μF, U = 10 V",
+   "2 μF kapasiteli kondansatör 10 V gerilime kadar yükleniyor. Ne kadar enerji depolar?",
+   [
+    "100 μJ",
+    "20 μJ",
+    "200 μJ",
+    "10 μJ"
+   ],
+   "E = C × U² / 2",
+   "Gerilimin karesini sığayla çarpıp ikiye böl. Mikrofarad kullanırsan sonuç mikrojul olur.",
+   "2 × 10² / 2 = 100 μJ"
+  ],
+  [
+   "Δt = 8 min 20 s",
+   "Güneş ışığı Dünya’ya 8 dakika 20 saniyede ulaşıyor. 300 000 km/s hızla ne kadar yol alır?",
+   [
+    "150 × 10⁶ km",
+    "24 × 10⁶ km",
+    "15 × 10⁶ km",
+    "300 × 10⁶ km"
+   ],
+   "s = c × t",
+   "Sürenin tamamını saniyeye çevirip ışık hızıyla çarp.",
+   "300 000 × (8 × 60 + 20) = 150 × 10⁶ km"
+  ]
+ ]
+}

@@ -1,8 +1,8 @@
 "use strict";
 const Numbers=(()=>{
- const subjects={units:'Величины',math:'Математика',geometry:'Геометрия',physics:'Физика'};
- const levels=['Все уровни','5–6 классы','7–8 классы','9–11 классы','Первый курс','Вуз'];
- const names={units:'Мастер измерений',math:'Знаток математики',geometry:'Знаток геометрии',physics:'Знаток физики'};
+ const subjects={units:tr("Величины"),math:tr("Математика"),geometry:tr("Геометрия"),physics:tr("Физика")};
+ const levels=[tr("Все уровни"),tr("5–6 классы"),tr("7–8 классы"),tr("9–11 классы"),tr("Первый курс"),tr("Вуз")];
+ const names={units:tr("Мастер измерений"),math:tr("Знаток математики"),geometry:tr("Знаток геометрии"),physics:tr("Знаток физики")};
  const pick={subject:'all',level:'0',order:'rise',length:'10'};
  function pool(){
   return data.numbers.filter(c=>(pick.subject==='all'||pick.subject===c.subject)&&(+pick.level===0||c.level===+pick.level));
@@ -15,26 +15,26 @@ const Numbers=(()=>{
  }
  const buttons=(field,items,cls)=>`<div class="${cls}">${Object.entries(items).map(([id,title])=>`<button data-setting="${field}" data-value="${id}" aria-pressed="${pick[field]===id}">${title}</button>`).join('')}</div>`;
  function menu(){
-  change('numberMenu',`<div class="volume" aria-hidden="true"><div class="bookCover"><strong>Числа<br>вокруг нас</strong><small>100 задач &nbsp; ✦ &nbsp; 5 ступеней</small></div></div>
+  change('numberMenu',`<div class="volume" aria-hidden="true"><div class="bookCover"><strong>${tr("Числа")}<br>${tr("вокруг нас")}</strong><small>${tr("100 задач &nbsp; ✦ &nbsp; 5 ступеней")}</small></div></div>
   <section class="panel setup">
-   <div class="genre">${icon('pi',19)} Numbers · 100 карт</div>
-   <h1>Числа вокруг нас</h1>
-   <p>Выберите один из четырёх ответов. «Инфо» подскажет ход решения без потери очков.</p>
-   <div class="field"><h3>Тема</h3>${buttons('subject',{all:'Все',...subjects},'chips topics')}</div>
-   <div class="field"><h3>Сложность</h3>${buttons('level',levels,'grades')}</div>
-   <div class="field" id="sequence"><h3>Порядок</h3>${buttons('order',{rise:'По нарастающей',mix:'Вразброс'},'toggle')}</div>
-   <div class="field"><h3>Карты за партию</h3><div id="sizes"></div></div>
+   <div class="genre">${icon('pi',19)} ${tr("Numbers · 100 карт")}</div>
+   <h1>${tr("Числа вокруг нас")}</h1>
+   <p>${tr("Выберите один из четырёх ответов. «Инфо» подскажет ход решения без потери очков.")}</p>
+   <div class="field"><h3>${tr("Тема")}</h3>${buttons('subject',{all:tr("Все"),...subjects},'chips topics')}</div>
+   <div class="field"><h3>${tr("Сложность")}</h3>${buttons('level',levels,'grades')}</div>
+   <div class="field" id="sequence"><h3>${tr("Порядок")}</h3>${buttons('order',{rise:tr("По нарастающей"),mix:tr("Вразброс")},'toggle')}</div>
+   <div class="field"><h3>${tr("Карты за партию")}</h3><div id="sizes"></div></div>
    <button class="primary" id="start"></button>
-   <button class="textbtn" id="rules">${icon('info',17)} Уровни и очки</button>
+   <button class="textbtn" id="rules">${icon('info',17)} ${tr("Уровни и очки")}</button>
   </section>`);
   installLayoutControl();
   function update(){
    const n=pool().length,sizes=[...new Set([5,10,20,n])].filter(v=>v<=n);
    if(!sizes.includes(+pick.length))pick.length=String(n);
-   $('#sizes').innerHTML=buttons('length',Object.fromEntries(sizes.map(v=>[v,v===n?'Все '+v:v])),'toggle');
+   $('#sizes').innerHTML=buttons('length',Object.fromEntries(sizes.map(v=>[v,v===n?tr("Все")+' '+v:v])),'toggle');
    $('#sequence').hidden=!!+pick.level;
    stage.querySelectorAll('[data-setting]').forEach(el=>el.setAttribute('aria-pressed',String(pick[el.dataset.setting]===el.dataset.value)));
-   $('#start').innerHTML=icon('play',16)+'Начать · '+pick.length+' карт';
+   $('#start').innerHTML=icon('play',16)+tr("Начать ·")+' '+pick.length+' '+tr("карт");
   }
   $('.setup').addEventListener('click',e=>{
    const b=e.target.closest('[data-setting]');if(!b)return;
@@ -44,12 +44,12 @@ const Numbers=(()=>{
   });
   update();
   $('#start').onclick=()=>startQuiz();
-  $('#rules').onclick=()=>show(`<h2>Как проходить колоду</h2>
-   <p>Классы и курсы подсказывают примерную сложность. В каждой из четырёх тем по пять задач на каждую ступень.</p>
-   <p>«По нарастающей» ведёт от школьных задач к университетским. «Вразброс» перемешивает весь выбор. На одной ступени карты всегда перемешаны.</p>
-   <p>Нажмите «Инфо» рядом с уровнем, чтобы вспомнить формулу или правило. Это не влияет на очки. После ошибки появится разбор с числами из задачи.</p>
-   <p>В раунде пять карт. Верные ответы подряд дают 100, 125, 150, 175 и дальше по 200 XP. Ошибка обнуляет серию. Для зачёта нужно 60% верных ответов.</p>
-   <p>Ответьте верно хотя бы на три вопроса одной темы с точностью от 75%, чтобы получить специализацию. Повтор ошибок в конце не меняет счёт.</p>`,'numberRules');
+  $('#rules').onclick=()=>show(`<h2>${tr("Как проходить колоду")}</h2>
+   <p>${tr("Классы и курсы подсказывают примерную сложность. В каждой из четырёх тем по пять задач на каждую ступень.")}</p>
+   <p>${tr("«По нарастающей» ведёт от школьных задач к университетским. «Вразброс» перемешивает весь выбор. На одной ступени карты всегда перемешаны.")}</p>
+   <p>${tr("Нажмите «Инфо» рядом с уровнем, чтобы вспомнить формулу или правило. Это не влияет на очки. После ошибки появится разбор с числами из задачи.")}</p>
+   <p>${tr("В раунде пять карт. Верные ответы подряд дают 100, 125, 150, 175 и дальше по 200 XP. Ошибка обнуляет серию. Для зачёта нужно 60% верных ответов.")}</p>
+   <p>${tr("Ответьте верно хотя бы на три вопроса одной темы с точностью от 75%, чтобы получить специализацию. Повтор ошибок в конце не меняет счёт.")}</p>`,'numberRules');
  }
  function paper(c){
   const idx=data.numbers.indexOf(c)+1;
@@ -65,7 +65,7 @@ const Numbers=(()=>{
    <b class="ruleLine">${esc(c.rule)}</b>
    <p class="reason">${esc(c.why)}</p>
   </div>`;
-  return ok?`<details class="optionalSolution"><summary><span class="whenClosed">Показать решение</span><span class="whenOpen">Скрыть решение</span></summary>${worked}</details>`:worked;
+  return ok?`<details class="optionalSolution"><summary><span class="whenClosed">${tr("Показать решение")}</span><span class="whenOpen">${tr("Скрыть решение")}</span></summary>${worked}</details>`:worked;
  }
  function question(q,c){
   const ids=mix([0,1,2,3]);
@@ -73,11 +73,11 @@ const Numbers=(()=>{
    <div class="quizRow">
    ${paper(c)}
    <section class="qa panel">
-    <div class="grade"><span class="steps" aria-label="Ступень ${c.level} из 5">${levels.slice(1).map((_,i)=>`<i class="${i<c.level?'lit':''}"></i>`).join('')}</span> ${levels[c.level]}
-     <button type="button" class="hintToggle" aria-controls="numberHint" aria-expanded="false" title="Подсказка без потери очков">${icon('info',17)} Инфо</button>
+    <div class="grade"><span class="steps" aria-label="${tr("Ступень")} ${c.level} ${tr("из 5")}">${levels.slice(1).map((_,i)=>`<i class="${i<c.level?'lit':''}"></i>`).join('')}</span> ${levels[c.level]}
+     <button type="button" class="hintToggle" aria-controls="numberHint" aria-expanded="false" title="${tr("Подсказка без потери очков")}">${icon('info',17)} ${tr("Инфо")}</button>
     </div>
     <div id="numberHint" aria-hidden="true"><div>
-     <aside class="hintNote" aria-label="Как решить задачу">
+     <aside class="hintNote" aria-label="${tr("Как решить задачу")}">
       <b class="ruleLine">${esc(c.rule)}</b>
       <p>${esc(c.hint)}</p>
      </aside>
@@ -114,25 +114,25 @@ const Numbers=(()=>{
  }
  function award(cards,answers){
   const top=totals(cards,answers).filter(s=>s.hits>=3&&s.hits/s.n>=.75).sort((a,b)=>b.hits/b.n-a.hits/a.n||b.hits-a.hits)[0];
-  return top?{award:names[top.id],period:top.hits+' из '+top.n}:{award:'',period:''};
+  return top?{award:names[top.id],period:top.hits+' '+tr("из")+' '+top.n}:{award:'',period:''};
  }
  function caption(cards){
-  const topic=cards.every(c=>c.subject===cards[0].subject)?subjects[cards[0].subject]:'Разные темы';
-  const grade=cards.every(c=>c.level===cards[0].level)?levels[cards[0].level]:'Разные уровни';
+  const topic=cards.every(c=>c.subject===cards[0].subject)?subjects[cards[0].subject]:tr("Разные темы");
+  const grade=cards.every(c=>c.level===cards[0].level)?levels[cards[0].level]:tr("Разные уровни");
   return topic+'  ·  '+grade;
  }
  function review(cards,answers){
   const count=answers.filter(a=>!a).length;
   return `<div class="subjectScores">${totals(cards,answers).map(s=>`<div>${subjects[s.id]} <b>${s.hits} / ${s.n}</b></div>`).join('')}</div>
-   <details><summary>Разбор решений</summary><div class="studyNotes">${cards.map((c,i)=>`<p>${icon(answers[i]?'check':'close',16)} <b>${esc(c.print)}</b> · ${esc(c.question)}<strong>${esc(c.options[0])}</strong><span class="ruleLine">${esc(c.rule)}</span>${esc(c.why)}</p>`).join('')}</div></details>
-   ${count?`<button id="practice" class="ghost">Повторить ошибки · ${count}</button>`:''}`;
+   <details><summary>${tr("Разбор решений")}</summary><div class="studyNotes">${cards.map((c,i)=>`<p>${icon(answers[i]?'check':'close',16)} <b>${esc(c.print)}</b> · ${esc(c.question)}<strong>${esc(c.options[0])}</strong><span class="ruleLine">${esc(c.rule)}</span>${esc(c.why)}</p>`).join('')}</div></details>
+   ${count?`<button id="practice" class="ghost">${tr("Повторить ошибки ·")} ${count}</button>`:''}`;
  }
  function endPractice(q){
   const missed=q.list.filter((_,i)=>!q.answers[i]);
   active=false;
-  change('interval',`<section class="panel"><div class="genre">Практика</div><h1>${q.list.length-missed.length} из ${q.list.length}</h1>
-  <p>${missed.length?'Можно разобрать оставшиеся задачи ещё раз.':'Все задачи решены верно!'} Счёт партии сохранён.</p>
-  ${missed.length?'<button id="retryPractice" class="primary">Повторить ошибки</button>':''}<button id="newNumbers" class="ghost">К выбору задач</button></section>`);
+  change('interval',`<section class="panel"><div class="genre">${tr("Практика")}</div><h1>${q.list.length-missed.length} ${tr("из")} ${q.list.length}</h1>
+  <p>${missed.length?tr("Можно разобрать оставшиеся задачи ещё раз."):tr("Все задачи решены верно!")} ${tr("Счёт партии сохранён.")}</p>
+  ${missed.length?'<button id="retryPractice" class="primary">'+tr("Повторить ошибки")+'</button>':''}<button id="newNumbers" class="ghost">${tr("К выбору задач")}</button></section>`);
   if(missed.length)$('#retryPractice').onclick=()=>startQuiz(missed);
   $('#newNumbers').onclick=()=>menu();
  }

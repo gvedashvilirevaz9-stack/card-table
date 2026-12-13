@@ -2,10 +2,10 @@
 const d=decks.find(x=>x.id===new URLSearchParams(location.search).get('deck'))||decks[0];
 const destiny=d.id==='destiny',historyGame=d.id==='history',numbersGame=d.id==='numbers';
 const data={},stage=$('#stage');
-const eras={all:'Все эпохи',early:'1450–1788',age:'1789–1913',now:'1914–2025'};
-const groups={all:'Все фигуры',candle:'Свечи',turn:'Развороты',tri:'Треугольники',chan:'Каналы',flag:'Флаги',wedge:'Клинья'};
-const sides={long:'Вверх',short:'Вниз',flat:'Вбок'}, kinds={otboy:'Отбой',break:'Пробой',false:'Ложный пробой'};
-const places=['Прошлое','Настоящее','Будущее'];
+const eras={all:tr("Все эпохи"),early:'1450–1788',age:'1789–1913',now:'1914–2025'};
+const groups={all:tr("Все фигуры"),candle:tr("Свечи"),turn:tr("Развороты"),tri:tr("Треугольники"),chan:tr("Каналы"),flag:tr("Флаги"),wedge:tr("Клинья")};
+const sides={long:tr("Вверх"),short:tr("Вниз"),flat:tr("Вбок")}, kinds={otboy:tr("Отбой"),break:tr("Пробой"),false:tr("Ложный пробой")};
+const places=[tr("Прошлое"),tr("Настоящее"),tr("Будущее")];
 let mode=numbersGame?'numbers':historyGame?'history':'figures',era='all',order='random',group='all',lengthChoice=10;
 let round=null,bag=[],drawn=[],drawPage=0,screen='',active=false,run=0;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -25,14 +25,14 @@ if(historyGame||destiny){
  ).join('');
  $('#backdrop').prepend(layer);
 }
-$('#bar').innerHTML=`<button class="exit" id="exit">${icon('back')}Колоды</button><strong>${icon(d.icon,23)}${d.title}</strong><div class="utils">${editions.control()}${soundButton()}${avatar()}</div>`;
+$('#bar').innerHTML=`<button class="exit" id="exit">${icon('back')}${tr("Колоды")}</button><strong>${icon(d.icon,23)}${d.title}</strong><div class="utils">${CardsLang.picker()}${editions.control()}${soundButton()}${avatar()}</div>`;
 function leave(){
- hush();if(parent===window)location.assign('./?v='+editions.version);
+ hush();if(parent===window)location.assign(CardsLang.localURL(new URL('./?v='+editions.version,location.href)).href);
  else parent.postMessage({type:'sunspace.cards.exit'},location.origin);
 }
 $('#exit').onclick=()=>{
  if(!active)return leave();
- show('<h2>Выйти из колоды?</h2><p>Незавершённая партия не попадёт в результаты.</p><button class="primary" data-act="close">Продолжить</button><button class="ghost" id="quit">Выйти в каталог</button>');
+ show('<h2>'+tr("Выйти из колоды?")+'</h2><p>'+tr("Незавершённая партия не попадёт в результаты.")+'</p><button class="primary" data-act="close">'+tr("Продолжить")+'</button><button class="ghost" id="quit">'+tr("Выйти в каталог")+'</button>');
  $('#quit').onclick=leave;
 };
 function change(name,html){
@@ -73,34 +73,34 @@ function menu(){
  if(location.hash)history.replaceState(null,'',location.pathname+location.search);
  if(destiny){
  const last=bestToday(d.id);
- change('entrance',`<div class="oracle"><button class="orb" aria-label="Спросить шар" id="ask"><img src="assets/orb.webp" alt="Хрустальный шар"></button>
- <div class="genre">${icon('moon')} ${dateText(day())}</div><h1>Три карты дня</h1>
- <p id="whisper" aria-live="polite">Задумайте вопрос. Выберите три карты, чтобы увидеть прошлое, настоящее и возможное будущее.</p>
- <button class="primary" id="start">${icon('shine')}Перемешать 78 карт</button>
- ${last?'<button class="textbtn" id="last">Вернуться к раскладу дня</button>':''}
- ${window.speechSynthesis?`<label class="voice"><input type="checkbox" id="voice" ${read('voice',false)?'checked':''}> Голос оракула</label>`:''}
- <small>Игра для размышления</small></div>`);
+ change('entrance',`<div class="oracle"><button class="orb" aria-label="${tr("Спросить шар")}" id="ask"><img src="assets/orb.webp" alt="${tr("Хрустальный шар")}"></button>
+ <div class="genre">${icon('moon')} ${dateText(day())}</div><h1>${tr("Три карты дня")}</h1>
+ <p id="whisper" aria-live="polite">${tr("Задумайте вопрос. Выберите три карты, чтобы увидеть прошлое, настоящее и возможное будущее.")}</p>
+ <button class="primary" id="start">${icon('shine')}${tr("Перемешать 78 карт")}</button>
+ ${last?'<button class="textbtn" id="last">'+tr("Вернуться к раскладу дня")+'</button>':''}
+ ${window.speechSynthesis?`<label class="voice"><input type="checkbox" id="voice" ${read('voice',false)?'checked':''}> ${tr("Голос оракула")}</label>`:''}
+ <small>${tr("Игра для размышления")}</small></div>`);
  if(last)$('#last').onclick=()=>displayResult(last,true);
- if($('#voice'))$('#voice').onchange=e=>{save('voice',e.target.checked);if(e.target.checked){if(!sound)$('[data-act=sound]').click();say('Задайте свой вопрос.')}else speechSynthesis.cancel()};
+ if($('#voice'))$('#voice').onchange=e=>{save('voice',e.target.checked);if(e.target.checked){if(!sound)$('[data-act=sound]').click();say(tr("Задайте свой вопрос."))}else speechSynthesis.cancel()};
  let thought=0;
- $('#ask').onclick=()=>{sfx('turn');const msg=['Что из прошлого стоит взять с собой?','Какой выбор перед вами сегодня?','Каким вы видите следующий шаг?'][thought++%3];$('#whisper').textContent=msg;say(msg)};
+ $('#ask').onclick=()=>{sfx('turn');const msg=[tr("Что из прошлого стоит взять с собой?"),tr("Какой выбор перед вами сегодня?"),tr("Каким вы видите следующий шаг?")][thought++%3];$('#whisper').textContent=msg;say(msg)};
  $('#start').onclick=startDraw;return;
  }
  if(numbersGame)return Numbers.menu();
  const count=pool().length;
  if(![Math.min(count,10),Math.min(count,20)].includes(lengthChoice))lengthChoice=Math.min(count,10);
  const opts=historyGame?
- `<div class="field"><h3>Эпоха</h3>${choices('era',eras,era,'chips')}</div>
- <div class="field"><h3>Порядок событий</h3>${choices('order',{random:'Случайно',sorted:'По годам'},order)}</div>`:
- `<div class="field">${choices('mode',{figures:'Фигуры',levels:'Уровни'},mode)}</div>
- ${mode==='figures'?`<div class="field"><h3>Тип фигуры</h3>${choices('group',groups,group,'chips')}</div>`:''}`;
- const sizes=count<=10?{[count]:count+' карт'}:{10:'Спринт · 10',[Math.min(20,count)]:'Марафон · '+Math.min(count,20)};
+ `<div class="field"><h3>${tr("Эпоха")}</h3>${choices('era',eras,era,'chips')}</div>
+ <div class="field"><h3>${tr("Порядок событий")}</h3>${choices('order',{random:tr("Случайно"),sorted:tr("По годам")},order)}</div>`:
+ `<div class="field">${choices('mode',{figures:tr("Фигуры"),levels:tr("Уровни")},mode)}</div>
+ ${mode==='figures'?`<div class="field"><h3>${tr("Тип фигуры")}</h3>${choices('group',groups,group,'chips')}</div>`:''}`;
+ const sizes=count<=10?{[count]:count+' '+tr("карт")}:{10:tr("Спринт · 10"),[Math.min(20,count)]:tr("Марафон ·")+' '+Math.min(count,20)};
  change('entrance',`<section class="setup panel">
- <div class="genre">${icon(d.icon)} ${d.kind} · ${count} ${count===1?'карта':'карт'}</div>
- <h1>${historyGame?'В каком году?':mode==='figures'?'Куда пойдёт цена?':'Что за уровень?'}</h1>
- <p>${historyGame?'Прочитайте описание события и выберите год из четырёх вариантов.':mode==='figures'?'Последние шесть свечей скрыты. Предскажите движение цены по первым шестнадцати.':'Рассмотрите весь график. Определите, отскочила ли цена от линии или пробила её.'}</p>
- ${opts}<div class="field"><h3>Длина партии</h3>${choices('length',sizes,lengthChoice)}</div>
- <button class="primary" id="start">${icon('play',16)}Начать игру</button><button class="textbtn" id="rules">${icon('info',17)}Как начисляются очки</button></section>`);
+ <div class="genre">${icon(d.icon)} ${d.kind} · ${count} ${count===1?tr("карта"):tr("карт")}</div>
+ <h1>${historyGame?tr("В каком году?"):mode==='figures'?tr("Куда пойдёт цена?"):tr("Что за уровень?")}</h1>
+ <p>${historyGame?tr("Прочитайте описание события и выберите год из четырёх вариантов."):mode==='figures'?tr("Последние шесть свечей скрыты. Предскажите движение цены по первым шестнадцати."):tr("Рассмотрите весь график. Определите, отскочила ли цена от линии или пробила её.")}</p>
+ ${opts}<div class="field"><h3>${tr("Длина партии")}</h3>${choices('length',sizes,lengthChoice)}</div>
+ <button class="primary" id="start">${icon('play',16)}${tr("Начать игру")}</button><button class="textbtn" id="rules">${icon('info',17)}${tr("Как начисляются очки")}</button></section>`);
  if(historyGame)installLayoutControl();
  stage.querySelectorAll('[data-field]').forEach(b=>b.onclick=()=>{
  const v=b.dataset.value;
@@ -109,16 +109,16 @@ function menu(){
  }
  sfx('pick');menu();
  });
- $('#rules').onclick=()=>show(`<h2>Правила игры</h2><p>Раунд состоит из 5 карт. Первый верный ответ приносит 100 XP. За серию вы получаете 125, 150, 175 и затем 200 XP за каждый следующий верный ответ. Ошибка прерывает серию. Уже набранные очки сохраняются.</p><br><p>Ступень зависит от доли верных ответов. Пороги пяти ступеней — 0%, 40%, 60%, 80% и 100%. Для прохождения нужно 60%.</p><br><p>${historyGame?'Звание специалиста даётся за три верных ответа об одной эпохе.':'Фигуры и уровни взяты из исторических графиков. Игра не даёт торговых рекомендаций.'}</p>`);
+ $('#rules').onclick=()=>show(`<h2>${tr("Правила игры")}</h2><p>${tr("Раунд состоит из 5 карт. Первый верный ответ приносит 100 XP. За серию вы получаете 125, 150, 175 и затем 200 XP за каждый следующий верный ответ. Ошибка прерывает серию. Уже набранные очки сохраняются.")}</p><br><p>${tr("Ступень зависит от доли верных ответов. Пороги пяти ступеней — 0%, 40%, 60%, 80% и 100%. Для прохождения нужно 60%.")}</p><br><p>${historyGame?tr("Звание специалиста даётся за три верных ответа об одной эпохе."):tr("Фигуры и уровни взяты из исторических графиков. Игра не даёт торговых рекомендаций.")}</p>`);
  $('#start').onclick=startQuiz;
 }
 function startDraw(){
  if(parent!==window)parent.postMessage({type:'sunspace.cards.clean'},location.origin);
  if(location.hash)history.replaceState(null,'',location.pathname+location.search);
  run++;active=true;drawn=[];drawPage=0;bag=mix(data.tarot);
- ambience(d.id);sfx('turn');say('Выберите карту прошлого.');
+ ambience(d.id);sfx('turn');say(tr("Выберите карту прошлого."));
  change('reading',`<div class="readingHead"><div class="crystal"><img src="assets/orb.webp" alt=""><b>✧</b></div>
- <div><div class="genre">Три карты дня</div><h1 id="prompt" aria-live="polite">Выберите карту прошлого</h1></div></div>
+ <div><div class="genre">${tr("Три карты дня")}</div><h1 id="prompt" aria-live="polite">${tr("Выберите карту прошлого")}</h1></div></div>
  <div class="spread">${places.map((p,i)=>`<div class="slot"><div class="space">${icon(['moon','shine','hour'][i],29)}</div><span>${p}</span><b></b></div>`).join('')}</div>
  <div id="drawzone"></div>`);
  wireOrb();fan();
@@ -142,8 +142,8 @@ function fan(refill=false){
  const start=drawPage*size,len=Math.min(total-start,size);
  $('#drawzone').innerHTML=`<div class="fan${refill?' refill':''}" style="--len:${len}">${bag.slice(start,start+len).map((_,i)=>{
  const v=(i-(len-1)/2)/Math.max(1,(size-1)/2);
- return `<button class="backcard" aria-label="Выбрать карту ${i+start+1}" data-pick="${i+start}" style="--v:${v};--at:${50+v*42}%;--r:${v*18}deg;--h:${v*v*29}%;--j:${i}"><span></span></button>`;
- }).join('')}</div><div class="fanTools"><span>${start+1}–${start+len} из ${total} карт</span><button id="more" class="ghost">Другие карты</button></div>`;
+ return `<button class="backcard" aria-label="${tr("Выбрать карту")} ${i+start+1}" data-pick="${i+start}" style="--v:${v};--at:${50+v*42}%;--r:${v*18}deg;--h:${v*v*29}%;--j:${i}"><span></span></button>`;
+ }).join('')}</div><div class="fanTools"><span>${start+1}–${start+len} ${tr("из")} ${total} ${tr("карт")}</span><button id="more" class="ghost">${tr("Другие карты")}</button></div>`;
  $('#more').onclick=()=>{drawPage++;sfx('pick');fan()};
  document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>draw(+b.dataset.pick,b));
 }
@@ -154,7 +154,7 @@ function draw(i,btn){
  if(editions.second)return dealTarot(c,n,slot,btn);
  const r=btn.getBoundingClientRect();
  const place=slot.querySelector('.space');
- place.innerHTML=`<button class="revealed" aria-label="Рассмотреть · ${c.ru}"><img src="${c.src}" alt="${c.ru}"></button>`;
+ place.innerHTML=`<button class="revealed" aria-label="${tr("Рассмотреть ·")} ${c.ru}"><img src="${c.src}" alt="${c.ru}"></button>`;
  const target=place.querySelector('button'),to=target.getBoundingClientRect();
  target.onclick=()=>detail(c,n);
  if(!reduced)target.animate([{transform:`translate(${r.x-to.x}px,${r.y-to.y}px) rotateY(160deg) scale(.54)`,opacity:0},{transform:'translate(0) rotateY(0) scale(1)',opacity:1}],{duration:680,easing:'cubic-bezier(.22,.7,.2,1)'});
@@ -180,7 +180,7 @@ function dealTarot(c,n,slot,btn){
  const seq=run,zone=$('#drawzone'),place=slot.querySelector('.space');
  const target=document.createElement('button'),back=document.createElement('span');
  target.className='revealed dealing';
- target.setAttribute('aria-label','Карта рубашкой вверх');
+ target.setAttribute('aria-label',tr("Карта рубашкой вверх"));
  target.disabled=true;
  back.className='tarotBack';
  target.append(back);
@@ -202,9 +202,9 @@ function dealTarot(c,n,slot,btn){
    await landed;
    if(!current())return;
    const retry=document.createElement('span');
-   retry.className='retryCard';retry.textContent='Повторить';
+   retry.className='retryCard';retry.textContent=tr("Повторить");
    target.append(retry);
-   target.setAttribute('aria-label','Повторить загрузку карты');
+   target.setAttribute('aria-label',tr("Повторить загрузку карты"));
    target.disabled=false;
    target.onclick=reveal;
    return;
@@ -216,7 +216,7 @@ function dealTarot(c,n,slot,btn){
   await flipCard(back,img);
   if(!current())return;
   img.alt=c.ru;
-  target.setAttribute('aria-label','Рассмотреть · '+c.ru);
+  target.setAttribute('aria-label',tr("Рассмотреть ·")+' '+c.ru);
   target.classList.remove('dealing');
   target.onclick=()=>detail(c,n);
   target.disabled=false;
@@ -229,19 +229,19 @@ function finishDraw(c,n,slot,refill=false){
  slot.querySelector('b').textContent=c.ru;
  $('.crystal b').textContent=['☾','✦','☀'][n];$('.crystal').animate([{filter:'brightness(2.4)'},{filter:'brightness(1)'}],{duration:1300});
  sfx('turn');say(c.ru+'. '+c.light);
- $('#prompt').textContent=['Выберите карту настоящего','Выберите карту будущего','Ваши карты открыты'][n];
+ $('#prompt').textContent=[tr("Выберите карту настоящего"),tr("Выберите карту будущего"),tr("Ваши карты открыты")][n];
  if(n<2)fan(refill);
  else{
  stage.classList.add('complete');
  const r=makeRecord(drawn.map(c=>data.tarot.indexOf(c)),[],0);
  logResult(r);active=false;
- $('#drawzone').innerHTML=`<div class="readBtn"><p>Нажмите на карту, чтобы прочесть её значение.</p><button class="primary" id="destinyResult">${icon('shine')}Узнать ступень дня</button></div>`;
+ $('#drawzone').innerHTML=`<div class="readBtn"><p>${tr("Нажмите на карту, чтобы прочесть её значение.")}</p><button class="primary" id="destinyResult">${icon('shine')}${tr("Узнать ступень дня")}</button></div>`;
  $('#destinyResult').onclick=()=>displayResult(r,false);
  }
 }
 function detail(c,n){
 
- show(`<button id="artZoom" aria-label="На весь экран"><img class="enlarge" src="${c.src}" alt="${c.ru}"></button><section><div class="genre">${places[n]}</div><h2>${c.ru}</h2><p>Светлая сторона — ${c.light}.</p><p>Теневая сторона — ${c.shadow}.</p><button class="ghost" id="artFull">${icon('full')}Только карта</button></section>`,'detail');
+ show(`<button id="artZoom" aria-label="${tr("На весь экран")}"><img class="enlarge" src="${c.src}" alt="${c.ru}"></button><section><div class="genre">${places[n]}</div><h2>${c.ru}</h2><p>${tr("Светлая сторона —")} ${c.light}.</p><p>${tr("Теневая сторона —")} ${c.shadow}.</p><button class="ghost" id="artFull">${icon('full')}${tr("Только карта")}</button></section>`,'detail');
  $('#artZoom').onclick=$('#artFull').onclick=()=>show(`<img src="${c.src}" alt="${c.ru}">`,'zoom artFull');
 
 }
@@ -271,13 +271,13 @@ function years(c){
  return mix([...set]);
 }
 function chart(c,open){
- return `<div class="blackframe ${open?'open':''}"><img draggable="false" src="${c.src}" alt="График ${esc(c.asset)}">${mode==='figures'?'<div class="mask"><b>?</b></div>':''}</div>`;
+ return `<div class="blackframe ${open?'open':''}"><img draggable="false" src="${c.src}" alt="${tr("График")} ${esc(c.asset)}">${mode==='figures'?'<div class="mask"><b>?</b></div>':''}</div>`;
 }
 function quizHeader(q){
  const number=q.at+1;
  const first=q.list.length>25?5*Math.floor(q.at/5):0;
  const shown=q.list.length>25?q.list.slice(first,first+5):q.list;
- return `<div class="hud"><div>${q.practice?'Практика':'Раунд '+(Math.floor(q.at/5)+1)+' из '+Math.ceil(q.list.length/5)}</div><span>Карта ${number} / ${q.list.length}</span>
+ return `<div class="hud"><div>${q.practice?tr("Практика"):tr("Раунд")+' '+(Math.floor(q.at/5)+1)+' '+tr("из")+' '+Math.ceil(q.list.length/5)}</div><span>${tr("Карта")} ${number} / ${q.list.length}</span>
  <span class="combo">${icon('bolt',17)}<b id="chain">${q.streak}</b></span><b id="points">${q.practice?'✓ '+q.answers.filter(Boolean).length:fmt(q.xp)+' XP'}</b></div>
  <div class="track">${shown.map((_,i)=>`<i class="${first+i<q.at?q.answers[first+i]?'good':'bad':first+i===q.at?'current':''}"></i>`).join('')}</div>`;
 }
@@ -287,11 +287,11 @@ function question(turn=false){
  if(numbersGame)return Numbers.question(q,c);
  const opts=historyGame?years(c).map(y=>[String(y),y]):Object.entries(mode==='figures'?sides:kinds);
  const answer=String(historyGame?c.year:mode==='figures'?c.side:c.kind);
- const heading=historyGame?'В каком году?':mode==='figures'?'Куда пойдёт цена?':'Что за уровень?';
- const prompt=historyGame?esc(conceal(c.fact)):esc(c.asset)+' · '+(mode==='figures'?'16 свечей открыто':'Определите тип движения');
- const art=historyGame?`<img class="eventPic" src="${c.src}" alt="Иллюстрация события">`:chart(c,false);
+ const heading=historyGame?tr("В каком году?"):mode==='figures'?tr("Куда пойдёт цена?"):tr("Что за уровень?");
+ const prompt=historyGame?esc(conceal(c.fact)):esc(c.asset)+' · '+(mode==='figures'?tr("16 свечей открыто"):tr("Определите тип движения"));
+ const art=historyGame?`<img class="eventPic" src="${c.src}" alt="${tr("Иллюстрация события")}">`:chart(c,false);
  change('quiz',`${quizHeader(q)}
- <div class="quizRow"><button class="illustration" id="zoom" aria-label="Увеличить изображение">${art}<span>${icon('zoom')}</span></button>
+ <div class="quizRow"><button class="illustration" id="zoom" aria-label="${tr("Увеличить изображение")}">${art}<span>${icon('zoom')}</span></button>
  <div class="qa panel"><h1>${heading}</h1><p id="fact">${prompt}</p>
  <div class="answers">${opts.map(([key,label])=>`<button data-answer="${key}">${label}</button>`).join('')}</div>
  <div id="feedback" role="status"></div></div></div>`);
@@ -302,7 +302,7 @@ function question(turn=false){
  buttons.forEach(b=>{b.disabled=true;b.onclick=()=>answerNow(b,answer,buttons,c)});
  const unlock=()=>buttons.forEach(b=>b.disabled=false);
  const enable=turn ? prepareFlip($('#zoom'),unlock) : unlock;
- const fail=()=>{if(!img.isConnected)return;$('#feedback').innerHTML='<button class="ghost" id="retry">Загрузить картинку ещё раз</button>';$('#retry').onclick=()=>{$('#feedback').replaceChildren();img.src=c.src}};
+ const fail=()=>{if(!img.isConnected)return;$('#feedback').innerHTML='<button class="ghost" id="retry">'+tr("Загрузить картинку ещё раз")+'</button>';$('#retry').onclick=()=>{$('#feedback').replaceChildren();img.src=c.src}};
  img.onload=()=>{img.onload=null;enable()};
  img.onerror=fail;
  if(img.complete)img.naturalWidth?img.onload():fail();
@@ -317,7 +317,7 @@ function answerNow(b,answer,buttons,c){
   el.disabled=true;
   el.className=el.dataset.answer===answer?'correct':el===b?'incorrect':'fade';
   if(el===b||el.className==='correct'){
-   const note=el===b?(ok?'ваш ответ, верно':'ваш ответ, ошибка'):'верный ответ';
+   const note=el===b?(ok?tr("ваш ответ, верно"):tr("ваш ответ, ошибка")):tr("верный ответ");
    el.setAttribute('aria-label',el.textContent+', '+note);
   }
  });
@@ -331,8 +331,8 @@ function answerNow(b,answer,buttons,c){
  q.record=makeRecord(q.list.map(card=>data[mode].indexOf(card)),q.answers,numbersGame?3:mode==='levels'?2:1);
  logResult(q.record);active=false;
  }
- $('#feedback').innerHTML=`<p><b class="${ok?'positive':'negative'}">${ok?(q.practice?'Верно!':'Верно! +'+gain+' XP'):'Ошибка'}</b> · ${esc(right)}</p>${numbersGame?Numbers.solution(c,ok):''}
- <button class="primary" id="next">${end?'Посмотреть результат':boundary&&!q.practice?'Завершить раунд':'Следующая карта'}</button>`;
+ $('#feedback').innerHTML=`<p><b class="${ok?'positive':'negative'}">${ok?(q.practice?tr("Верно!"):tr("Верно! +")+gain+' XP'):tr("Ошибка")}</b> · ${esc(right)}</p>${numbersGame?Numbers.solution(c,ok):''}
+ <button class="primary" id="next">${end?tr("Посмотреть результат"):boundary&&!q.practice?tr("Завершить раунд"):tr("Следующая карта")}</button>`;
  if(numbersGame&&ok){
   $('.optionalSolution').ontoggle=e=>{
    if(e.currentTarget.open&&e.currentTarget.isConnected)e.currentTarget.scrollIntoView({block:'nearest',behavior:reduced?'instant':'smooth'});
@@ -346,7 +346,7 @@ function answerNow(b,answer,buttons,c){
  q.at++;
  if(boundary&&!q.practice){
  const won=q.answers.slice(-5).reduce((s,a)=>s+a,0);
- change('interval',`<section class="panel"><div class="genre">Раунд ${q.at/5} завершён</div><h1>${won} из 5</h1><p>${fmt(q.xp)} XP за игру · Серия ${q.streak}</p><button class="primary" id="continue">Начать раунд ${q.at/5+1}</button></section>`);
+ change('interval',`<section class="panel"><div class="genre">${tr("Раунд")} ${q.at/5} ${tr("завершён")}</div><h1>${won} ${tr("из 5")}</h1><p>${fmt(q.xp)} ${tr("XP за игру · Серия")} ${q.streak}</p><button class="primary" id="continue">${tr("Начать раунд")} ${q.at/5+1}</button></section>`);
  $('#continue').onclick=dealQuestion;
  }else question();
  };
@@ -355,18 +355,19 @@ function answerNow(b,answer,buttons,c){
 }
 async function boot(){
  try{
- change('loading','Открываем колоду…');
+ change('loading',tr("Открываем колоду…"));
  await Promise.all(d.files.map(async f=>{const res=await fetch('data/'+f+'.json');if(!res.ok)throw Error(f);data[f]=await res.json()}));
  if(destiny)for(const card of data.tarot){
  const pair=meanings[card.kind]?.[data.tarot.filter(c=>c.kind===card.kind).indexOf(card)];
  if(pair)[card.light,card.shadow]=pair.split('|');
  }
+ for(const f of d.files)CardsLang.adapt(f,data[f]);
  if(location.hash.startsWith('#r=')){
   try{return displayResult(decodeRecord(location.hash.slice(3)),true)}
-  catch{toast('Не удалось открыть результат. Начните новую игру.')}
+  catch{toast(tr("Не удалось открыть результат. Начните новую игру."))}
  }
  menu();
- }catch{change('loading','<button class="ghost" id="again">Повторить загрузку</button>');$('#again').onclick=boot}
+ }catch{change('loading','<button class="ghost" id="again">'+tr("Повторить загрузку")+'</button>');$('#again').onclick=boot}
 }
 // Editorial readings for the four minor suits. Keep the original source data intact.
 const meanings={

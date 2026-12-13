@@ -1,9 +1,9 @@
 "use strict";
 const decks = [
- {id:'destiny', title:'Destiny', kind:'Таро', icon:'moon', count:78, cover:'assets/cover-0.webp', color:'#bc97ff', score:'Destiny Score', files:['tarot'], about:'Вытяните три карты Таро и откройте свой расклад на сегодня.'},
- {id:'history', title:'History', kind:'Викторина', icon:'hour', count:160, cover:'assets/cover-1.webp', color:'#ffb865', score:'History Knowledge Score', files:['history'], about:'Угадайте год события из истории открытий, изобретений и перемен.'},
- {id:'future', title:'Future', kind:'Трейдинг', icon:'chart', count:205, cover:'assets/cover-2.webp', color:'#59e4c2', score:'Trading Score', files:['figures','levels'], about:'Изучите биржевой график и угадайте, куда пойдёт цена.'},
- {id:'numbers', title:'Numbers', kind:'Практикум', icon:'pi', count:100, cover:'assets/numbers.svg', color:'#ffcf77', score:'Numbers Score', files:['numbers'], about:'От дюймов до орбит. Проверьте себя и разберите решения.'}
+ {id:'destiny', title:'Destiny', kind:tr("Таро"), icon:'moon', count:78, cover:'assets/cover-0.webp', color:'#bc97ff', score:tr("Destiny Score"), files:['tarot'], about:tr("Вытяните три карты Таро и откройте свой расклад на сегодня.")},
+ {id:'history', title:'History', kind:tr("Викторина"), icon:'hour', count:160, cover:'assets/cover-1.webp', color:'#ffb865', score:tr("History Knowledge Score"), files:['history'], about:tr("Угадайте год события из истории открытий, изобретений и перемен.")},
+ {id:'future', title:'Future', kind:tr("Трейдинг"), icon:'chart', count:205, cover:'assets/cover-2.webp', color:'#59e4c2', score:tr("Trading Score"), files:['figures','levels'], about:tr("Изучите биржевой график и угадайте, куда пойдёт цена.")},
+ {id:'numbers', title:'Numbers', kind:tr("Практикум"), icon:'pi', count:100, cover:'assets/numbers.svg', color:'#ffcf77', score:tr("Numbers Score"), files:['numbers'], about:tr("От дюймов до орбит. Проверьте себя и разберите решения.")}
 ];
 const paths = {
  pi:'M3 8Q4 5 7 5H21 M9 5C9 15 8 18 5 20 M16 5V16Q16 21 21 18',
@@ -30,18 +30,21 @@ const paths = {
 const icon = (id,size=20)=>`<svg width="${size}" height="${size}" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="${id==='play'?'currentColor':'none'}"><path d="${paths[id]}"/></svg>`;
 const $ = sel=>document.querySelector(sel);
 const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
-const fmt = n=>n.toLocaleString('ru-RU');
+const fmt = n=>n.toLocaleString(CardsLang.tag);
 const day = ()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
-const dateText=d=>new Date(d+'T12:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'});
+const dateText=d=>new Date(d+'T12:00').toLocaleDateString(CardsLang.tag,{day:'numeric',month:'long',year:'numeric'});
 const key='sunspace.cards.v1.';
 const memory={};
 const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(key+k))??memory[k]??d}catch{return memory[k]??d}};
 function save(k,v){
  memory[k]=v;
- try{localStorage.setItem(key+k,JSON.stringify(v))}catch{toast('Память браузера недоступна. Данные останутся до закрытия окна.')}
+ try{localStorage.setItem(key+k,JSON.stringify(v))}catch{toast(tr("Память браузера недоступна. Данные останутся до закрытия окна."))}
 }
-const defaultName='Путник';
-const profile=()=>read('profile',{name:defaultName,pic:0});
+const defaultName=tr("Путник");
+const profile=()=>{
+ const p=read('profile',{pic:0});
+ return {...p,name:p.name||defaultName};
+};
 const face=p=>`assets/user-${p.pic}.webp`;
 const results=()=>read('scores',[]);
 const records=id=>results().filter(a=>a.id===id);
@@ -52,15 +55,15 @@ function logResult(r){
  if(r.xp)save('total.'+r.id,total(r.id)+r.xp);
 }
 const ranks={
- numbers:['Ученик','Практик','Знаток','Мастер формул','Виртуоз чисел'],
- destiny:['Тишина','Поиск','Равновесие','Решимость','Сияние'],
- history:['Путешественник','Летописец','Исследователь','Хранитель эпох','Повелитель времени'],
- future:['Наблюдатель','Стажёр биржи','Аналитик','Стратег','Мастер рынка']
+ numbers:[tr("Ученик"),tr("Практик"),tr("Знаток"),tr("Мастер формул"),tr("Виртуоз чисел")],
+ destiny:[tr("Тишина"),tr("Поиск"),tr("Равновесие"),tr("Решимость"),tr("Сияние")],
+ history:[tr("Путешественник"),tr("Летописец"),tr("Исследователь"),tr("Хранитель эпох"),tr("Повелитель времени")],
+ future:[tr("Наблюдатель"),tr("Стажёр биржи"),tr("Аналитик"),tr("Стратег"),tr("Мастер рынка")]
 };
 const rank=r=>ranks[r.id][r.level-1];
 const scoreText=r=>!r?'—':r.id==='destiny'?r.level+' / 5':fmt(r.xp)+' XP';
-const avatar=()=>`<button class="avatar" aria-label="Профиль" title="Профиль" data-act="profile"><img src="${face(profile())}" alt=""></button>`;
-const soundButton=()=>`<button class="circle" data-act="sound" aria-label="${sound?'Выключить звук':'Включить звук'}" title="${sound?'Выключить звук':'Включить звук'}">${icon(sound?'sound':'muted',21)}</button>`;
+const avatar=()=>`<button class="avatar" aria-label="${tr("Профиль")}" title="${tr("Профиль")}" data-act="profile"><img src="${face(profile())}" alt=""></button>`;
+const soundButton=()=>`<button class="circle" data-act="sound" aria-label="${sound?tr("Выключить звук"):tr("Включить звук")}" title="${sound?tr("Выключить звук"):tr("Включить звук")}">${icon(sound?'sound':'muted',21)}</button>`;
 function toast(msg){
  $('.toast')?.remove();
  const el=document.createElement('div');el.className='toast';el.setAttribute('role','status');el.textContent=msg;
@@ -69,19 +72,19 @@ function toast(msg){
 const modal=$('dialog');
 function show(html,cls=''){
  modal.className=cls;
- modal.innerHTML=`<button class="circle x" data-act="close" aria-label="Закрыть">${icon('close')}</button>${html}`;
+ modal.innerHTML=`<button class="circle x" data-act="close" aria-label="${tr("Закрыть")}">${icon('close')}</button>${html}`;
  if(!modal.open)modal.showModal();
  modal.scrollTop=0;
 }
 function editProfile(){
  let p=profile();
- show(`<h2>Профиль</h2><p>Выберите портрет для наград.</p><div class="portraits">${Array.from({length:8},(_,i)=>`<button aria-label="Портрет ${i+1}" aria-pressed="${i===p.pic}" data-pic="${i}"><img src="${face({pic:i})}" alt=""></button>`).join('')}</div>
- <form><label>Ваше имя<input class="name" maxlength="22" value="${esc(p.name)}" placeholder="${defaultName}" autocomplete="off"></label><button class="primary">Сохранить</button></form>`);
+ show(`<h2>${tr("Профиль")}</h2><p>${tr("Выберите портрет для наград.")}</p><div class="portraits">${Array.from({length:8},(_,i)=>`<button aria-label="${tr("Портрет")} ${i+1}" aria-pressed="${i===p.pic}" data-pic="${i}"><img src="${face({pic:i})}" alt=""></button>`).join('')}</div>
+ <form><label>${tr("Ваше имя")}<input class="name" maxlength="22" value="${esc(p.name)}" placeholder="${defaultName}" autocomplete="off"></label><button class="primary">${tr("Сохранить")}</button></form>`);
  modal.querySelectorAll('[data-pic]').forEach(el=>el.onclick=()=>{
  modal.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed','false');el.setAttribute('aria-pressed','true');p.pic=Number(el.dataset.pic);sfx('pick');
  });
  modal.querySelector('form').onsubmit=e=>{
- e.preventDefault();p.name=$('.name').value.trim()||defaultName;save('profile',p);modal.close();
+ e.preventDefault();p.name=$('.name').value.trim();if(p.name===defaultName)p.name='';save('profile',p);modal.close();
  document.querySelectorAll('.avatar img').forEach(i=>i.src=face(p));
  };
 }
@@ -112,7 +115,7 @@ function ambience(id){
 }
 function say(s){
  if(!sound||!read('voice',false)||!window.speechSynthesis)return;
- const v=new SpeechSynthesisUtterance(s);v.lang='ru-RU';v.rate=.83;v.pitch=.88;v.volume=.74;
+ const v=new SpeechSynthesisUtterance(s);v.lang=CardsLang.tag;v.rate=.83;v.pitch=.88;v.volume=.74;
  speechSynthesis.cancel();speechSynthesis.speak(v);
 }
 document.addEventListener('click',e=>{

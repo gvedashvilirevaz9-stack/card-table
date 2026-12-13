@@ -6,6 +6,46 @@
 
 Корень сайта совпадает с корнем репозитория. Сборка не нужна. Для локального теста запустите `python -m http.server 8080` и откройте http://localhost:8080/. Нужен HTTP, так как данные читаются через fetch.
 
+## Языки Sunspace
+
+Исходная V2 сохранена в ветке [sunspace-cards-v2](https://github.com/gvedashvilirevaz9-stack/card-table/tree/sunspace-cards-v2) на коммите `1bfef97c5f8d8a1137e864946bc3e5b3a15d28c8`.
+
+Передайте язык портала в URL при открытии каталога или отдельной колоды. Пример для грузинского — [Numbers](https://arcana-card-table.gvedashvilirevaz9.chatgpt.site/?v=2&deck=numbers&lang=ka).
+
+| Язык | lang |
+| --- | --- |
+| Русский | ru |
+| English | en |
+| ქართული | ka |
+| Azərbaycanca | az |
+| Հայերեն | hy |
+| Türkçe | tr |
+| Қазақша | kk |
+| 中文 | zh |
+
+```js
+function openCards(frame, portalLanguage, deck) {
+  const url = new URL('https://arcana-card-table.gvedashvilirevaz9.chatgpt.site/');
+  url.searchParams.set('v', '2');
+  url.searchParams.set('lang', portalLanguage);
+  if (deck) url.searchParams.set('deck', deck);
+  frame.src = url.href;
+}
+```
+
+После загрузки можно отправить в iframe команду с домена sunspace.club, www.sunspace.club или с того же origin. Во время партии Cards попросит подтвердить её завершение.
+
+```js
+frame.contentWindow.postMessage(
+  {type: 'sunspace.cards.language', lang: portalLanguage},
+  new URL(frame.src).origin
+);
+```
+
+Поддерживаются также региональные коды (например, `ka-GE`, `zh-CN`) и варианты `ge`, `am`, `kz`, `cn`. Параметр ссылки имеет приоритет. Если его нет, Cards проверяет язык в доступном адресе страницы портала, затем последний выбор в этом браузере. По умолчанию используется русский. При открытии из другого домена передавайте `lang` явно. Хранилище профиля и результатов общее для языков в рамках одного браузерного хранилища.
+
+В `lang/*.json` хранятся словари интерфейса, значения Таро, события и задачи в порядке исходных записей из `data`. Варианты ответа Numbers начинаются с правильного, при показе они перемешиваются. После изменения порядка карт обновите все переводы синхронно. Названия колод и исходные изображения сохраняются. Для озвучки Таро нужен голос выбранного языка на устройстве.
+
 ## Адреса для Sunspace
 
 | Назначение | Относительный адрес |
